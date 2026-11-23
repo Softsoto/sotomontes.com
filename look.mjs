@@ -5,7 +5,10 @@
 // icon: archivo en assets/icons sin extensión (.svg si existe, si no .png). Los logos SVG salen de logos.mjs.
 export const look = {
   'SOTO PLAYER': { title: 'SOTO |PLAYER', kind: 'Multimedia', color: '#f0555a', icon: 'soto-player' },
-  VeloxDM: { title: 'Velox|DM', kind: 'Gestor de descargas', color: '#22c58b', icon: 'veloxdm' },
+  SotoDM: { title: 'Soto|DM', kind: 'Gestor de descargas', color: '#22c58b', icon: 'sotodm' },
+  SOTO: { title: 'SO|TO', kind: 'Cifrado y esteganografía', color: '#d2452c', icon: 'soto' },
+  SotoDrivers: { title: 'Soto|Drivers', kind: 'Drivers', color: '#e8642c', icon: 'sotodrivers' },
+  'Software Identity Platform': { title: 'Software |Identity Platform', kind: 'Herramientas de desarrollo', color: '#5a9fd6', icon: 'software-identity-platform' },
   'PDF Studio': { title: 'PDF |Studio', kind: 'Editor de PDF', color: '#ec4fa6', icon: 'pdf-studio' },
   OmniCare: { title: 'Omni|Care', kind: 'Centro de control', color: '#5b96ff', icon: 'omnicare' },
   'Mercado Manager': { title: 'Mercado |Manager', kind: 'Comercio', color: '#f2a81d', icon: 'mercado-manager' },
@@ -19,6 +22,7 @@ export const look = {
   'SSA Studio': { title: 'SSA |Studio', kind: 'Criptografía', color: '#1fc8b4', icon: 'ssa-studio' },
   'Transcriptor de Audio': { title: 'Transcriptor |de Audio', kind: 'Voz a texto', color: '#ff7f3a', icon: 'transcriptor' },
 
+  'Sotos Web': { title: 'Sotos |Web', kind: 'Ordenador en la nube', color: '#c4532f', icon: 'sotos-web' },
   Comanda: { title: 'Co|manda', kind: 'Pedidos por WhatsApp', color: '#2fd17a', icon: 'comanda' },
   'CRM Personal': { title: 'CRM |Personal', kind: 'Panel personal', color: '#f5b92a', icon: 'crm-personal' },
   'Epic Intelligence': { title: 'Epic |Intelligence', kind: 'Análisis de datos', color: '#dcb873', icon: 'epic-intelligence' },
@@ -43,6 +47,7 @@ export const look = {
   'Limpiador de metadatos': { title: 'Limpiador |de metadatos', kind: 'Privacidad', color: '#5ad0c8', icon: 'limpiador-metadatos' },
   'Amazon Price Tracker': { title: 'Amazon |Price Tracker', kind: 'Automatización', color: '#ffb347', icon: 'amazon-tracker' },
   'DDNS para escritorio remoto': { title: 'DDNS |para escritorio remoto', kind: 'Redes', color: '#f58a3c', icon: 'ddns-remoto' },
+  RastroFacial: { title: 'Rastro|Facial', kind: 'Privacidad', color: '#5fcfa0', icon: 'rastrofacial' },
 
   'Dos Lunas': { title: 'Dos |Lunas', kind: 'Arcade', color: '#ffd27a', icon: 'dos-lunas' },
   'Avatar Creator HTML5': { title: 'Avatar Creator |HTML5', kind: 'Preservación', color: '#ff8f5a', icon: 'avatar-creator' },

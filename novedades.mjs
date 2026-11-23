@@ -4,8 +4,8 @@ const win = 'Windows 10 y 11';
 const web = 'Navegador web, sin instalación';
 
 export const novedades = {
-  'SOTO PLAYER': { version: '0.1.0', status: 'Funcional', platform: win, news: ['Complementos de catálogo con películas, series, fuentes y subtítulos.', 'Internet Archive integrado, con contenido de dominio público y Creative Commons.', 'Menú contextual con submenús de audio, subtítulos y velocidad.', 'Complementos aislados con permisos y pruebas de rendimiento.'] },
-  VeloxDM: { version: '0.5.2', status: 'Funcional', platform: win, news: ['Si un sitio exige una verificación, la descarga abre tu navegador para que la resuelvas tú.', 'Tabla de 1311 sitios de alojamiento y motores por plataforma.', 'Capturador de enlaces propio con complementos por sitio.', 'Barra de progreso de vídeo con el tamaño total desde el inicio.'] },
+  'SOTO PLAYER': { version: '0.1.0', status: 'Funcional', platform: win, news: ['Convierte a MP4 o MKV desde el propio reproductor, sin pérdida cuando el formato ya es compatible.', 'Reconoce los videos por su contenido aunque tengan una extensión equivocada.', 'Complementos de catálogo con películas, series, fuentes y subtítulos.', 'Internet Archive integrado, con contenido de dominio público y Creative Commons.', 'Menú contextual con submenús de audio, subtítulos y velocidad.', 'Complementos aislados con permisos y pruebas de rendimiento.'] },
+  SotoDM: { version: '0.8.1', status: 'Funcional', platform: win, news: ['megaup.net en el capturador de enlaces, con carpetas y subcarpetas completas.', 'MEGA y servicios debrid, con las claves guardadas cifradas.', 'Abrir en el navegador y copiar dirección desde el clic derecho del capturador.','Si un sitio exige una verificación, la descarga abre tu navegador para que la resuelvas tú.', 'Tabla de 1311 sitios de alojamiento y motores por plataforma.', 'Capturador de enlaces propio con complementos por sitio.', 'Barra de progreso de vídeo con el tamaño total desde el inicio.'] },
   'PDF Studio': { version: '0.5.0', status: 'En desarrollo', platform: win, news: ['Versión 0.5.0 con unas 60 herramientas y plantillas editables.'] },
   OmniCare: { version: '0.1.0', status: 'En desarrollo', platform: win, news: ['Primera versión con funciones para ocho marcas de equipos.'] },
   'Mercado Manager': { version: '1.2.0', status: 'Estable', platform: win, news: ['Interfaz rediseñada, preguntas y mensajes de posventa.', 'Envíos y guías con impresión en mosaico.'] },
@@ -17,9 +17,13 @@ export const novedades = {
   LegionFix: { version: '1.0.0', status: 'Funcional', platform: 'Windows 11', news: ['Versión en C# con modo diagnóstico que no modifica nada.'] },
   'HD Guardian': { version: '1.0', status: 'Funcional', platform: win, news: ['Lectura SMART con alertas por disco.'] },
   'SSA Studio': { version: '2.1', status: 'Estable', platform: 'Windows, con Python', news: ['Formato .SSA con verificación de integridad.'] },
+  SOTO: { version: '2.0.0', status: 'Funcional', platform: 'Windows 10 y 11, 64 bits', news: ['Motor de compresión propio SOTO-M y esteganografía sin firma visible.', 'Formato .soto por bloques con AES-256-GCM, scrypt y SHA-256 por archivo.', 'Reescrito en C# como sucesor de SSA Studio.'] },
+  SotoDrivers: { version: '0.1.0', status: 'En desarrollo', platform: 'Windows 10 y 11, 64 bits', news: ['Primera versión: escaneo, respaldos, Game Boost y reparar.', 'Vuelve a una versión anterior del driver aunque Windows no lo permita normalmente.'] },
+  'Software Identity Platform': { version: '1.0.0', status: 'Funcional', platform: 'Windows 10 y 11, x64 y x86', news: ['Primera versión: dos aplicaciones y 45 pruebas automáticas.', 'Propone la identidad anterior leyendo los propios ejecutables.'] },
   'Transcriptor de Audio': { version: '1.0', status: 'Estable', platform: 'Windows, con Python', news: ['Selección de modelo y progreso en vivo.'] },
   Comanda: { version: '1.0', status: 'Funcional', platform: web, news: ['Multi-comercio con panel, reportes, cupones y código QR.'] },
-  'CRM Personal': { version: '1.0', status: 'Funcional', platform: web, news: ['Panel con patrimonio, gastos y recordatorios.'] },
+  'Sotos Web': { version: '3.5', status: 'Estable', platform: 'Cualquier navegador; servidor en Windows, Linux, NAS o Docker', news: ['Calendario y contactos en el celular, recuperación de contraseña y SDK para crear apps de la Tienda.', 'Copias fuera del servidor a un NAS o almacenamiento S3.', 'Instaladores para Windows, Linux y NAS, con actualizaciones desde Administración.'] },
+  'CRM Personal': { version: '3.0.0', status: 'Funcional', platform: 'Navegador: hosting, NAS o Windows', news: ['Reconstruido: conocimiento cero, diseño nuevo, hosting, NAS o Windows.', 'Vivienda y reportes crediticios con plazos según la ley colombiana.', 'Panel con patrimonio, gastos y recordatorios.'] },
   'Epic Intelligence': { version: '1.2', status: 'Funcional', platform: web, news: ['Interfaz en español e inglés.'] },
   'Editor PDF': { version: '1.0', status: 'Funcional', platform: web, news: ['Combinar documentos y exportar anotaciones dentro del PDF.'] },
   'Cuentas de cobro': { version: '1.0', status: 'Funcional', platform: web, news: ['Valor en letras automático y descarga en PDF.'] },
@@ -40,6 +44,7 @@ export const novedades = {
   'Limpiador de metadatos': { version: '1.0', status: 'Funcional', platform: 'Windows, con Python', news: ['Limpia imágenes, Office y PDF, también por carpetas.'] },
   'Amazon Price Tracker': { version: '1.0', status: 'Funcional', platform: 'Windows, con Python', news: ['Aviso por WhatsApp sin repetir el mismo precio.'] },
   'DDNS para escritorio remoto': { version: '1.0', status: 'Funcional', platform: 'Windows, con PowerShell', news: ['Actualiza el registro solo cuando cambia la IP.'] },
+  RastroFacial: { version: '2.6', status: 'Uso privado', platform: 'Windows 10 y 11', news: ['Búsquedas reanudables y revisión de vídeos señalados.', 'Fichas por persona con evidencias listas para pedir el retiro.'] },
   'Dos Lunas': { version: '1.1', status: 'Estable', platform: 'Navegador web, sin instalación', news: ['Nuevo paisaje: la ciudad de neón, con lluvia y autos voladores.', 'Los personajes ahora son un gatito y huskies.', 'Pinball sin atascos: la bola ya no se queda trabada en los rincones.', 'Ya se puede jugar en esta web: 13 juegos, logros y secretos.'] },
   'Operación Quilcue': { version: '0.2.0', status: 'En desarrollo', platform: 'Windows', news: ['Seis mundos jugables con jefes y medallas.'] },
   'SPEX Studio': { version: '1.0', status: 'Funcional', platform: 'Windows', news: ['Editor de niveles, personajes, poderes, sprites y textos.'] },
