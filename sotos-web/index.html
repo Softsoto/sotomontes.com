@@ -12,15 +12,16 @@
 <link rel="canonical" href="https://sotomontes.com/sotos-web/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/canon-1920.jpg" imagesrcset="img/canon-1200.jpg 1200w, img/canon-1920.jpg 1920w" imagesizes="100vw">
 <link rel="stylesheet" href="estilo.css">
 </head>
 <body>
 <a class="skip" href="#contenido">Saltar al contenido</a>
 
-<header class="nav">
+<header class="nav" id="nav">
   <div class="container nav-in">
-    <a class="brand" href="./" aria-label="Sotos Web, inicio"><img src="img/logo.svg" alt="" width="34" height="34"><span>Sotos Web</span></a>
+    <a class="brand" href="./" aria-label="Sotos Web, inicio"><img src="img/logo.svg" alt="" width="32" height="32"><span>sotos</span></a>
     <nav aria-label="Secciones">
       <ul class="nav-links">
         <li><a href="#funciones">Funciones</a></li>
@@ -30,91 +31,82 @@
         <li><a href="https://github.com/Softsoto/SotosWeb/blob/main/CHANGELOG.md">Novedades</a></li>
       </ul>
     </nav>
-    <a class="btn btn-accent nav-cta" href="#precios">Precios</a>
+    <a class="btn btn-accent btn-nav" href="#precios">Precios</a>
   </div>
 </header>
 
 <main id="contenido">
   <section class="hero">
+    <img class="hero-foto" src="img/canon-1920.jpg" srcset="img/canon-1200.jpg 1200w, img/canon-1920.jpg 1920w" sizes="100vw" alt="" width="1920" height="1062" fetchpriority="high">
     <div class="container hero-in">
-      <div class="hero-text">
-        <h1>Tu propia nube, con escritorio.</h1>
-        <p class="lede">Archivos, Office, correo y fotos en tu servidor, desde cualquier navegador.</p>
-        <div class="actions">
-          <a class="btn btn-accent btn-lg" href="demo/">Probar el demo</a>
-          <a class="btn btn-ghost btn-lg" href="https://github.com/Softsoto/SotosWeb/releases/latest">Descargar gratis</a>
-        </div>
+      <h1>Tu propia nube, con escritorio de verdad</h1>
+      <p class="lede">Archivos, Office, correo y fotos en tu servidor. Sin depender de nubes ajenas.</p>
+      <div class="actions">
+        <a class="btn btn-white" href="demo/">Probar el demo</a>
+        <a class="btn btn-outline" href="https://github.com/Softsoto/SotosWeb/releases/latest">Descargar gratis</a>
       </div>
-      <figure class="hero-shot">
-        <img src="img/escritorio.jpg" alt="El escritorio de Sotos con la ventana de Archivos, el dock de apps y los widgets de reloj y clima" width="1600" height="900" fetchpriority="high">
-      </figure>
     </div>
-    <ul class="container cifras-in" aria-label="Sotos en cifras">
-      <li><b>54</b><span>apps incluidas</span></li>
-      <li><b>32</b><span>apps más en la Tienda</span></li>
-      <li><b>9</b><span>temas de escritorio</span></li>
-      <li><b>21</b><span>versiones publicadas</span></li>
-      <li><b>46</b><span>pruebas en cada cambio</span></li>
-    </ul>
+  </section>
+
+  <div class="container producto">
+    <img src="img/escritorio.jpg" alt="El escritorio de Sotos con la ventana de Archivos, el dock de apps y los widgets de reloj y clima" width="1600" height="900">
+  </div>
+
+  <section class="cifras" aria-labelledby="cifras-t">
+    <div class="container">
+      <h2 id="cifras-t" class="centro">Hecho para durar en tu servidor</h2>
+      <ul class="cifras-grid">
+        <li><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/></svg></span><b>54</b><span>apps incluidas</span></li>
+        <li><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 7h12l-1 13H7zM9 7a3 3 0 0 1 6 0"/></svg></span><b>32</b><span>apps más en la Tienda</span></li>
+        <li><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18c1 0 1.5-.8 1.5-1.5 0-1.5 1-2.5 2.5-2.5H18a3 3 0 0 0 3-3c0-6-4-11-9-11z"/></svg></span><b>9</b><span>temas de escritorio</span></li>
+        <li><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12l8-8 8 8-8 8zM12 8v8M8 12h8"/></svg></span><b>21</b><span>versiones publicadas</span></li>
+        <li><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l4 4 10-10"/></svg></span><b>46</b><span>pruebas en cada cambio</span></li>
+      </ul>
+    </div>
   </section>
 
   <section class="instalar" id="instalar">
     <div class="container instalar-in">
-      <div>
-        <h2>Instálalo donde quieras</h2>
-        <p>En tu PC con Windows, en un servidor Linux o hosting, o en tu NAS con Docker. Un asistente en el navegador hace el resto.</p>
-        <ul class="rutas">
-          <li><a href="https://github.com/Softsoto/SotosWeb/releases/latest">Windows: Sotos-Setup.exe</a></li>
-          <li><a href="https://github.com/Softsoto/SotosWeb/releases/latest">Docker y NAS: paquete .zip o .tar.gz</a></li>
-        </ul>
+      <h2 class="centro">Instálalo donde quieras</h2>
+      <p class="sub centro">En tu PC con Windows, en un servidor Linux o en tu NAS con Docker. Un asistente en el navegador hace el resto.</p>
+      <div class="actions centro-flex">
+        <a class="btn btn-white" href="https://github.com/Softsoto/SotosWeb/releases/latest">Ver descargas</a>
+        <a class="btn btn-outline" href="demo/">Verlo en acción</a>
       </div>
       <div class="codigo">
-        <div class="codigo-head"><span>Linux o hosting</span><button class="btn btn-small" type="button" data-copiar="#cmd">Copiar</button></div>
-        <pre><code id="cmd">curl -fsSLO https://github.com/Softsoto/SotosWeb/releases/latest/download/instalar-sotos.sh
-bash instalar-sotos.sh</code></pre>
-        <p class="codigo-nota">Cada descarga trae su huella firmada en SHA256SUMS.txt.</p>
+        <div class="codigo-head"><span>bash</span><button class="btn-copiar" type="button" data-copiar="#cmd">Copiar</button></div>
+        <pre><code id="cmd"><span class="c-cmd">curl</span> -fsSLO https://github.com/Softsoto/SotosWeb/releases/latest/download/instalar-sotos.sh
+<span class="c-cmd">bash</span> instalar-sotos.sh</code></pre>
       </div>
+      <p class="nota centro">Windows: Sotos-Setup.exe. Docker y NAS: paquete .zip o .tar.gz. Cada descarga va firmada.</p>
     </div>
   </section>
 
   <section class="funciones" id="funciones">
     <div class="container">
-      <h2 class="sec-title">Lo que haces en Sotos</h2>
       <div class="func">
+        <img class="func-shot" src="img/archivos.jpg" alt="La app Archivos de Sotos con carpetas y documentos" width="1600" height="900" loading="lazy">
         <div class="func-text">
-          <h3>Tus archivos, como en tu PC</h3>
-          <ul>
-            <li>Arrastra carpetas enteras; las subidas grandes continúan si se corta la red.</li>
-            <li>Versiones, papelera y carpetas con contraseña.</li>
-            <li>Enlaces públicos con contraseña o fecha de vencimiento.</li>
-          </ul>
+          <h2>Tus archivos, como en tu PC</h2>
+          <p>Arrastra carpetas enteras, guarda versiones y comparte con enlaces que piden contraseña o vencen solos.</p>
           <a class="mas" href="demo/">Pruébalo en el demo</a>
         </div>
-        <img class="func-shot" src="img/archivos.jpg" alt="La app Archivos de Sotos con carpetas y documentos" width="1600" height="900" loading="lazy">
       </div>
       <div class="func inv">
-        <div class="func-text">
-          <h3>Word, Excel y PowerPoint de verdad</h3>
-          <ul>
-            <li>Abre y guarda archivos .docx, .xlsx y .pptx reales.</li>
-            <li>Fórmulas que se recalculan solas en las hojas.</li>
-            <li>Con el servidor de documentos opcional, editan varias personas a la vez.</li>
-          </ul>
-          <a class="mas" href="demo/">Abre un documento en el demo</a>
-        </div>
         <img class="func-shot" src="img/word.jpg" alt="Un documento de Word abierto en el editor de Sotos" width="1600" height="900" loading="lazy">
+        <div class="func-text">
+          <h2>Word, Excel y PowerPoint reales</h2>
+          <p>Abre y guarda .docx, .xlsx y .pptx con fórmulas que se recalculan solas.</p>
+          <a class="mas" href="demo/">Abre un documento</a>
+        </div>
       </div>
       <div class="func">
+        <img class="func-shot" src="img/calendario.jpg" alt="El calendario de Sotos con eventos de la semana" width="1600" height="900" loading="lazy">
         <div class="func-text">
-          <h3>Correo, agenda y tu equipo al día</h3>
-          <ul>
-            <li>Varias cuentas de correo, alias y firma.</li>
-            <li>Calendario y contactos que se sincronizan con el celular.</li>
-            <li>Anuncios para todo el equipo: banners, avisos con imagen y notificaciones.</li>
-          </ul>
+          <h2>Tu equipo, al día</h2>
+          <p>Correo, calendario y contactos que se sincronizan con el celular, y anuncios para todo el equipo.</p>
           <a class="mas" href="demo/">Míralo en el demo</a>
         </div>
-        <img class="func-shot" src="img/calendario.jpg" alt="El calendario de Sotos con eventos de la semana" width="1600" height="900" loading="lazy">
       </div>
     </div>
   </section>
@@ -123,7 +115,7 @@ bash instalar-sotos.sh</code></pre>
     <div class="container temas-in">
       <div class="temas-text">
         <h2 id="temas-t">Un escritorio, muchas épocas</h2>
-        <p>El mismo Sotos con ventanas, íconos y sonidos de distintos años, dibujados desde cero. Elige uno y míralo cambiar.</p>
+        <p>El mismo Sotos con ventanas, íconos y sonidos de distintos años. Elige uno.</p>
         <div class="temas-tabs" role="group" aria-label="Elegir tema">
           <button type="button" aria-pressed="true" data-tema="escritorio">Sotos</button>
           <button type="button" aria-pressed="false" data-tema="tema-oscuro">Sotos oscuro</button>
@@ -143,8 +135,8 @@ bash instalar-sotos.sh</code></pre>
 
   <section class="usos" id="usos">
     <div class="container">
-      <h2 class="sec-title">Para quién es</h2>
-      <ul class="usos-grid">
+      <h2 class="centro">Para quién es</h2>
+      <ul class="cards">
         <li><h3>Familias</h3><p>Fotos y agenda de la casa.</p></li>
         <li><h3>Pequeñas empresas</h3><p>Office, correo e intranet.</p></li>
         <li><h3>Copropiedades</h3><p>Avisos para residentes.</p></li>
@@ -156,54 +148,42 @@ bash instalar-sotos.sh</code></pre>
   </section>
 
   <section class="seguridad" aria-labelledby="seg-t">
-    <div class="container seguridad-in">
-      <h2 id="seg-t">Tus datos se quedan en tu casa</h2>
-      <dl class="seg-list">
-        <div><dt>Bóveda de extremo a extremo</dt><dd>Se cifra en tu navegador; nadie más la abre.</dd></div>
-        <div><dt>Copias cifradas</dt><dd>Lo que sale del servidor viaja cifrado.</dd></div>
-        <div><dt>Actualizaciones firmadas</dt><dd>Solo instala versiones firmadas por su autor.</dd></div>
-        <div><dt>Accesible para todos</dt><dd>Tamaño, contraste y lectura en voz alta.</dd></div>
-      </dl>
+    <div class="container">
+      <h2 id="seg-t" class="centro">Tus datos se quedan contigo</h2>
+      <ul class="cards cards-4">
+        <li><h3>Bóveda cifrada</h3><p>Se cifra en tu navegador; nadie más la abre.</p></li>
+        <li><h3>Copias cifradas</h3><p>Lo que sale del servidor viaja cifrado.</p></li>
+        <li><h3>Versiones firmadas</h3><p>Solo instala lo que firma su autor.</p></li>
+        <li><h3>Accesible</h3><p>Tamaño, contraste y lectura en voz alta.</p></li>
+      </ul>
     </div>
   </section>
 
   <section class="precios" id="precios">
     <div class="container">
-      <h2 class="sec-title">Elige tu licencia</h2>
-      <p class="sec-lede">Empieza gratis. Las licencias para negocios salen muy pronto.</p>
+      <h2 class="centro">Elige tu licencia</h2>
+      <p class="sub centro">Empieza gratis. Las licencias para negocios llegan muy pronto.</p>
       <div class="planes">
         <article class="plan">
           <h3>Personal</h3>
           <p class="precio">Gratis</p>
-          <ul>
-            <li>Uso personal o de prueba</li>
-            <li>Todas las apps y temas</li>
-            <li>Actualizaciones firmadas</li>
-          </ul>
-          <a class="btn btn-ghost-ink" href="https://github.com/Softsoto/SotosWeb/releases/latest">Descargar</a>
+          <ul><li>Uso personal o de prueba</li><li>Todas las apps y temas</li><li>Actualizaciones firmadas</li></ul>
+          <a class="btn btn-outline" href="https://github.com/Softsoto/SotosWeb/releases/latest">Descargar</a>
         </article>
         <article class="plan plan-destacado">
           <h3>Profesional</h3>
           <p class="precio">Muy pronto</p>
-          <ul>
-            <li>Uso en tu negocio</li>
-            <li>Soporte por correo</li>
-            <li>Un servidor</li>
-          </ul>
+          <ul><li>Uso en tu negocio</li><li>Soporte por correo</li><li>Un servidor</li></ul>
           <button class="btn btn-accent" type="button" disabled aria-describedby="pronto">Comprar</button>
         </article>
         <article class="plan">
           <h3>Empresa</h3>
           <p class="precio">Muy pronto</p>
-          <ul>
-            <li>Varios servidores</li>
-            <li>Soporte prioritario</li>
-            <li>Ayuda al instalar</li>
-          </ul>
-          <button class="btn btn-ghost-ink" type="button" disabled aria-describedby="pronto">Comprar</button>
+          <ul><li>Varios servidores</li><li>Soporte prioritario</li><li>Ayuda al instalar</li></ul>
+          <button class="btn btn-outline" type="button" disabled aria-describedby="pronto">Comprar</button>
         </article>
       </div>
-      <p class="pronto" id="pronto">El pago en línea llega pronto; mientras, escríbenos en <a href="https://sotomontes.com">sotomontes.com</a>.</p>
+      <p class="nota centro" id="pronto">El pago en línea llega pronto; mientras, escríbenos en <a href="https://sotomontes.com">sotomontes.com</a>.</p>
       <div class="tabla-wrap">
         <table class="comparar">
           <caption>Comparar licencias</caption>
@@ -221,7 +201,7 @@ bash instalar-sotos.sh</code></pre>
 
   <section class="faq" aria-labelledby="faq-t">
     <div class="container faq-in">
-      <h2 id="faq-t">Preguntas frecuentes</h2>
+      <h2 id="faq-t" class="centro">Preguntas frecuentes</h2>
       <div class="faq-list">
         <details><summary>¿Necesito saber de servidores?</summary><p>No. Un instalador en Windows o un comando en Linux; el resto, en el navegador.</p></details>
         <details><summary>¿Dónde quedan mis archivos?</summary><p>En el disco donde instalas Sotos, no en servidores ajenos.</p></details>
@@ -235,26 +215,29 @@ bash instalar-sotos.sh</code></pre>
 <footer class="pie">
   <div class="container pie-in">
     <div class="pie-marca">
-      <a class="brand" href="./"><img src="img/logo.svg" alt="" width="34" height="34"><span>Sotos Web</span></a>
-      <p>Hecho por Sebastian Sotomontes en Colombia.</p>
+      <a class="brand" href="./"><img src="img/logo.svg" alt="" width="32" height="32"><span>sotos</span></a>
+      <p>Hecho en Colombia.</p>
     </div>
     <div class="pie-cols">
       <div><h3>Producto</h3><ul><li><a href="#funciones">Funciones</a></li><li><a href="#precios">Precios</a></li><li><a href="demo/">Demo</a></li><li><a href="#instalar">Instalar</a></li></ul></div>
-      <div><h3>Recursos</h3><ul><li><a href="https://github.com/Softsoto/SotosWeb">GitHub</a></li><li><a href="https://github.com/Softsoto/SotosWeb/releases">Versiones</a></li><li><a href="https://github.com/Softsoto/SotosWeb/blob/main/CHANGELOG.md">Historial de cambios</a></li><li><a href="https://github.com/Softsoto/SotosWeb/blob/main/docs/LICENCIAS.md">Terceros</a></li></ul></div>
-      <div><h3>Proyecto</h3><ul><li><a href="https://sotomontes.com">sotomontes.com</a></li><li><a href="https://github.com/Softsoto/SotosWeb/blob/main/LICENSE">Licencia de uso</a></li><li><a href="#faq-t">Preguntas</a></li></ul></div>
+      <div><h3>Recursos</h3><ul><li><a href="https://github.com/Softsoto/SotosWeb">GitHub</a></li><li><a href="https://github.com/Softsoto/SotosWeb/blob/main/CHANGELOG.md">Historial</a></li><li><a href="https://github.com/Softsoto/SotosWeb/blob/main/docs/LICENCIAS.md">Terceros</a></li></ul></div>
+      <div><h3>Proyecto</h3><ul><li><a href="https://sotomontes.com">sotomontes.com</a></li><li><a href="https://github.com/Softsoto/SotosWeb/blob/main/LICENSE">Licencia de uso</a></li></ul></div>
     </div>
   </div>
-  <div class="container pie-base"><p>© 2026 Sebastian Sotomontes. Todos los derechos reservados. Gracias a Basted y Lyanna.</p></div>
+  <div class="container pie-base">
+    <p>© 2026 Sebastian Sotomontes. Gracias a Basted y Lyanna.</p>
+    <p>Foto: <a href="https://commons.wikimedia.org/wiki/File:Grand_Canyon_NP_Hopi_Point_Sunrise_0022_(5446230117).jpg">Gran Cañón, NPS</a>, dominio público.</p>
+  </div>
 </footer>
 
 <script>
-  // copiar el comando de instalación
+  const nav = document.getElementById("nav"), setNav = () => nav.classList.toggle("solida", scrollY > 40);
+  setNav(); addEventListener("scroll", setNav, { passive: true });
   document.querySelectorAll("[data-copiar]").forEach((b) => b.addEventListener("click", async () => {
     const t = document.querySelector(b.dataset.copiar).textContent;
-    try { await navigator.clipboard.writeText(t); b.textContent = "Copiado"; } catch { b.textContent = "Selecciónalo y copia"; }
+    try { await navigator.clipboard.writeText(t); b.textContent = "Copiado"; } catch { b.textContent = "Selecciónalo"; }
     setTimeout(() => { b.textContent = "Copiar"; }, 2000);
   }));
-  // selector de temas: la misma captura del escritorio en cada época
   const img = document.getElementById("tema-img");
   document.querySelectorAll("[data-tema]").forEach((b) => b.addEventListener("click", () => {
     document.querySelectorAll("[data-tema]").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
