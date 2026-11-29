@@ -62,8 +62,8 @@ export const projects = [
     stack: ['Python', 'Whisper'] },
 
   // Web
-  { name: 'Sotos Web', url: 'https://github.com/Softsoto/SotosWeb', cat: 'web', image: 'sotos-web',
-    desc: 'Ordenador en la nube: escritorio con ventanas, archivos reales, Office, correo, WhatsApp, mundos compartidos y bóveda cifrada, en cualquier navegador.',
+  { name: 'Sotos Web', url: 'https://github.com/Softsoto/SotosWeb', site: '/sotos-web/', demo: '/sotos-web/demo/', cat: 'web', image: 'sotos-web',
+    desc: 'Tu propia nube con escritorio: archivos, Office, correo, calendario, fotos, intranet de anuncios y bóveda cifrada, en tu servidor o tu NAS.',
     stack: ['React', 'Node.js', 'SQLite', 'Docker'] },
   { name: 'Comanda', cat: 'web', image: 'comanda', url: 'https://github.com/Softsoto/comanda',
     desc: 'Menú digital gratis para pequeños negocios: el cliente arma su pedido desde el celular y llega por WhatsApp.',

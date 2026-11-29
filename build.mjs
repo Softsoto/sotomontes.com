@@ -53,6 +53,8 @@ const card = (p) => {
   const waiting = p.url && pending.includes(p.url.split('/').pop());
   const link = p.play
     ? `<a class="gh" href="${esc(p.play)}">Jugar ↗</a>`
+    : p.site // proyectos con página propia (y demo) en este mismo sitio
+    ? `<a class="gh" href="${esc(p.site)}">Ver el proyecto ↗</a>${p.demo ? ` <a class="gh" href="${esc(p.demo)}">Probar el demo ↗</a>` : ''}`
     : waiting
     ? '<span class="more more-off">Próximamente en GitHub</span>'
     : p.url
