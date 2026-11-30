@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Permisos · SDK de Sotos</title>
+<meta name="description" content="Una app solo puede hacer lo que declara, y la persona lo ve antes de instalarla.">
+<link rel="icon" href="../img/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="sdk.css">
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header class="top">
+  <a class="brand" href="index.html"><img src="../img/logo.svg" alt="" width="28" height="28"><span>sotos</span><span class="brand-sdk">sdk</span></a>
+  <nav class="top-links" aria-label="Sitio"><a href="../">Sotos Web</a><a href="../demo/">Demo</a><a href="sotos-sdk-1.zip" download>Descargar</a></nav>
+</header>
+<div class="layout">
+  <details class="side" open>
+    <summary>Contenido</summary>
+    <nav aria-label="Documentación"><div class="side-grupo"><h2>Empezar</h2><ul><li><a href="index.html">Introducción</a></li><li><a href="inicio.html">Inicio rápido</a></li></ul></div><div class="side-grupo"><h2>Guía</h2><ul><li><a href="manifiesto.html">sotos-app.json</a></li><li><a href="permisos.html" aria-current="page">Permisos</a></li></ul></div><div class="side-grupo"><h2>Referencia</h2><ul><li><a href="api.html">La API</a></li><li><a href="tema.html">Tema y color</a></li><li><a href="seguridad.html">Seguridad</a></li></ul></div><div class="side-grupo"><h2>Ejemplos</h2><ul><li><a href="ejemplo.html">Notas Markdown</a></li></ul></div></nav>
+  </details>
+  <main id="contenido" class="doc">
+    <p class="grupo">Guía</p>
+    <h1>Permisos</h1>
+    <p class="lede">Una app solo puede hacer lo que declara, y la persona lo ve antes de instalarla.</p>
+    
+<div class="tabla-wrap"><table><thead><tr><th scope="col">Permiso</th><th scope="col">Para qué</th></tr></thead><tbody><tr><th scope="row"><code>files.read</code></th><td>Abrir los archivos <b>que la persona elija</b> en el selector o con «Abrir con». La app nunca ve el resto del Drive.</td></tr><tr><th scope="row"><code>files.write</code></th><td>Guardar con «Guardar como» donde la persona elija, y reescribir archivos que ya le dio.</td></tr><tr><th scope="row"><code>storage</code></th><td>Guardar datos propios de la app en la cuenta de cada persona, hasta 8 MB.</td></tr><tr><th scope="row"><code>notify</code></th><td>Mandar avisos a la campana de notificaciones.</td></tr><tr><th scope="row"><code>user</code></th><td>Ver el nombre y el idioma de quien usa la app.</td></tr><tr><th scope="row"><code>net</code></th><td>Conectarse a internet, <b>solo</b> a los sitios declarados en <code>hosts</code>. Solo HTTPS, nunca a la red privada, sin problemas de CORS.</td></tr><tr><th scope="row"><code>microphone</code></th><td>Usar el micrófono; el navegador además se lo pregunta a la persona.</td></tr><tr><th scope="row"><code>camera</code></th><td>Usar la cámara, igual que el micrófono.</td></tr></tbody></table></div>
+<p>Si falta un permiso, la promesa se rechaza con <code>error.code === "permission"</code>.</p>
+<div class="codigo"><div class="codigo-head"><span>js</span><button class="btn-copiar" type="button">Copiar</button></div><pre><code>try { await sotos.notify(&quot;Listo&quot;); }
+catch (e) { if (e.code === &quot;permission&quot;) console.warn(&quot;Falta «notify» en sotos-app.json&quot;); }</code></pre></div>
+    <nav class="pasos" aria-label="Páginas"><a class="paso" href="manifiesto.html"><span>Anterior</span><b>sotos-app.json</b></a><a class="paso sig" href="api.html"><span>Siguiente</span><b>La API</b></a></nav>
+    <footer class="pie">© 2026 Sebastian Sotomontes. SDK con licencia MIT.</footer>
+  </main>
+  
+</div>
+<script>
+  document.querySelectorAll(".btn-copiar").forEach((b) => b.addEventListener("click", async () => {
+    const t = b.closest(".codigo").querySelector("code").textContent;
+    try { await navigator.clipboard.writeText(t); b.textContent = "Copiado"; } catch { b.textContent = "Selecciónalo"; }
+    setTimeout(() => { b.textContent = "Copiar"; }, 2000);
+  }));
+  if (matchMedia("(max-width: 900px)").matches) document.querySelector(".side").removeAttribute("open");
+</script>
+</body>
+</html>

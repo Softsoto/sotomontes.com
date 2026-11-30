@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Notas Markdown · SDK de Sotos</title>
+<meta name="description" content="Una app completa: escribe en Markdown con vista previa al lado.">
+<link rel="icon" href="../img/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="sdk.css">
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header class="top">
+  <a class="brand" href="index.html"><img src="../img/logo.svg" alt="" width="28" height="28"><span>sotos</span><span class="brand-sdk">sdk</span></a>
+  <nav class="top-links" aria-label="Sitio"><a href="../">Sotos Web</a><a href="../demo/">Demo</a><a href="sotos-sdk-1.zip" download>Descargar</a></nav>
+</header>
+<div class="layout">
+  <details class="side" open>
+    <summary>Contenido</summary>
+    <nav aria-label="Documentación"><div class="side-grupo"><h2>Empezar</h2><ul><li><a href="index.html">Introducción</a></li><li><a href="inicio.html">Inicio rápido</a></li></ul></div><div class="side-grupo"><h2>Guía</h2><ul><li><a href="manifiesto.html">sotos-app.json</a></li><li><a href="permisos.html">Permisos</a></li></ul></div><div class="side-grupo"><h2>Referencia</h2><ul><li><a href="api.html">La API</a></li><li><a href="tema.html">Tema y color</a></li><li><a href="seguridad.html">Seguridad</a></li></ul></div><div class="side-grupo"><h2>Ejemplos</h2><ul><li><a href="ejemplo.html" aria-current="page">Notas Markdown</a></li></ul></div></nav>
+  </details>
+  <main id="contenido" class="doc">
+    <p class="grupo">Ejemplos</p>
+    <h1>Notas Markdown</h1>
+    <p class="lede">Una app completa: escribe en Markdown con vista previa al lado.</p>
+    
+<p>Viene en <code>ejemplos/notas-md/</code> dentro del SDK. Abre y guarda archivos <code>.md</code>, recuerda el último que abriste y aparece en «Abrir con» de Archivos.</p>
+<div class="codigo"><div class="codigo-head"><span>json</span><button class="btn-copiar" type="button">Copiar</button></div><pre><code>{
+  &quot;id&quot;: &quot;notas-md&quot;,
+  &quot;name&quot;: &quot;Notas Markdown&quot;,
+  &quot;version&quot;: &quot;1.0.0&quot;,
+  &quot;icon&quot;: &quot;edit_note&quot;,
+  &quot;permissions&quot;: [&quot;files.read&quot;, &quot;files.write&quot;, &quot;storage&quot;, &quot;notify&quot;, &quot;user&quot;],
+  &quot;opens&quot;: [&quot;md&quot;, &quot;markdown&quot;]
+}</code></pre></div>
+<div class="codigo"><div class="codigo-head"><span>js</span><button class="btn-copiar" type="button">Copiar</button></div><pre><code>async function abrir(archivo) {
+  texto.value = await (await sotos.files.read(archivo)).text();
+  actual = archivo; nombre(archivo.name); pintar();
+}
+document.querySelector(&quot;#abrir&quot;).onclick = async () =&gt; {
+  const [f] = await sotos.files.pick({ exts: [&quot;md&quot;, &quot;markdown&quot;, &quot;txt&quot;] });
+  if (f) abrir(f);
+};
+sotos.on(&quot;open&quot;, abrir);   <span class="c-com">// «Abrir con» desde Archivos</span></code></pre></div>
+<div class="codigo"><div class="codigo-head"><span>bash</span><button class="btn-copiar" type="button">Copiar</button></div><pre><code>node sdk/empaquetar-app.mjs sdk/ejemplos/notas-md   <span class="c-com"># → notas-md-1.0.0.zip</span></code></pre></div>
+    <nav class="pasos" aria-label="Páginas"><a class="paso" href="seguridad.html"><span>Anterior</span><b>Seguridad</b></a></nav>
+    <footer class="pie">© 2026 Sebastian Sotomontes. SDK con licencia MIT.</footer>
+  </main>
+  
+</div>
+<script>
+  document.querySelectorAll(".btn-copiar").forEach((b) => b.addEventListener("click", async () => {
+    const t = b.closest(".codigo").querySelector("code").textContent;
+    try { await navigator.clipboard.writeText(t); b.textContent = "Copiado"; } catch { b.textContent = "Selecciónalo"; }
+    setTimeout(() => { b.textContent = "Copiar"; }, 2000);
+  }));
+  if (matchMedia("(max-width: 900px)").matches) document.querySelector(".side").removeAttribute("open");
+</script>
+</body>
+</html>

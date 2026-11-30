@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La API · SDK de Sotos</title>
+<meta name="description" content="Todo está en el objeto global sotos y devuelve promesas.">
+<link rel="icon" href="../img/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="sdk.css">
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header class="top">
+  <a class="brand" href="index.html"><img src="../img/logo.svg" alt="" width="28" height="28"><span>sotos</span><span class="brand-sdk">sdk</span></a>
+  <nav class="top-links" aria-label="Sitio"><a href="../">Sotos Web</a><a href="../demo/">Demo</a><a href="sotos-sdk-1.zip" download>Descargar</a></nav>
+</header>
+<div class="layout">
+  <details class="side" open>
+    <summary>Contenido</summary>
+    <nav aria-label="Documentación"><div class="side-grupo"><h2>Empezar</h2><ul><li><a href="index.html">Introducción</a></li><li><a href="inicio.html">Inicio rápido</a></li></ul></div><div class="side-grupo"><h2>Guía</h2><ul><li><a href="manifiesto.html">sotos-app.json</a></li><li><a href="permisos.html">Permisos</a></li></ul></div><div class="side-grupo"><h2>Referencia</h2><ul><li><a href="api.html" aria-current="page">La API</a></li><li><a href="tema.html">Tema y color</a></li><li><a href="seguridad.html">Seguridad</a></li></ul></div><div class="side-grupo"><h2>Ejemplos</h2><ul><li><a href="ejemplo.html">Notas Markdown</a></li></ul></div></nav>
+  </details>
+  <main id="contenido" class="doc">
+    <p class="grupo">Referencia</p>
+    <h1>La API</h1>
+    <p class="lede">Todo está en el objeto global sotos y devuelve promesas.</p>
+    
+<h2 id="ready">sotos.ready</h2>
+<div class="codigo"><div class="codigo-head"><span>js</span><button class="btn-copiar" type="button">Copiar</button></div><pre><code>const info = await sotos.ready;   <span class="c-com">// { app: { id, name, version }, lang, theme: { dark, accent }, user? }</span></code></pre></div>
+<h2 id="files">sotos.files</h2>
+<p>La persona elige; tu app solo recibe lo que eligió. Un archivo es <code>{ id, name, size, type, ext, mtime }</code>.</p>
+<div class="codigo"><div class="codigo-head"><span>js</span><button class="btn-copiar" type="button">Copiar</button></div><pre><code>const [f] = await sotos.files.pick({ exts: [&quot;md&quot;, &quot;txt&quot;] });       <span class="c-com">// [] si cancela</span>
+const texto = await (await sotos.files.read(f)).text();            <span class="c-com">// Blob</span>
+const nuevo = await sotos.files.save({ name: &quot;nota.md&quot;, data: texto }); <span class="c-com">// «Guardar como» → archivo o null</span>
+await sotos.files.write(nuevo, &quot;contenido nuevo&quot;);                <span class="c-com">// reescribe uno que ya te dieron</span>
+const carpeta = await sotos.files.pickFolder();                   <span class="c-com">// la persona elige una carpeta</span>
+await sotos.files.saveIn(carpeta, { name: &quot;foto.webp&quot;, data: blob });
+const recientes = await sotos.files.recent();                     <span class="c-com">// los que ya le dieron a tu app</span>
+await sotos.files.forget(recientes[0]);</code></pre></div>
+<p>Los archivos que vienen de «Desde este equipo» traen <code>local: true</code>: se leen, pero para guardarlos en Sotos usa <code>files.save</code>.</p>
+<h2 id="storage">sotos.storage</h2>
+<div class="codigo"><div class="codigo-head"><span>js</span><button class="btn-copiar" type="button">Copiar</button></div><pre><code>await sotos.storage.set(&quot;ajustes&quot;, { fuente: 16 });
+const ajustes = await sotos.storage.get(&quot;ajustes&quot;);   <span class="c-com">// null si no existe</span>
+await sotos.storage.remove(&quot;ajustes&quot;);
+const claves = await sotos.storage.keys();</code></pre></div>
+<h2 id="net">sotos.net.fetch</h2>
+<p>Como <code>fetch</code>, pero solo a los sitios de <code>hosts</code>. Las consultas GET iguales se reusan durante un minuto; pasa <code>fresh: true</code> para datos en vivo.</p>
+<div class="codigo"><div class="codigo-head"><span>js</span><button class="btn-copiar" type="button">Copiar</button></div><pre><code>const r = await sotos.net.fetch(&quot;https://api.open-meteo.com/v1/forecast?latitude=4.6&amp;longitude=-74.1&amp;current=temperature_2m&quot;);
+const clima = await r.json();   <span class="c-com">// también r.text() y r.blob()</span></code></pre></div>
+<h2 id="notify">Avisos y ventana</h2>
+<div class="codigo"><div class="codigo-head"><span>js</span><button class="btn-copiar" type="button">Copiar</button></div><pre><code>sotos.notify({ title: &quot;Listo&quot;, body: &quot;Se exportó tu lista&quot; });
+sotos.window.setTitle(&quot;Compras de diciembre&quot;);
+sotos.window.close();</code></pre></div>
+<h2 id="eventos">Eventos</h2>
+<div class="codigo"><div class="codigo-head"><span>js</span><button class="btn-copiar" type="button">Copiar</button></div><pre><code>sotos.on(&quot;theme&quot;, (t) =&gt; console.log(t.dark, t.accent));   <span class="c-com">// cambia en vivo</span>
+sotos.on(&quot;open&quot;, (archivo) =&gt; abrir(archivo));             <span class="c-com">// «Abrir con» desde Archivos</span></code></pre></div>
+<p><code>sotos.on</code> devuelve una función para dejar de escuchar.</p>
+    <nav class="pasos" aria-label="Páginas"><a class="paso" href="permisos.html"><span>Anterior</span><b>Permisos</b></a><a class="paso sig" href="tema.html"><span>Siguiente</span><b>Tema y color</b></a></nav>
+    <footer class="pie">© 2026 Sebastian Sotomontes. SDK con licencia MIT.</footer>
+  </main>
+  <aside class="toc" aria-label="En esta página"><h2>En esta página</h2><ul><li><a href="#ready">sotos.ready</a></li><li><a href="#files">sotos.files</a></li><li><a href="#storage">sotos.storage</a></li><li><a href="#net">sotos.net.fetch</a></li><li><a href="#notify">Avisos y ventana</a></li><li><a href="#eventos">Eventos</a></li></ul></aside>
+</div>
+<script>
+  document.querySelectorAll(".btn-copiar").forEach((b) => b.addEventListener("click", async () => {
+    const t = b.closest(".codigo").querySelector("code").textContent;
+    try { await navigator.clipboard.writeText(t); b.textContent = "Copiado"; } catch { b.textContent = "Selecciónalo"; }
+    setTimeout(() => { b.textContent = "Copiar"; }, 2000);
+  }));
+  if (matchMedia("(max-width: 900px)").matches) document.querySelector(".side").removeAttribute("open");
+</script>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inicio rápido · SDK de Sotos</title>
+<meta name="description" content="De cero a una app instalada en tres pasos.">
+<link rel="icon" href="../img/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="sdk.css">
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header class="top">
+  <a class="brand" href="index.html"><img src="../img/logo.svg" alt="" width="28" height="28"><span>sotos</span><span class="brand-sdk">sdk</span></a>
+  <nav class="top-links" aria-label="Sitio"><a href="../">Sotos Web</a><a href="../demo/">Demo</a><a href="sotos-sdk-1.zip" download>Descargar</a></nav>
+</header>
+<div class="layout">
+  <details class="side" open>
+    <summary>Contenido</summary>
+    <nav aria-label="Documentación"><div class="side-grupo"><h2>Empezar</h2><ul><li><a href="index.html">Introducción</a></li><li><a href="inicio.html" aria-current="page">Inicio rápido</a></li></ul></div><div class="side-grupo"><h2>Guía</h2><ul><li><a href="manifiesto.html">sotos-app.json</a></li><li><a href="permisos.html">Permisos</a></li></ul></div><div class="side-grupo"><h2>Referencia</h2><ul><li><a href="api.html">La API</a></li><li><a href="tema.html">Tema y color</a></li><li><a href="seguridad.html">Seguridad</a></li></ul></div><div class="side-grupo"><h2>Ejemplos</h2><ul><li><a href="ejemplo.html">Notas Markdown</a></li></ul></div></nav>
+  </details>
+  <main id="contenido" class="doc">
+    <p class="grupo">Empezar</p>
+    <h1>Inicio rápido</h1>
+    <p class="lede">De cero a una app instalada en tres pasos.</p>
+    
+<h2 id="crear">1. Crea la app</h2>
+<div class="codigo"><div class="codigo-head"><span>bash</span><button class="btn-copiar" type="button">Copiar</button></div><pre><code>node sdk/crear-app.mjs lista-compras &quot;Lista de compras&quot;   <span class="c-com"># crea la carpeta lista-compras/</span></code></pre></div>
+<p>Quedan listos <code>sotos-app.json</code>, <code>index.html</code>, <code>estilo.css</code> y <code>app.js</code>.</p>
+<h2 id="editar">2. Escribe tu código</h2>
+<p>Carga el SDK en tu HTML y espera a que esté listo:</p>
+<div class="codigo"><div class="codigo-head"><span>html</span><button class="btn-copiar" type="button">Copiar</button></div><pre><code>&lt;script src=&quot;/sdk/sotos-sdk.js&quot;&gt;&lt;/script&gt;
+&lt;script src=&quot;app.js&quot;&gt;&lt;/script&gt;</code></pre></div>
+<div class="codigo"><div class="codigo-head"><span>js</span><button class="btn-copiar" type="button">Copiar</button></div><pre><code>const info = await sotos.ready;   <span class="c-com">// { app, lang, theme: { dark, accent }, user? }</span>
+document.querySelector(&quot;h1&quot;).textContent = &quot;Hola, &quot; + (info.user?.name || &quot;mundo&quot;);</code></pre></div>
+<h2 id="empaquetar">3. Empaqueta e instala</h2>
+<div class="codigo"><div class="codigo-head"><span>bash</span><button class="btn-copiar" type="button">Copiar</button></div><pre><code>node sdk/empaquetar-app.mjs lista-compras   <span class="c-com"># → lista-compras-1.0.0.zip</span></code></pre></div>
+<p>Sube el <code>.zip</code> en <b>Administración → Apps → Instalar una app (.zip)</b>. La app aparece en la Tienda y cada persona la agrega a su cuenta.</p>
+<p>Para actualizarla, sube la versión nueva: reemplaza a la anterior y conserva los datos de cada persona.</p>
+<h2 id="probar">Probar mientras desarrollas</h2>
+<ol>
+  <li>Arranca Sotos en tu equipo.</li>
+  <li>Para cada cambio, vuelve a empaquetar y subir el <code>.zip</code>.</li>
+  <li>Los errores de tu app aparecen en la consola del navegador, en el marco de la app.</li>
+</ol>
+    <nav class="pasos" aria-label="Páginas"><a class="paso" href="index.html"><span>Anterior</span><b>Introducción</b></a><a class="paso sig" href="manifiesto.html"><span>Siguiente</span><b>sotos-app.json</b></a></nav>
+    <footer class="pie">© 2026 Sebastian Sotomontes. SDK con licencia MIT.</footer>
+  </main>
+  <aside class="toc" aria-label="En esta página"><h2>En esta página</h2><ul><li><a href="#crear">1. Crea la app</a></li><li><a href="#editar">2. Escribe tu código</a></li><li><a href="#empaquetar">3. Empaqueta e instala</a></li><li><a href="#probar">Probar mientras desarrollas</a></li></ul></aside>
+</div>
+<script>
+  document.querySelectorAll(".btn-copiar").forEach((b) => b.addEventListener("click", async () => {
+    const t = b.closest(".codigo").querySelector("code").textContent;
+    try { await navigator.clipboard.writeText(t); b.textContent = "Copiado"; } catch { b.textContent = "Selecciónalo"; }
+    setTimeout(() => { b.textContent = "Copiar"; }, 2000);
+  }));
+  if (matchMedia("(max-width: 900px)").matches) document.querySelector(".side").removeAttribute("open");
+</script>
+</body>
+</html>

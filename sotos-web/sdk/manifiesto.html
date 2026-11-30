@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>sotos-app.json · SDK de Sotos</title>
+<meta name="description" content="El manifiesto dice quién es tu app y qué puede hacer.">
+<link rel="icon" href="../img/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="sdk.css">
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header class="top">
+  <a class="brand" href="index.html"><img src="../img/logo.svg" alt="" width="28" height="28"><span>sotos</span><span class="brand-sdk">sdk</span></a>
+  <nav class="top-links" aria-label="Sitio"><a href="../">Sotos Web</a><a href="../demo/">Demo</a><a href="sotos-sdk-1.zip" download>Descargar</a></nav>
+</header>
+<div class="layout">
+  <details class="side" open>
+    <summary>Contenido</summary>
+    <nav aria-label="Documentación"><div class="side-grupo"><h2>Empezar</h2><ul><li><a href="index.html">Introducción</a></li><li><a href="inicio.html">Inicio rápido</a></li></ul></div><div class="side-grupo"><h2>Guía</h2><ul><li><a href="manifiesto.html" aria-current="page">sotos-app.json</a></li><li><a href="permisos.html">Permisos</a></li></ul></div><div class="side-grupo"><h2>Referencia</h2><ul><li><a href="api.html">La API</a></li><li><a href="tema.html">Tema y color</a></li><li><a href="seguridad.html">Seguridad</a></li></ul></div><div class="side-grupo"><h2>Ejemplos</h2><ul><li><a href="ejemplo.html">Notas Markdown</a></li></ul></div></nav>
+  </details>
+  <main id="contenido" class="doc">
+    <p class="grupo">Guía</p>
+    <h1>sotos-app.json</h1>
+    <p class="lede">El manifiesto dice quién es tu app y qué puede hacer.</p>
+    
+<div class="codigo"><div class="codigo-head"><span>json</span><button class="btn-copiar" type="button">Copiar</button></div><pre><code>{
+  &quot;id&quot;: &quot;lista-compras&quot;,
+  &quot;name&quot;: &quot;Lista de compras&quot;,
+  &quot;version&quot;: &quot;1.0.0&quot;,
+  &quot;description&quot;: &quot;Una frase que diga qué hace.&quot;,
+  &quot;author&quot;: &quot;Tu nombre&quot;,
+  &quot;icon&quot;: &quot;shopping_cart&quot;,
+  &quot;color&quot;: &quot;#4f7a3a&quot;,
+  &quot;category&quot;: &quot;Productividad&quot;,
+  &quot;entry&quot;: &quot;index.html&quot;,
+  &quot;width&quot;: 900,
+  &quot;height&quot;: 620,
+  &quot;permissions&quot;: [&quot;storage&quot;, &quot;notify&quot;],
+  &quot;opens&quot;: [],
+  &quot;hosts&quot;: [],
+  &quot;homepage&quot;: &quot;https://…&quot;
+}</code></pre></div>
+<h2 id="campos">Campos</h2>
+<div class="tabla-wrap"><table><thead><tr><th scope="col">Campo</th><th scope="col">Qué es</th></tr></thead><tbody><tr><th scope="row"><code>id</code></th><td>2 a 30 letras minúsculas, números o guiones. Único en el servidor; no puede ser el de una app de Sotos.</td></tr><tr><th scope="row"><code>name</code></th><td>El nombre que se ve en la Tienda y en la ventana (hasta 40 caracteres).</td></tr><tr><th scope="row"><code>version</code></th><td><code>mayor.menor.parche</code>, por ejemplo <code>1.0.0</code>.</td></tr><tr><th scope="row"><code>icon</code></th><td>Un ícono de Material Symbols, por ejemplo <code>edit_note</code>.</td></tr><tr><th scope="row"><code>color</code></th><td>Color de la ficha del ícono, en hexadecimal.</td></tr><tr><th scope="row"><code>entry</code></th><td>La página que se abre. Por defecto <code>index.html</code>; rutas relativas dentro de la app.</td></tr><tr><th scope="row"><code>width</code>, <code>height</code></th><td>Tamaño inicial de la ventana.</td></tr><tr><th scope="row"><code>permissions</code></th><td>Lo que la app puede pedir. Se muestran en la Tienda antes de instalarla.</td></tr><tr><th scope="row"><code>opens</code></th><td>Extensiones que sabe abrir (<code>["md","txt"]</code>). Aparece «Abrir con» en Archivos. Requiere <code>files.read</code>.</td></tr><tr><th scope="row"><code>hosts</code></th><td>Sitios de internet a los que se conecta, con el permiso <code>net</code>.</td></tr></tbody></table></div>
+    <nav class="pasos" aria-label="Páginas"><a class="paso" href="inicio.html"><span>Anterior</span><b>Inicio rápido</b></a><a class="paso sig" href="permisos.html"><span>Siguiente</span><b>Permisos</b></a></nav>
+    <footer class="pie">© 2026 Sebastian Sotomontes. SDK con licencia MIT.</footer>
+  </main>
+  
+</div>
+<script>
+  document.querySelectorAll(".btn-copiar").forEach((b) => b.addEventListener("click", async () => {
+    const t = b.closest(".codigo").querySelector("code").textContent;
+    try { await navigator.clipboard.writeText(t); b.textContent = "Copiado"; } catch { b.textContent = "Selecciónalo"; }
+    setTimeout(() => { b.textContent = "Copiar"; }, 2000);
+  }));
+  if (matchMedia("(max-width: 900px)").matches) document.querySelector(".side").removeAttribute("open");
+</script>
+</body>
+</html>
