@@ -1,9 +1,9 @@
 /* Hallmark · shape: self-hosted product page (full-bleed photo hero, product screenshot overlapping it, counts grid, install block, alternating feature rows, theme switcher, uses, security, plans and comparison, faq, link-column footer) · genre: modern-minimal · theme: custom (by request: like chevereto.com) · job: try · idea: "a big landscape photo opens the page, the real desktop rises out of it"
- * paper: oklch(9% 0.006 250) · accent: oklch(66% 0.14 235) · display: Onest 800 · body: Onest · hero: full-bleed Grand Canyon photo with a scrim, centred headline and two pill actions · nav: transparent over the photo, solid on scroll · footer: brand block and three link columns · imagery: public-domain canyon photo plus real screenshots · signature: the desktop screenshot rising out of the canyon photo
+ * paper: oklch(9% 0.006 250) · accent: oklch(66% 0.14 235) · display: Onest 800 · body: Onest · hero: full-bleed night sky photo over Lake McDonald with a scrim, centred headline and two pill actions · nav: transparent over the photo, solid on scroll · footer: brand block and three link columns · imagery: public-domain night lake photo plus real screenshots · signature: the desktop screenshot rising out of the night lake photo
  * axes: dark/grotesk-sans/cool · posture: near-black with one sky-blue signal · contrast: pass · fold: pass · v2.0.0 */
-/* Hallmark · pre-emit critique: P4 H5 E4 S4 R4 V4 · weakest: S, the anatomy follows the owner's reference; the canyon photo and the theme switcher carry it */
+/* Hallmark · pre-emit critique: P4 H5 E4 S4 R4 V4 · weakest: S, the anatomy follows the owner's reference; the night lake photo and the theme switcher carry it */
 /* Hallmark · dismissed 58 · product page with install, plans and a comparison table · the owner asked for the self-hosted product anatomy */
-/* Hallmark · waive 79 · the canyon photo fills the hero and the real desktop screenshot rises into its lower third · the owner asked for the reference layout: a big landscape photo, centred head, screenshot overlapping */
+/* Hallmark · waive 79 · the night lake photo fills the hero and the real desktop screenshot rises into its lower third · the owner asked for the reference layout: a big landscape photo, centred head, screenshot overlapping */
 /* Hallmark · waive 77 · install block and faq are centred narrow columns on purpose · a terminal and an accordion read best at a short measure */
 /* Hallmark · dismissed 58 · the 99-word screen is the footer's link columns and the photo credit · links, not prose */@import url("./tokens.css");
 @import url("./base.css");
@@ -56,7 +56,7 @@ ul { list-style: none; margin: 0; padding: 0; }
 
 /* portada: foto del Gran Cañón a todo lo ancho */
 .hero { position: relative; min-height: min(88svh, 820px); display: grid; align-items: center; isolation: isolate; padding-block: var(--space-4xl); }
-.hero-foto { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 45%; z-index: -2; }
+.hero-foto { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 62%; z-index: -2; }
 .hero::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(var(--color-scrim-top), var(--color-scrim) 55%, var(--color-paper)); }
 .hero-in { padding-block: var(--nav-h) var(--space-3xl); text-align: center; display: grid; justify-items: center; gap: var(--space-md); }
 .hero h1 { text-shadow: 0 2px 18px var(--color-scrim); color: var(--color-white); font-size: clamp(2.3rem, 1.4rem + 3.6vw, 4rem); max-width: 18ch; }

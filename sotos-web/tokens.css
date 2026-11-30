@@ -11,7 +11,7 @@
   --color-paper: oklch(9% 0.006 250); --color-paper-2: oklch(13% 0.008 250); --color-paper-3: oklch(17% 0.01 250);
   --color-ink: oklch(96% 0.005 250); --color-ink-2: oklch(84% 0.008 250); --color-muted: oklch(68% 0.01 250);
   --color-rule: oklch(27% 0.012 250); --color-white: oklch(98.5% 0.003 250); --color-black: oklch(12% 0.006 250);
-  --color-scrim: oklch(9% 0.006 250 / 0.42); --color-scrim-top: oklch(9% 0.006 250 / 0.18);
+  --color-scrim: oklch(9% 0.006 250 / 0.3); --color-scrim-top: oklch(9% 0.006 250 / 0.05);
   --color-accent: oklch(66% 0.14 235); --color-accent-hover: oklch(72% 0.13 235); --color-accent-ink: oklch(14% 0.02 250); --color-focus: oklch(80% 0.12 235);
   --font-display: "Onest", ui-sans-serif, system-ui, sans-serif; --font-body: "Onest", ui-sans-serif, system-ui, sans-serif; --font-mono: "JetBrains Mono", ui-monospace, monospace; --font-outlier: var(--font-body);
   --radius-card: 14px; --radius-btn: 999px; --radius-pill: 999px; --rule-hair: 1px; --shadow-card: none;
