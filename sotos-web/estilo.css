@@ -156,9 +156,9 @@ section { padding: var(--space-4xl) 0; }
 .ficha-sdk:hover { background: var(--color-rule); }
 .ficha-sdk:active { transform: translateY(1px); }
 .redes { display: flex; gap: var(--space-sm); margin-top: var(--space-md); }
-.redes a { display: grid; place-items: center; width: 44px; height: 44px; color: var(--color-muted); }
+.redes a { display: inline-flex; align-items: center; gap: var(--space-xs); min-height: 44px; color: var(--color-ink-2); text-decoration: none; font-weight: 600; font-size: var(--text-sm); }
 .redes a:hover { color: var(--color-white); }
-.redes svg { width: 24px; height: 24px; fill: currentColor; }
+.redes svg { width: 30px; height: 30px; fill: currentColor; flex: none; }
 .pie-cols { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-lg); }
 .pie h3 { font-size: var(--text-sm); color: var(--color-ink); margin-bottom: var(--space-sm); }
 .pie-cols ul { display: grid; gap: var(--space-2xs); }
