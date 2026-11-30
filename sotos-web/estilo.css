@@ -148,6 +148,9 @@ section { padding: var(--space-4xl) 0; }
 .pie-in { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: var(--space-2xl); }
 .pie-marca { display: grid; gap: var(--space-sm); align-content: start; }
 .pie-marca p { color: var(--color-muted); font-size: var(--text-sm); }
+.sello-sdk { justify-self: start; display: inline-flex; align-items: center; gap: var(--space-xs); min-height: 44px; padding: 0 var(--space-sm); border: 1px solid var(--color-rule); border-radius: var(--radius-card); color: var(--color-ink); text-decoration: none; font: 800 var(--text-md)/1 var(--font-display); transition: border-color var(--dur-short) var(--ease-out); }
+.sello-sdk b { font: 400 var(--text-sm)/1 var(--font-mono); color: var(--color-accent); }
+.sello-sdk:hover { border-color: var(--color-accent); color: var(--color-white); }
 .pie-cols { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-lg); }
 .pie h3 { font-size: var(--text-sm); color: var(--color-ink); margin-bottom: var(--space-sm); }
 .pie-cols ul { display: grid; gap: var(--space-2xs); }
