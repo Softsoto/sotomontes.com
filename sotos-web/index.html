@@ -14,7 +14,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="img/ondas-noche-2560.jpg" imagesrcset="img/ondas-noche-1280.jpg 1280w, img/ondas-noche-2560.jpg 2560w" imagesizes="100vw">
-<link rel="stylesheet" href="estilo.css?v=20261212">
+<link rel="stylesheet" href="estilo.css?v=20261212b">
 </head>
 <body>
 <a class="skip" href="#contenido">Saltar al contenido</a>
@@ -50,7 +50,7 @@
   </section>
 
   <div class="container producto">
-    <img src="img/escritorio.jpg?v=20261212" alt="El escritorio de Sotos en el tema Moderno, con la ventana de Archivos, el dock flotante y los widgets de reloj y clima sobre el fondo Ondas" width="1600" height="1000">
+    <img src="img/escritorio.webp?v=20261212b" alt="El escritorio de Sotos en el tema Moderno, con la ventana de Archivos, el dock flotante y los widgets de reloj y clima sobre el fondo Ondas" width="1656" height="1114">
   </div>
 
   <section class="cifras" aria-labelledby="cifras-t">
@@ -86,7 +86,7 @@
   <section class="funciones" id="funciones">
     <div class="container">
       <div class="func">
-        <img class="func-shot" src="img/archivos.jpg?v=20261212" alt="La app Archivos de Sotos con carpetas y documentos" width="1600" height="1000" loading="lazy">
+        <img class="func-shot" src="img/archivos.webp?v=20261212b" alt="La app Archivos de Sotos con carpetas y documentos" width="1656" height="1114" loading="lazy">
         <div class="func-text">
           <h2>Tus archivos, como en tu PC</h2>
           <p>Arrastra carpetas enteras, guarda versiones y comparte con enlaces que piden contraseña o vencen solos.</p>
@@ -94,7 +94,7 @@
         </div>
       </div>
       <div class="func inv">
-        <img class="func-shot" src="img/word.jpg?v=20261212" alt="Un documento de Word abierto en el editor de Sotos" width="1600" height="1000" loading="lazy">
+        <img class="func-shot" src="img/word.webp?v=20261212b" alt="Un documento de Word abierto en el editor de Sotos" width="1656" height="1114" loading="lazy">
         <div class="func-text">
           <h2>Word, Excel y PowerPoint reales</h2>
           <p>Abre y guarda .docx, .xlsx y .pptx con fórmulas que se recalculan solas.</p>
@@ -102,7 +102,7 @@
         </div>
       </div>
       <div class="func">
-        <img class="func-shot" src="img/correo.jpg?v=20261212" alt="El correo de Sotos con la bandeja de entrada y un mensaje abierto" width="1600" height="1000" loading="lazy">
+        <img class="func-shot" src="img/correo.webp?v=20261212b" alt="El correo de Sotos con la bandeja de entrada y un mensaje abierto" width="1656" height="1114" loading="lazy">
         <div class="func-text">
           <h2>Tu equipo, al día</h2>
           <p>Correo, calendario y contactos que se sincronizan con el celular, y anuncios para todo el equipo.</p>
@@ -110,7 +110,7 @@
         </div>
       </div>
       <div class="func inv">
-        <img class="func-shot" src="img/almacenamiento.jpg?v=20261212" alt="La app Almacenamiento de Sotos con alertas de un disco, volúmenes y la lista de discos del NAS" width="1600" height="1000" loading="lazy">
+        <img class="func-shot" src="img/almacenamiento.webp?v=20261212b" alt="La app Almacenamiento de Sotos con alertas de un disco, volúmenes y la lista de discos del NAS" width="1656" height="1114" loading="lazy">
         <div class="func-text">
           <h2>Tu NAS, bajo control</h2>
           <p>Salud de los discos, RAID, carpetas compartidas, instantáneas y copias, con alertas cuando algo falla.</p>
@@ -139,7 +139,7 @@
         </div>
       </div>
       <figure class="temas-shot">
-        <img id="tema-img" src="img/tema-ondas.jpg?v=20261212" alt="El escritorio de Sotos con el tema Moderno con el fondo Ondas, en modo claro" width="1600" height="1000" loading="lazy">
+        <img id="tema-img" src="img/tema-ondas.webp?v=20261212b" alt="El escritorio de Sotos con el tema Moderno con el fondo Ondas, en modo claro" width="1656" height="1114" loading="lazy">
       </figure>
     </div>
   </section>
@@ -243,7 +243,7 @@
   const img = document.getElementById("tema-img");
   document.querySelectorAll("[data-tema]").forEach((b) => b.addEventListener("click", () => {
     document.querySelectorAll("[data-tema]").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
-    img.src = "img/" + b.dataset.tema + ".jpg?v=20261212"; img.alt = "El escritorio de Sotos con " + b.dataset.alt;
+    img.src = "img/" + b.dataset.tema + ".webp?v=20261212b"; img.alt = "El escritorio de Sotos con " + b.dataset.alt;
   }));
 </script>
 </body>
