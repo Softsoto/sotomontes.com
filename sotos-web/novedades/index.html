@@ -1,0 +1,756 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Novedades de Sotos Web</title>
+<meta name="description" content="Todo lo nuevo en cada versión de Sotos, de la más reciente a la primera.">
+<link rel="icon" href="../img/logo.svg" type="image/svg+xml">
+<link rel="canonical" href="https://sotomontes.com/sotos-web/novedades/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../sdk/sdk.css?v=20261212">
+<link rel="stylesheet" href="novedades.css?v=20261212">
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header class="top">
+  <a class="brand" href="../"><img src="../img/logo.svg" alt="" width="28" height="28"><span>sotos</span></a>
+  <nav class="top-links" aria-label="Sitio"><a href="../">Sotos Web</a><a href="../demo/">Demo</a><a href="https://github.com/Softsoto/SotosWeb/releases/latest">Descargar</a></nav>
+</header>
+<div class="layout layout-novedades">
+  <details class="side" open>
+    <summary>Versiones</summary>
+    <nav aria-label="Versiones"><div class="side-grupo"><h2>Ahora</h2><ul><li><a href="#v-en-desarrollo">En desarrollo</a></li></ul></div><div class="side-grupo"><h2>Sotos 3</h2><ul><li><a href="#v-3-11-0">3.11.0</a></li><li><a href="#v-3-10-1">3.10.1</a></li><li><a href="#v-3-10-0">3.10.0</a></li><li><a href="#v-3-9-1">3.9.1</a></li><li><a href="#v-3-9-0">3.9.0</a></li><li><a href="#v-3-8-0">3.8.0</a></li><li><a href="#v-3-7-0">3.7.0</a></li><li><a href="#v-3-6-9">3.6.9</a></li><li><a href="#v-3-6-8">3.6.8</a></li><li><a href="#v-3-6-7">3.6.7</a></li><li><a href="#v-3-6-6">3.6.6</a></li><li><a href="#v-3-6-5">3.6.5</a></li><li><a href="#v-3-6-4">3.6.4</a></li><li><a href="#v-3-6-3">3.6.3</a></li><li><a href="#v-3-6-2">3.6.2</a></li><li><a href="#v-3-6-1">3.6.1</a></li><li><a href="#v-3-6">3.6</a></li><li><a href="#v-3-5-1">3.5.1</a></li><li><a href="#v-3-5">3.5</a></li><li><a href="#v-3-4">3.4</a></li><li><a href="#v-3-3">3.3</a></li><li><a href="#v-3-2">3.2</a></li><li><a href="#v-3-1">3.1</a></li><li><a href="#v-3-0">3.0</a></li></ul></div><div class="side-grupo"><h2>Sotos 2</h2><ul><li><a href="#v-2-3">2.3</a></li><li><a href="#v-2-2">2.2</a></li><li><a href="#v-2-1">2.1</a></li><li><a href="#v-2-0">2.0</a></li></ul></div></nav>
+  </details>
+  <main id="contenido" class="doc">
+    <p class="grupo">Historial</p>
+    <h1>Novedades</h1>
+    <p class="lede">Todo lo nuevo en cada versión de Sotos, de la más reciente a la primera.</p>
+<section class="version" id="v-en-desarrollo" aria-labelledby="v-en-desarrollo-t">
+<h2 id="v-en-desarrollo-t">En desarrollo</h2>
+<h3>Nuevo</h3>
+<ul><li><b>Moderno es el tema principal.</b>
+<ul><li>Las cuentas nuevas, los invitados y el demo arrancan en Moderno, con acento azul y transparencias.
+</li><li>Fondo nuevo <b>Ondas</b>, en 4K y hecho para Sotos, con dos variantes: <b>Ondas de noche</b> y <b>Laguna</b>.
+</li><li>La pantalla de acceso y las apps de la Tienda también toman sus colores (el SDK informa el tema en <code>html[data-sotos-skin]</code>).
+</li><li>Clásico y Studio siguen disponibles en Ajustes → Apariencia.
+</li></ul>
+</li><li><b>Raspberry Pi</b>:
+<ul><li>el instalador reconoce el modelo, revisa la memoria, avisa si el sistema es de 32 bits o si los datos quedarían en la microSD, y explica por qué una Pi Zero o 1 no sirve;
+</li><li>guía nueva en <code>docs/RASPBERRY.md</code>.
+</li></ul>
+</li><li><b>Motor de almacenamiento</b>:
+<ul><li>se instala también cuando Sotos se instaló con <code>instalar-sotos.sh</code> (con tu usuario), no solo en modo servidor;
+</li><li>opciones <code>--usuario</code> y <code>--datos</code>;
+</li><li>el motor vive en <code>/opt/sotos-storage</code> y el servicio usa la ruta real de Node.
+</li></ul>
+</li><li><b>Documentación del motor</b>, reescrita en español: arquitectura, primeros pasos, seguridad, alertas, instantáneas y copias, registro, archivos que crea, todas las operaciones de la API y problemas frecuentes.
+</li><li><b>Cinco apps nuevas</b>:
+<ul><li><b>Convertidor</b>: video, audio e imágenes (MP4, WebM, MP3, M4A, Opus, FLAC, WAV, JPG, PNG, WebP) con ffmpeg en el servidor; también con clic derecho → «Convertir a…». El resultado queda junto al original, respeta la cuota y avisa si tardó más de un minuto.
+</li><li><b>Autenticador</b> (Tienda): códigos de dos pasos (TOTP) en una bóveda cifrada con clave maestra; se agregan por enlace <code>otpauth://</code>, clave o imagen del QR; copia con limpieza del portapapeles, cierre automático y respaldo <code>.soto</code>.
+</li><li><b>Grabadora</b>: notas de voz que se guardan en la carpeta Grabaciones.
+</li><li><b>Prueba de velocidad</b>: latencia, bajada y subida entre tu equipo y tu servidor.
+</li><li><b>Contenedores</b> (administradores): estado, consumo, encender, apagar, reiniciar y registro de los servicios de Sotos en Docker. Solo actúa sobre los contenedores de Sotos.
+</li></ul>
+</li><li><b>DNS dinámico</b> (administradores): DuckDNS, No-IP, Dynu, FreeDNS y Cloudflare. Revisa la IP pública cada 5 minutos, actualiza solo cuando cambia (y una vez al día de todos modos), guarda las claves cifradas y avisa una vez si falla.
+</li><li><b>Línea de tiempo</b> del diseño en <code>docs/LINEA-DE-TIEMPO.md</code>, desde el prototipo del 13 de noviembre hasta hoy.
+</li><li>Capturas del README nuevas, con Moderno, el fondo Ondas y doble resolución.
+</li><li>Historial de cambios más fácil de leer: los puntos largos se separan en listas.
+</li><li><b>Guía de creación de temas</b> en <code>docs/GUIA-DE-TEMAS.md</code>: Studio, formato <code>.json</code>, íconos, dock, transparencias, fondos, variables CSS, celular y cómo preparar un tema con imágenes hechas por IA.
+</li><li>La pantalla de carga, el ícono de la app instalable y el color del navegador en el celular pasan al azul de Moderno (el papel queda para Clásico).
+</li><li>Capturas del README dentro de una ventana de navegador, con el banner y el homenaje a inevio rehechos en el estilo de Moderno.
+</li></ul>
+<h3>Arreglos</h3>
+<ul><li>La partición de arranque de la Raspberry (<code>/boot/firmware</code>) cuenta como disco del sistema.
+</li><li><code>SOTOS_STORAGE_PROTECT</code> ya no se rompía con rutas de Windows (<code>C:\…</code>).
+</li><li>La prueba de desmontar ya no dependía del sistema operativo: fallaba en GitHub (Linux).
+</li><li><b>Word, Excel y PowerPoint ya no muestran un error cuando Euro-Office u ONLYOFFICE no responden</b> (por ejemplo, con Docker apagado):
+<ul><li>Sotos revisa cada 20 segundos si el servidor de documentos está vivo y, si no, abre el editor propio con un aviso.
+</li><li>Si el editor externo falla a mitad de camino, cambia solo al propio.
+</li></ul>
+</li><li><b>El celular toma el tema</b>: la pantalla de inicio usa «Bahía» por defecto y los colores y transparencias del tema elegido, en vez de colores fijos oscuros.
+</li><li>Ajustes → Apariencia → Transparencias mostraba la palabra «SQUARE» en lugar del ícono de «Sólido».
+</li><li>La ventana del Convertidor se titulaba con el nombre del archivo en vez de «Convertidor».
+</li><li>El crédito de la foto «Valle verde» mostraba letras dañadas («RodrÃ­guez»).
+</li><li>Las fechas salían con todas las palabras en mayúscula («Sábado, 12 De Diciembre»); ahora solo la primera («Sábado, 12 de diciembre»).
+</li><li>La bienvenida del demo todavía hablaba del navegador con proxy, que se quitó en la 3.10.
+</li></ul>
+</section>
+<section class="version" id="v-3-11-0" aria-labelledby="v-3-11-0-t">
+<h2 id="v-3-11-0-t">3.11.0 <span class="fecha">11 de diciembre de 2026</span></h2>
+<p class="aviso"><b>Vuelve a ser MIT.</b> Sotos completo (escritorio, servidor, motor de almacenamiento y SDK) es otra vez software libre con licencia MIT.</p>
+<h3>Nuevo</h3>
+<ul><li><b>Almacenamiento (NAS)</b>: Sotos Storage Engine, un servicio aparte que administra los discos de un mini PC con Debian 13.
+<ul><li>Salud SMART, volúmenes, RAID 1/5/6/10 con mdadm y pools Btrfs.
+</li><li>Carpetas compartidas por SMB y SFTP enjaulado; usuarios y grupos del NAS, ACL y cuotas.
+</li><li>Instantáneas programadas, con recuperación que nunca sobrescribe, y copias a otro disco u otro NAS por SSH.
+</li><li>Alertas a los administradores y un registro encadenado de cada operación.
+</li><li>Lo que borra datos pide escribir el nombre del disco.
+</li><li>Nueva app <b>Almacenamiento</b> (solo administradores, también en el celular). Instalación: <code>sudo storage/instalar.sh</code>.
+</li></ul>
+</li><li><b>Transparencias</b>: en Moderno y Studio la barra, el dock, el lanzador, los paneles y los títulos de las ventanas son de vidrio esmerilado que toma el color del fondo. Ajustes → Apariencia → Transparencias (Sí / Sólido); respeta &quot;reducir transparencia&quot; del sistema.
+</li><li><b>Íconos con volumen</b>: los íconos de Moderno tienen degradado, luz y sombra del símbolo.
+</li><li><b>Tres personalidades</b> (Ajustes → Apariencia):
+<ul><li><b>Clásico</b>: Sotos, Grafito y los temas de época, como hasta ahora.
+</li><li><b>Moderno</b>: azul noche plano, dock flotante, lanzador con buscador y categorías, y ajustes rápidos con el estado del servidor, las direcciones de la red, el almacenamiento y atajos.
+</li><li><b>Studio</b>: tu propio tema, con colores de barra, dock, paneles y texto (avisa si el texto no se lee), fondo, dock flotante, en barra o en riel, forma de los íconos, esquinas, letra y sonidos. Hasta 8 temas guardados, exportar e importar en .json y cuatro temas para empezar.
+</li></ul>
+</li><li><b>Cielos</b>: cinco fondos nuevos dibujados por código, con nubes de algodón, atardecer, ciudad de noche, vía láctea y mar de nubes.
+</li><li><b>Moderno, más completo</b>:
+<ul><li>la barra de arriba pasa a una bandeja abajo a la derecha (avisos, sincronización, ajustes rápidos, cuenta y hora con fecha), y sus paneles se abren hacia arriba;
+</li><li>íconos propios de color vivo con glifo blanco a dos tonos para todas las apps de la casa.
+</li></ul>
+</li><li><b>WhatsApp personal integrado.</b> El propio servidor instala, enciende y vigila el servicio de WhatsApp (Administración → Servicios → WhatsApp personal), sin Docker ni scripts aparte. Si se cae, se reinicia solo, y vuelve a encenderse con Sotos.
+</li><li><b>Terminal sotos-sh 3</b>:
+<ul><li>tuberías, <code>&amp;&amp;</code>, <code>||</code>, <code>;</code>, redirecciones (<code>&gt;</code>, <code>&gt;&gt;</code>), comodines, variables, <code>True</code> y alias;
+</li><li>unos 40 comandos: <code>find</code>, <code>grep</code>, <code>sort</code>, <code>uniq</code>, <code>cut</code>, <code>tr</code>, <code>zip</code>/<code>unzip</code>, entre otros.
+</li></ul>
+</li><li><b>Accesos directos en el escritorio</b> para carpetas y apps: se arrastran o se usa «Mostrar en el escritorio».
+</li><li><b>App DNS</b>: consultas, velocidad de 1.1.1.1 frente a otros y guías por dispositivo.
+</li><li><b>Compresor</b>:
+<ul><li>abre imágenes <code>.iso</code>;
+</li><li>ya no extrae una carpeta dentro de otra;
+</li><li>conserva las carpetas vacías;
+</li><li>comprime con DEFLATE.
+</li></ul>
+</li><li><b>Esquema de sonidos Grafito.</b>
+</li><li><b>Pruebas de carga</b> (<code>scripts/carga.mjs</code>) y documentación de arquitectura y continuidad (<code>docs/</code>).
+</li><li><b>Tres pantallas de inicio para el celular</b> (Ajustes → Apariencia → En el celular):
+<ul><li><b>Bahía:</b> páginas de apps, reloj con tu almacenamiento, cuatro favoritas abajo y una barra para volver al inicio.
+</li><li><b>Mosaico vivo:</b> mosaicos de colores con reloj, calendario y almacenamiento que se actualizan, y la lista de la A a la Z deslizando a un lado.
+</li><li><b>Cajón:</b> reloj, buscador, tarjeta de tu nube, cinco favoritas y el cajón con todas las apps; botones atrás, inicio y apps abiertas.
+</li><li>Clásico sigue siendo el de siempre.
+</li></ul>
+</li></ul>
+<h3>Mejoras</h3>
+<ul><li><b>Casi tres veces más peticiones por segundo:</b> SQLite en modo WAL con <code>synchronous=NORMAL</code>.
+</li><li><b>Muchos inicios de sesión a la vez ya no frenan las subidas.</b>
+</li></ul>
+<h3>Quitado</h3>
+<ul><li><b>El Navegador propio, su proxy (<code>px.mjs</code>) y el navegador virtual (Neko).</b> Los enlaces, búsquedas y accesos directos se abren en una pestaña nueva de tu navegador. Los reproductores oficiales (YouTube, Spotify, mapas) siguen dentro de Sotos.
+<ul><li>Ya no hacen falta <code>PX_PORT</code>, <code>PX_HOST</code>, <code>PX_PUBLIC</code>, <code>PX_DOMAIN</code> ni el subdominio <code>px.</code>. Si los tienes configurados, puedes borrarlos.
+</li></ul>
+</li></ul>
+</section>
+<section class="version" id="v-3-10-1" aria-labelledby="v-3-10-1-t">
+<h2 id="v-3-10-1-t">3.10.1 <span class="fecha">2 de diciembre de 2026</span></h2>
+<h3>Arreglo</h3>
+<ul><li><b>La actualización a 3.10.0 no arrancaba en Docker, NAS y servidores instalados desde el paquete:</b> el paquete no traía <code>apps-casa.js</code>, que el servidor necesita, y el actualizador volvía a la versión anterior con «Cannot find module …/apps-casa.js».
+<ul><li>El empaquetador ahora incluye solo todo lo que el servidor importa del escritorio y prueba que el paquete arranque antes de firmarlo; si no arranca, no se publica.
+</li></ul>
+</li></ul>
+<h3>También en esta versión</h3>
+<ul><li>Modo oscuro en carbón frío con acento azul y fondo Noche.
+</li><li>Demo: «Empezar» abre el recorrido guiado; el clima de ejemplo se marca como tal.
+</li><li>SDK: tipos con los permisos <code>net</code>, <code>microphone</code> y <code>camera</code>.
+</li></ul>
+</section>
+<section class="version" id="v-3-10-0" aria-labelledby="v-3-10-0-t">
+<h2 id="v-3-10-0-t">3.10.0 <span class="fecha">29 de noviembre de 2026</span></h2>
+<p class="aviso"><b>Cambio de licencia.</b> Desde esta versión Sotos es software comercial: gratis para uso personal y de prueba; venderlo, redistribuirlo u ofrecerlo como servicio requiere una licencia comercial. Las versiones 3.9.1 y anteriores siguen siendo MIT. El SDK para crear apps (<code>sdk/</code>) sigue siendo MIT. Ver <a href="https://github.com/Softsoto/SotosWeb/blob/main/LICENSE">LICENSE</a>.</p>
+<p>Endurecimiento: cierra el plan de implementación de la revisión de 3.9.0. El detalle de cada punto y cómo se probó está en <a href="https://github.com/Softsoto/SotosWeb/blob/main/docs/AUDITORIA-2026-11.md">docs/AUDITORIA-2026-11.md</a>.</p>
+<h3>Cuotas exactas</h3>
+<ul><li><b>Reservas de espacio que no se pierden:</b> cada subida aparta su espacio de forma atómica y lo conserva hasta que el archivo aparece en tus carpetas, también después de un reinicio. Subir sin terminar de guardar, varias subidas a la vez o reintentar ya no sirven para pasarse de la cuota.
+</li><li><b>Contenido abandonado:</b> lo que se sube y nunca llega a usarse pasa a cuarentena a las 24 horas y se borra a los 7 días.
+</li><li><b>Tamaños reales:</b> el tamaño de cada archivo sale del disco, no de lo que diga el navegador. Copiar un archivo también pide espacio.
+</li><li><b>Bóveda:</b> cada archivo cifrado tiene que medir exactamente lo que corresponde a su tamaño, y comparte las reservas con Archivos.
+</li></ul>
+<h3>Docker</h3>
+<ul><li><b>Rutas reales:</b> se resuelven los enlaces simbólicos, así que una carpeta enlazada no sirve para montar algo fuera de los datos de Sotos.
+</li><li><b>Compose de Immich:</b> se valida el modelo final (anclas, variables y volúmenes ya resueltos) contra una lista cerrada de servicios, imágenes, montajes, redes y puertos.
+</li><li><b>Modo directo cerrado en producción:</b> se activa a propósito con <code>SOTOS_DOCKER_DIRECT=1</code> (el Compose del NAS ya lo trae). El ayudante solo acepta HTTP en el propio equipo, o HTTPS.
+</li></ul>
+<h3>WhatsApp Business</h3>
+<ul><li><b>Secretos cifrados:</b> el token, la clave secreta y el token de verificación se guardan cifrados (AES-256-GCM).
+</li><li><b>Migración:</b> la configuración anterior se migra sola.
+</li><li><b>Token de verificación:</b> solo se muestra con el botón «Mostrar».
+</li></ul>
+<h3>Actualizaciones</h3>
+<ul><li><b>En dos fases:</b> con git, la versión nueva se compila y se prueba aparte. Solo después se activa, y si falla vuelve sola a la anterior.
+</li><li><b>Volver atrás:</b> «Volver a la versión anterior», protegido con contraseña.
+</li><li><b>Sin tocar datos reales:</b> la prueba de arranque usa datos temporales, también en los paquetes.
+</li></ul>
+<h3>Copias</h3>
+<ul><li><b>S3 sin nombres a la vista:</b> los objetos tienen nombres opacos, y la lista y la información de la copia van cifradas.
+</li><li><b>Archivos editados:</b> un archivo editado que mide lo mismo también se vuelve a enviar.
+</li><li><b>Limpieza segura:</b> si alguna lista no se puede leer, no se borra nada.
+</li><li><b>Copias parciales:</b> una copia sin la base de datos de Fotos queda marcada como parcial y el panel lo avisa.
+</li><li><b>Restaurar:</b> el script lee el formato nuevo y el anterior.
+</li></ul>
+<h3>Nuevo</h3>
+<ul><li><b>Accesibilidad</b> (Panel de control):
+<ul><li><b>Puntero:</b> velocidad del doble clic, abrir con un solo clic, puntero grande o blanco, anillo al hacer clic y botones más grandes.
+</li><li><b>Teclado:</b> foco siempre visible y teclas especiales (Ctrl, Alt y Mayús se quedan presionadas).
+</li><li><b>Visión:</b> tamaño de todo (del 80 al 175 %), alto contraste, filtros para daltonismo, enlaces subrayados, más espacio entre letras, sin movimiento y sin transparencias.
+</li><li><b>Lectura y avisos:</b> lectura en voz alta (Ctrl + Alt + L), avisos más largos y avisos visuales.
+</li><li><b>Comodidad:</b> luz nocturna.
+</li></ul>
+</li><li><b>Anuncios (intranet):</b> el administrador publica para todas las cuentas, para los administradores o para personas elegidas.
+<ul><li><b>Formatos:</b> banners arriba del escritorio, avisos importantes con imagen y notificaciones en la campana.
+</li><li><b>Opciones:</b> enlace, nivel, fechas de inicio y fin, fijado, y cuántas personas lo vieron.
+</li><li><b>En vivo:</b> llegan sin recargar.
+</li></ul>
+</li><li><b>Recorrido de bienvenida:</b> la primera vez que una cuenta entra. Se vuelve a ver desde Ayuda → Recorrido por Sotos.
+</li><li><b>Íconos ilustrados:</b> en todos los applets del Panel de control en los temas de época, y un ícono propio para cada categoría de la Tienda.
+</li></ul>
+<h3>Arreglos</h3>
+<ul><li><b>Botones de ventana:</b> minimizar, maximizar y cerrar quedan centrados en todos los temas (en Núcleo y Circuito estaban corridos). En Aluminio el área de clic es más grande.
+</li><li><b>Nombres del escritorio:</b> se cortan antes de la extensión («Bienvenido / .txt»).
+</li><li><b>WhatsApp Business:</b> la bandeja se actualiza sola al llegar un mensaje.
+</li><li><b>«Tamaño de todo»:</b> arrastrar ventanas, widgets e íconos, la selección con recuadro y los menús contextuales siguen al puntero.
+</li></ul>
+<h3>Otros</h3>
+<ul><li><b><code>scripts/crear-admin.mjs</code>:</b> crea o recupera una cuenta de administrador desde el servidor.
+</li><li><b>Pruebas:</b> 45 automáticas, entre ellas una restauración completa que arranca un Sotos nuevo sobre la copia.
+</li></ul>
+</section>
+<section class="version" id="v-3-9-1" aria-labelledby="v-3-9-1-t">
+<h2 id="v-3-9-1-t">3.9.1 <span class="fecha">28 de noviembre de 2026</span></h2>
+<ul><li><b>El widget del clima vuelve a funcionar en el modo invitado.</b> Desde 3.8.0 pedía una sesión iniciada; ahora los invitados también lo ven, con un límite de consultas por dirección IP.
+</li></ul>
+</section>
+<section class="version" id="v-3-9-0" aria-labelledby="v-3-9-0-t">
+<h2 id="v-3-9-0-t">3.9.0 <span class="fecha">28 de noviembre de 2026</span></h2>
+<p>Cierra los tres puntos que quedaban de la auditoría (<a href="https://github.com/Softsoto/SotosWeb/blob/main/docs/AUDITORIA-2026-11.md">detalle</a>).</p>
+<h3>WhatsApp Business con la API oficial de Meta</h3>
+<ul><li><b>Bandeja compartida del número de la empresa</b> en la app WhatsApp:
+<ul><li>Ves los chats, respondes, envías archivos de Sotos y usas plantillas aprobadas.
+</li><li>Ves cuándo cada mensaje se entrega y se lee.
+</li><li>Recibes fotos, audios, documentos y ubicaciones.
+</li></ul>
+</li><li><b>Sin cliente no oficial</b>, así que no hay riesgo de bloqueo por eso.
+<ul><li>El token de Meta queda en el servidor y nunca llega al navegador.
+</li><li>Los mensajes entrantes llegan por un webhook firmado (HMAC), y los reintentos de Meta no se duplican.
+</li></ul>
+</li><li><b>Reglas de Meta:</b>
+<ul><li>Texto libre solo dentro de las 24 horas desde el último mensaje del cliente; después, solo plantillas.
+</li><li>Sotos lo avisa y bloquea el envío antes de intentarlo.
+</li></ul>
+</li><li><b>Administración → WhatsApp Business:</b>
+<ul><li>Datos de la app de Meta, con dirección del webhook y token de verificación listos para copiar.
+</li><li>Botón «Probar conexión».
+</li><li>Elección de qué cuentas atienden.
+</li></ul>
+</li><li>El WhatsApp personal no oficial sigue disponible aparte, con su aviso de riesgo, y se cambia de uno a otro desde la misma app.
+</li></ul>
+<h3>Docker sin permisos de administrador</h3>
+<ul><li><b>Punto único para Docker con política estricta.</b> Sotos solo puede pedir lo que necesitan sus servicios:
+<ul><li>Imágenes de una lista fija.
+</li><li>Sin <code>--privileged</code>, sin red del equipo y sin montar <code>docker.sock</code> ni carpetas fuera de los datos.
+</li><li>El compose de Immich se revisa antes de arrancarlo.
+</li></ul>
+</li><li><b>Ayudante de Docker</b> (<code>server/docker-ayudante.mjs</code>): un proceso aparte, el único con acceso a Docker, solo en el propio equipo y con token. Sotos puede correr con un usuario sin acceso a Docker.
+</li><li><b>Administración → Servicios</b> muestra el modo en uso y avisa si Sotos usa Docker directo.
+</li></ul>
+<h3>Actualizaciones con git firmadas</h3>
+<ul><li><b>Las instalaciones con git solo avanzan al commit firmado de cada versión.</b> El commit va en la lista firmada; si la etiqueta de GitHub no coincide, no se instala nada.
+</li></ul>
+<h3>Pruebas</h3>
+<ul><li><b>23 pruebas automáticas</b> (antes 18), que ahora cubren también:
+<ul><li>Política de Docker y ayudante.
+</li><li>Webhook, permisos y ventana de 24 horas de WhatsApp Business.
+</li><li>Firma del commit para git.
+</li></ul>
+</li></ul>
+</section>
+<section class="version" id="v-3-8-0" aria-labelledby="v-3-8-0-t">
+<h2 id="v-3-8-0-t">3.8.0 <span class="fecha">28 de noviembre de 2026</span></h2>
+<p>Cierra el resto de la auditoría de seguridad. El estado de cada punto, cómo se corrigió y cómo se probó está en <a href="https://github.com/Softsoto/SotosWeb/blob/main/docs/AUDITORIA-2026-11.md">docs/AUDITORIA-2026-11.md</a>.</p>
+<h3>Bóveda de extremo a extremo</h3>
+<ul><li><b>La bóveda se cifra en tu navegador</b>: contenido, nombres y carpetas. El servidor solo guarda bytes opacos, nunca recibe la contraseña y ni él ni el administrador pueden abrirla.
+<ul><li>Las llaves salen de scrypt y HMAC; el cifrado es AES-256-GCM por bloques.
+</li><li>Las carpetas con contraseña siguen funcionando.
+</li><li>Necesita HTTPS, o abrir Sotos en el mismo equipo.
+</li></ul>
+</li><li><b>Las bóvedas anteriores se pasan con un clic</b> («Pasar a extremo a extremo»): todo se vuelve a cifrar en el navegador y las carpetas conservan su contraseña.
+</li><li><b>La bóveda ahora cuenta en la cuota de la cuenta.</b>
+</li></ul>
+<h3>Copias y actualizaciones</h3>
+<ul><li><b>Copias fuera del servidor cifradas</b>:
+<ul><li>Lo que va a otro disco, a un NAS o a S3 sale cifrado con la clave de copias, que nunca viaja dentro de una copia.
+</li><li>Descárgala en Administración y guárdala aparte: sin ella esas copias no se pueden restaurar.
+</li><li><code>scripts/restaurar-copia.mjs</code> descifra, verifica y ahora también restaura desde una carpeta.
+</li><li>Las copias viejas sin cifrar se borran del destino tras el primer envío cifrado.
+</li></ul>
+</li><li><b>Respaldo de Immich</b>: configuración, volcado de su base de datos y fotos.
+</li><li><b>Actualizaciones firmadas</b> (ed25519): Sotos solo instala versiones con una firma válida de Sotos, aunque alguien entre a la cuenta de GitHub.
+</li></ul>
+<h3>Seguridad y calidad</h3>
+<ul><li><b>La cuota se respeta mientras se sube</b>, también en subidas sin tamaño declarado y en varias a la vez.
+</li><li><b>Los límites de intentos sobreviven a un reinicio</b> (se guardan en la base de datos).
+</li><li><b>Pruebas automáticas</b> (<code>npm test</code>) y GitHub Actions en cada cambio.
+</li></ul>
+<h3>Licencias</h3>
+<ul><li><b>Clima</b>: el widget y la app usan MET Norway (CC BY 4.0) y OpenStreetMap, que permiten el uso comercial citando la fuente. Open-Meteo gratis solo era para uso no comercial.
+</li><li><b>WhatsApp no oficial</b>: muestra una advertencia antes de usarlo (Meta puede bloquear el número) y se documenta que su biblioteca de cifrado es GPL.
+</li><li><b>Nueva página <a href="https://github.com/Softsoto/SotosWeb/blob/main/docs/LICENCIAS.md">docs/LICENCIAS.md</a></b> con todo lo de terceros.
+</li></ul>
+<h3>Nuevo</h3>
+<ul><li><b>Archivos comprimidos</b>:
+<ul><li>Abre ZIP, RAR (v1.5 a v5, con contraseña y nombres cifrados), 7z, TAR, GZ, BZ2 y XZ.
+</li><li>Muestra el contenido, extrae todo o lo que elijas a una carpeta y crea ZIP con archivos y carpetas de Sotos.
+</li><li>Los RAR se abren con el descompresor oficial de RARLAB (unRAR en WebAssembly), cuya licencia permite descomprimir en cualquier programa.
+</li></ul>
+</li><li><b>Selector de archivos</b>: ahora puede elegir carpetas cuando una app lo pide (por ejemplo, para un ZIP).
+</li></ul>
+</section>
+<section class="version" id="v-3-7-0" aria-labelledby="v-3-7-0-t">
+<h2 id="v-3-7-0-t">3.7.0 <span class="fecha">28 de noviembre de 2026</span></h2>
+<p>Versión de seguridad: corrige los hallazgos críticos y varios altos y medios de la auditoría de noviembre.</p>
+<h3>Crítico</h3>
+<ul><li><b>Red saliente segura en un solo lugar</b> (<code>server/red.mjs</code>): un único filtro de IP para las descargas, el permiso «net» de las apps, el proxy del Navegador y el correo.
+<ul><li>Bloquea loopback, redes privadas, enlace local, CGNAT, multicast, rangos de documentación y 198.18/15.
+</li><li>También bloquea las formas IPv6 que esconden una IPv4: <code>::ffff:7f00:1</code>, que es en lo que Node convierte <code>http://[::ffff:127.0.0.1]</code>, además de NAT64, 6to4 y Teredo.
+</li></ul>
+</li><li><b>Sin DNS rebinding</b>: la conexión va a la misma IP que se revisó, sin volver a preguntar al DNS. TLS sigue comprobando el certificado del nombre. Las redirecciones se vuelven a revisar una por una.
+</li><li><b>Las siete apps que corrían sin aislar ahora corren aisladas</b>: Afinador, Extractor de audio, Diagnóstico, Metadatos PDF, Páramo Pinball, Informes técnicos y Panel personal.
+<ul><li>Usan sandbox con origen opaco y sin la sesión de la persona.
+</li><li>Lo que guardaban en el navegador pasa a la cuenta, y se trae solo la primera vez que se abren.
+</li><li>pdf.js y jsPDF van dentro de Sotos (sin CDN).
+</li><li>El Extractor de audio se rehízo sin ffmpeg.wasm (núcleo GPL de 30 MB): decodifica con el propio navegador y guarda en Sotos.
+</li></ul>
+</li><li><b>Navegador virtual (Neko) solo para el administrador</b>: es un único Firefox compartido que llega a la red del servidor.
+</li></ul>
+<h3>Alto</h3>
+<ul><li><b>CSP propia de cada app</b>, tanto de la casa (<code>/apps/</code>) como de terceros (<code>/ext-apps/</code>).
+<ul><li>Sin salida directa a internet, salvo por <code>sotos.net.fetch</code>.
+</li><li>Imágenes externas solo de los sitios que la app declara.
+</li><li>Sin scripts ni hojas de estilo de otros sitios.
+</li></ul>
+</li><li><b>Proxy del Navegador solo con sesión</b>: el escritorio pide un pase firmado que dura 12 horas, y sin él el proxy no abre nada. Así nadie puede usar tu dominio como proxy abierto. Tiene además un límite de peticiones por persona.
+</li><li><b>Registro cerrado por defecto</b> en las instalaciones nuevas. El administrador lo abre en Administración.
+</li></ul>
+<h3>Medio</h3>
+<ul><li><b>Correo</b>:
+<ul><li>Las cuentas de cada persona solo se conectan a servidores públicos y a puertos de correo, con la IP fijada. <code>SOTOS_MAIL_ALLOW_LAN=1</code> permite un servidor de correo de la red local.
+</li><li>El visor de mensajes tiene su propia CSP: sin imágenes remotas hasta que pulses «Mostrar imágenes», y así tampoco entran por <code>srcset</code> ni por CSS.
+</li></ul>
+</li><li><b>Instalador</b>: siempre pide el código. Solo se rellena solo cuando la visita llega directamente desde el propio equipo, sin cabeceras de proxy. El código también queda en <code>datos/codigo-instalacion.txt</code>.
+</li><li><b>WebDAV</b>: los <code>.svg</code> y <code>.html</code> se abren aislados, como en los enlaces compartidos.
+</li><li><b>Archivos recientes de las apps</b> (<code>files.recent</code>): separados por cuenta y con vencimiento a los 90 días.
+</li></ul>
+<h3>Endurecimiento</h3>
+<ul><li><b>Enlaces compartidos</b>: la vista previa de los <code>.docx</code> solo deja imágenes incrustadas y estilos de texto seguros, sin píxeles de rastreo.
+</li><li><b>Copias fuera del servidor</b>: solo por HTTPS. <code>SOTOS_S3_ALLOW_HTTP=1</code> permite HTTP para un laboratorio.
+</li><li><b>ONLYOFFICE</b>: la versión queda fija en 9.1.0, en lugar de <code>latest</code>.
+</li></ul>
+<h3>SDK</h3>
+<ul><li>Permisos nuevos <code>microphone</code> y <code>camera</code>.
+</li><li>Las apps corren con CSP estricta. Si una app de terceros cargaba librerías de un CDN, ahora deben ir dentro del <code>.zip</code>.
+</li></ul>
+<h3>Para saber</h3>
+<ul><li>Si tu instalación dependía del registro abierto sin haberlo configurado, ahora queda cerrado. Ábrelo en Administración → Ajustes.
+</li><li>El Extractor de audio ya no lee AVI. Para ese formato, conviértelo primero a MP4 o MKV.
+</li></ul>
+</section>
+<section class="version" id="v-3-6-9" aria-labelledby="v-3-6-9-t">
+<h2 id="v-3-6-9-t">3.6.9 <span class="fecha">27 de noviembre de 2026</span></h2>
+<h3>Nuevo: apps para el trabajo y para la casa</h3>
+<ul><li><b>Facturas</b>: cotizaciones, cuentas de cobro y facturas de venta con IVA (0, 5 y 19 %), descuentos, retención en la fuente, ReteIVA y ReteICA.
+<ul><li>Lleva abonos y saldos, marca las vencidas y convierte una cotización en factura.
+</li><li>Genera el PDF con tu logo y el total en letras.
+</li><li>Tiene clientes, catálogo de productos, informe de facturado y cobrado por mes, IVA por bimestre y exportación para el contador.
+</li><li>Aclara que la factura electrónica ante la DIAN requiere un proveedor autorizado.
+</li></ul>
+</li><li><b>Ventas</b> (CRM): contactos y empresas, embudo de negocios que se arrastra con el mouse o con el dedo y pronóstico ponderado.
+<ul><li>Las actividades (llamadas, reuniones, tareas) avisan con una notificación de Sotos al llegar la hora.
+</li><li>Guarda el historial de cada cliente y los motivos de pérdida, e importa y exporta contactos.
+</li></ul>
+</li><li><b>Horas</b>: cronómetro por proyecto y cliente que sigue corriendo aunque cierres la app. Incluye planilla semanal, tarifas por hora, horas presupuestadas con alerta, registros manuales e informe en PDF y CSV.
+</li><li><b>Finanzas</b> personales: cuentas en pesos, dólares o euros con la tasa del día, y patrimonio de los últimos 12 meses.
+<ul><li>Presupuesto por categoría con sugerencia según tus últimos tres meses.
+</li><li>Importa el extracto del banco en CSV, con columnas de débito y crédito y sin duplicados.
+</li><li>Las reglas de categorías aprenden de tus cambios.
+</li><li>También lleva gastos fijos que se registran solos y metas de ahorro.
+</li></ul>
+</li></ul>
+<h3>Nuevo: más apps avanzadas</h3>
+<ul><li><b>Sismos</b>: sismos del mundo casi en vivo (USGS) en un mapa con filtro para Colombia, detalle con la energía liberada y búsqueda en el archivo desde 1900. Avisa de los sismos fuertes.
+</li><li><b>Estación espacial</b>: la EEI en vivo cada 5 segundos, con su órbita pasada y futura, alcance visual, la noche sobre la Tierra y cuándo pasa más cerca de tu lugar.
+</li><li><b>Ajedrez</b>: motor propio verificado con perft, con cuatro niveles o partida entre dos personas. Tiene pistas, barra de ventaja, deshacer, posición desde FEN y PGN.
+</li><li><b>Datos</b>: tablas CSV, TSV o JSON con resumen de cada columna, filtros y orden. Crea columnas con fórmulas (intérprete propio, sin <code>eval</code>) y hace gráficas de barras, líneas, puntos con tendencia y torta en PNG o SVG.
+</li><li><b>Pixel art</b>: la Gioconda ahora sale del cuadro real de Leonardo (foto de dominio público), reducida a 86 × 128 píxeles y a 64 colores de la misma pintura.
+</li></ul>
+<h3>SDK</h3>
+<ul><li><code>sotos.net.fetch(url, { fresh: true })</code> pide siempre la respuesta nueva, para datos en vivo (las consultas iguales se reusan un minuto).
+</li><li>El almacenamiento de cada app sube de 2 MB a 8 MB.
+</li><li>Para las apps de la casa hay piezas comunes: <code>comun/pdf.js</code> (PDF propio con Helvetica, imágenes JPEG, varias páginas y números en letras) y <code>comun/mapa.js</code> (mapa mundial en Canvas que se arrastra y se acerca, con la sombra de la noche y círculos sobre la Tierra).
+</li></ul>
+</section>
+<section class="version" id="v-3-6-8" aria-labelledby="v-3-6-8-t">
+<h2 id="v-3-6-8-t">3.6.8 <span class="fecha">27 de noviembre de 2026</span></h2>
+<h3>SDK</h3>
+<ul><li><b>Permiso <code>net</code>: las apps pueden usar internet.</b>
+<ul><li>Declaran en <code>hosts</code> los sitios a los que se conectan, y la Tienda los muestra antes de instalar.
+</li><li><code>sotos.net.fetch(url)</code> funciona como <code>fetch</code>; Sotos hace la petición por la app, así que no hay problemas de CORS.
+</li><li>Solo HTTPS, solo a los sitios declarados y nunca a direcciones privadas (la red de la casa o el propio servidor), con tiempo y tamaño máximos y sin seguir redirecciones.
+</li><li>Solo funciona si la app está instalada en la cuenta.
+</li></ul>
+</li><li><b>Cifrado SOTO en el navegador</b> (<code>apps/comun/soto.js</code>): lee y escribe archivos <code>.soto</code> v1, compatibles con SOTO de escritorio en los dos sentidos.
+<ul><li>Usa scrypt propio (verificado con el vector de RFC 7914), claves con HMAC-SHA256 y AES-256-GCM por bloques autenticados con la cabecera y el número de bloque.
+</li><li>Probado contra <code>soto-cli</code> con Deflate, sólido y sin compresión.
+</li></ul>
+</li></ul>
+<h3>Nuevo: ocho apps que muestran lo que se puede hacer con el SDK</h3>
+<ul><li><b>SOTO</b>: abre, verifica y extrae archivos <code>.soto</code> (también los hechos en SOTO de escritorio) y crea nuevos cifrados. Los comprimidos con Zstandard, Brotli o SOTO-M se listan y se extraen en el programa de escritorio.
+</li><li><b>Claves</b>: gestor de contraseñas cifrado con el sistema de SOTO.
+<ul><li>A la cuenta solo llega texto cifrado, y la copia de respaldo <code>.soto</code> también la abre SOTO de escritorio.
+</li><li>Tiene generador de contraseñas y de frases, revisión de claves débiles y repetidas, portapapeles que se borra a los 30 s, cierre solo a los 5 minutos y cambio de clave maestra.
+</li></ul>
+</li><li><b>Clima</b> (Open-Meteo): ciudades guardadas, actual, próximas 24 horas, 7 días, salida y puesta del sol y UV.
+</li><li><b>Monedas</b> (ExchangeRate-API y Frankfurter): más de 150 monedas con la tasa del día e historial de hasta un año.
+</li><li><b>Enciclopedia</b> (Wikipedia en español): portada con lo más leído y «un día como hoy», buscador, artículos con índice y enlaces internos, favoritos y guardar en el Drive.
+</li><li><b>Tablero</b>: kanban con arrastrar y soltar, etiquetas, fechas, listas de chequeo y exportación a Markdown.
+</li><li><b>Visor 3D</b>: STL (binario y de texto) y OBJ con WebGL propio. Girar, acercar, mover, alambre, color, medidas y captura en PNG.
+</li><li><b>Editor de fotos</b>: exposición, contraste, saturación, temperatura, tono, nitidez, viñeta y 9 filtros. También recorte con proporciones, giro, espejo, comparar con la original, deshacer y guardar una copia en JPG, PNG o WebP.
+</li><li><b>Pixel art</b>: nuevo botón «Ejemplo» con la Gioconda en 48 × 64 píxeles.
+</li></ul>
+<h3>Arreglado</h3>
+<ul><li>Claves y el PIN del Diario no dejaban escribir: el manejador de teclas cancelaba toda tecla que no fuera Enter.
+</li></ul>
+<h3>Para saber</h3>
+<ul><li>El cifrado del navegador (WebCrypto) solo existe con HTTPS o en el propio equipo (localhost). Entrando por <code>http://IP</code>, SOTO y Claves lo avisan y no pueden cifrar.
+</li></ul>
+</section>
+<section class="version" id="v-3-6-7" aria-labelledby="v-3-6-7-t">
+<h2 id="v-3-6-7-t">3.6.7 <span class="fecha">27 de noviembre de 2026</span></h2>
+<h3>Nuevo: diez apps en la Tienda</h3>
+<p>Se instalan desde la Tienda como cualquier otra app. Corren aisladas con el SDK: solo ven los archivos que eliges y guardan sus datos en tu cuenta.</p>
+<ul><li><b>Lector</b>: libros EPUB, cómics CBZ y TXT. Tiene biblioteca con portadas, recuerda la página en la que ibas, índice, modo día, sepia o noche, tamaño de letra, ancho e interlineado. Abre con «Abrir con» desde Archivos.
+</li><li><b>Solitario</b>: con baraja diseñada para Sotos; robar 1 o 3, arrastrar o tocar para mover, deshacer, pistas, terminar solo, y estadísticas de ganadas, racha y mejor tiempo.
+</li><li><b>Palabras</b>: sopa de letras y crucigramas en español que se arman solos, con temas colombianos (frutas, comida, ciudades, animales, música y naturaleza), tres niveles y reto del día.
+</li><li><b>Rompecabezas</b>: arma tus propias fotos en 12, 24, 48 o 96 piezas con pestañas, que se encajan solas. Tiene imagen de fondo de ayuda y opción de juntar los bordes.
+</li><li><b>Caja de ritmos</b>: 16 pasos con acentos y 8 instrumentos sintetizados (bombo, caja, hi-hat, palmas, tambora, guacharaca, campana y maracas). Trae ritmos de cumbia, salsa, vallenato, champeta y dembow, con swing, tus ritmos guardados y exportación a .wav.
+</li><li><b>Afinador</b>: guitarra, tiple, ukelele, bajo o cromático, con aguja, La ajustable y nota de referencia. Incluye metrónomo con compases, acentos y tempo por toques.
+</li><li><b>Pixel art</b>: lienzos de 16 a 64 con lápiz, borrador, balde, línea, rectángulo, cuentagotas y espejo; paletas retro, cuadros de animación con capa fantasma y vista previa. Exporta a PNG, hoja de sprites o GIF animado.
+</li><li><b>Memes y stickers</b>: texto arriba, abajo y libre, recorte, borrador y «quitar fondo» por color. Guarda stickers WebP de 512 × 512 con borde blanco, listos para WhatsApp.
+</li><li><b>Diario</b>: una entrada al día con tu estado de ánimo, calendario de colores, racha, buscador, preguntas para arrancar, exportar a Markdown y PIN opcional.
+</li><li><b>Películas y series</b>: vistas, viendo, quiero ver y abandonadas, con nota, géneros y pósteres tipográficos. Tiene estadísticas del año y exporta a CSV.
+</li></ul>
+<h3>SDK</h3>
+<ul><li><code>sotos.files.recent()</code> y <code>sotos.files.forget()</code>: una app puede volver a abrir los archivos que la persona ya le dio, sin pedirlos otra vez. El Lector lo usa para su biblioteca.
+</li></ul>
+<h3>Arreglado</h3>
+<ul><li><b>Temas Cristal y Vidrio</b>: el efecto de vidrio desenfocaba también el contenido de las ventanas con apps en marco (Tienda, juegos y Office). Ahora esas ventanas se ven nítidas.
+</li></ul>
+</section>
+<section class="version" id="v-3-6-6" aria-labelledby="v-3-6-6-t">
+<h2 id="v-3-6-6-t">3.6.6 <span class="fecha">24 de noviembre de 2026</span></h2>
+<h3>Nuevo</h3>
+<ul><li><b>Carpetas con contraseña en Archivos</b> (clic derecho → «Poner contraseña…»):
+<ul><li>sin la contraseña, el servidor no entrega ni deja cambiar nada de lo que hay dentro: ni abrir, descargar, borrar, mover, compartir, enviar, editar en Office ni leer por WebDAV;
+</li><li>los enlaces compartidos que ya existían también dejan de entregarlo;
+</li><li>la carpeta muestra un candado y pide la contraseña al entrar; queda abierta 15 minutos en ese navegador, o se cierra al momento con «Cerrar con contraseña ahora»;
+</li><li>mientras está cerrada, su contenido no sale en la búsqueda, en recientes ni en los adjuntos;
+</li><li>una carpeta dentro de otra con contraseña necesita las dos.
+</li><li>No es cifrado: para eso está la Bóveda.
+</li></ul>
+</li><li><b>La Bóveda guarda carpetas enteras.</b> Al subir o arrastrar una carpeta, desde el computador o desde Archivos, se guarda con sus subcarpetas en vez de solo los archivos sueltos.
+<ul><li>También tiene botón «Subir carpeta», nueva carpeta, renombrar, mover arrastrando sobre una carpeta o sobre la ruta, borrar carpetas con todo su contenido y buscar en toda la bóveda.
+</li><li>Los nombres de las carpetas también van cifrados.
+</li></ul>
+</li><li><b>Carpetas con contraseña dentro de la Bóveda</b>: además de la clave de la bóveda, una carpeta puede pedir la suya. Mientras está cerrada, su contenido no se lista ni se entrega.
+</li><li><b>Seleccionar varios elementos arrastrando un recuadro con el mouse</b>, en Archivos y en la Bóveda. Con Ctrl o Mayús el recuadro se suma a lo que ya estaba seleccionado. Cerca del borde, la lista se desplaza sola.
+</li><li>La Bóveda tiene clic derecho (abrir, descargar, renombrar, contraseña, eliminar), Ctrl+A, Supr para eliminar lo seleccionado y Retroceso para subir de carpeta.
+</li></ul>
+<h3>Arreglado</h3>
+<ul><li><b>No se podían eliminar fotos en la Bóveda</b>: con una foto alta, los botones del visor (Eliminar incluido) quedaban fuera de la ventana. Ahora los diálogos nunca son más altos que la ventana donde se abren. Además se puede eliminar directo desde la cuadrícula, uno o varios a la vez.
+</li></ul>
+</section>
+<section class="version" id="v-3-6-5" aria-labelledby="v-3-6-5-t">
+<h2 id="v-3-6-5-t">3.6.5 <span class="fecha">24 de noviembre de 2026</span></h2>
+<h3>Arreglado</h3>
+<ul><li><b>Los enlaces compartidos no se veían</b>: en «Enlaces activos» solo aparecía «Lectura · cualquiera con el enlace». Ahora cada enlace muestra su dirección, que se puede seleccionar, junto con los botones para copiarlo, abrirlo y dejar de compartir.
+</li><li><b>Enlaces que solo abren en casa</b>: si entras por una dirección de tu red (por ejemplo <code>http://192.168.x.x</code>), la ventana de compartir avisa que esos enlaces solo funcionan conectados a esa misma red.
+</li><li><b>La página de un enlace se quedaba en error</b> si el servidor se estaba reiniciando. Ahora explica qué pasa y reintenta sola cada pocos segundos.
+</li><li><b>La ventana de compartir (y los demás diálogos) quedaba detrás de las ventanas</b> después de un rato de uso: cada clic en una ventana la subía de capa hasta tapar los diálogos. Ahora los diálogos van siempre al frente, y el orden de las ventanas se renumera antes de alcanzar el Dock.
+</li></ul>
+<h3>Nuevo</h3>
+<ul><li>Los enlaces usan la <b>Dirección pública de Sotos</b> (Administración → Servidor) cuando está configurada, así sirven fuera de casa con un dominio o el DDNS del NAS.
+</li><li><code>errores.log</code> se guarda en la carpeta de datos, así en Docker sobrevive a los reinicios. Además anota cada arranque, para saber si Sotos se reinicia y cuándo.
+</li></ul>
+</section>
+<section class="version" id="v-3-6-4" aria-labelledby="v-3-6-4-t">
+<h2 id="v-3-6-4-t">3.6.4 <span class="fecha">24 de noviembre de 2026</span></h2>
+<h3>Nuevo</h3>
+<ul><li><b>Actualizar con un botón.</b> Cuando hay una versión nueva, el administrador ve al entrar el aviso «Sotos X está disponible» con <b>Actualizar</b> y <b>Más tarde</b>.
+<ul><li>Al tocar Actualizar se abre una ventana con el avance: copia de seguridad, descarga, verificación, instalación y reinicio.
+</li><li>Cuando Sotos vuelve con la versión nueva, la página se recarga sola.
+</li><li>La notificación diaria, el Panel de control y Administración → Servidor abren esa misma ventana.
+</li></ul>
+</li><li><b>Docker y NAS se actualizan solos.</b> La versión nueva se instala en la carpeta de datos (<code>/data/app</code>), así sobrevive a reinicios y a recrear el contenedor.
+<ul><li>Al arrancar se usa la más nueva entre la de la imagen y la instalada.
+</li><li>Las imágenes anteriores a esta versión hay que reconstruirlas una sola vez (<code>docker compose up -d --build</code>).
+</li></ul>
+</li><li><b>Copias con git</b> (desarrollo): el botón hace <code>git pull</code> y vuelve a compilar el escritorio.
+</li></ul>
+<h3>Arreglado</h3>
+<ul><li>El aviso de versión nueva no decía qué hacer en Docker ni en copias con git, y no había botón.
+</li></ul>
+</section>
+<section class="version" id="v-3-6-3" aria-labelledby="v-3-6-3-t">
+<h2 id="v-3-6-3-t">3.6.3 <span class="fecha">24 de noviembre de 2026</span></h2>
+<h3>Nuevo</h3>
+<ul><li><b>Carpetas del NAS</b>: en un NAS (Synology u otro) Sotos muestra las carpetas compartidas montadas en <code>/nas</code> tal como están en el disco, sin copiarlas.
+<ul><li>Se pueden ver fotos y PDF, reproducir video y música (con avance), copiar archivos a tus archivos, guardar los tuyos en el NAS, subir, crear carpetas y renombrar.
+</li><li>Borrar los manda a la papelera de la carpeta compartida.
+</li><li>Por defecto solo el administrador las ve (<code>SOTOS_NAS_USERS=todos</code> para todos) y <code>SOTOS_NAS_WRITE=0</code> las deja en solo lectura.
+</li></ul>
+</li><li><b>Administración → Servicios</b>: instala después de la instalación los servicios opcionales (Office, Diagramas, Cine, Fotos, navegador virtual) con el avance en vivo; Sotos se reinicia solo para usarlos.
+</li><li><b>Docker en NAS</b>: la imagen trae el cliente de Docker para instalar esos servicios en el Docker del propio NAS (montando <code>/var/run/docker.sock</code>), <code>SOTOS_UID</code>/<code>SOTOS_GID</code> para correr con los permisos de un usuario de DSM, <code>SOTOS_DATA_ANTES</code> para traer los datos de una instalación anterior y una red propia (<code>sotos-red</code>) donde los servicios se llaman por nombre.
+<ul><li><code>docker-compose.nas.yml</code> viene listo y comentado.
+</li></ul>
+</li></ul>
+<h3>Arreglado</h3>
+<ul><li><b>Compartir enlaces no copiaba nada</b> entrando por <code>http://IP</code> (Docker, NAS, red local): el navegador solo da acceso al portapapeles con HTTPS o en el propio equipo, y el botón «Copiar» fallaba sin avisar.
+<ul><li>Ahora copia también por HTTP, avisa si de verdad no se puede y el enlace queda en un campo que se selecciona al tocarlo.
+</li><li>Lo mismo para copiar direcciones, correos, teléfonos, el informe del sistema y el enlace de donaciones.
+</li></ul>
+</li><li>El ícono del botón «Copiar» del enlace salía como texto invisible y lo dejaba enorme.
+</li></ul>
+</section>
+<section class="version" id="v-3-6-2" aria-labelledby="v-3-6-2-t">
+<h2 id="v-3-6-2-t">3.6.2 <span class="fecha">23 de noviembre de 2026</span></h2>
+<h3>Nuevo</h3>
+<ul><li><b>Panel de control</b> (en Inicio y al tocar el reloj): vista por categorías o por íconos, atrás/adelante y buscador.
+<ul><li><b>Programas y características</b>: lo instalado con su editor, fecha, tamaño y versión; desinstalar (con opción de borrar los datos de la app) y, para el administrador, quitar apps del servidor.
+</li><li><b>Programas predeterminados</b>: qué app abre cada tipo de archivo; el doble clic lo respeta y los archivos sin app propia se abren con la app del SDK que los admite.
+</li><li><b>Seguridad y mantenimiento</b>: dos pasos, sesiones, conexión, sincronización, espacio, papelera, copias y actualizaciones, cada uno con su botón para arreglarlo.
+</li><li><b>Sistema</b> (con informe para copiar), <b>Copias de seguridad</b>, <b>Herramientas administrativas</b>, <b>Cuentas</b> y <b>Sesiones</b>, <b>Personalización</b> y <b>Fondo</b>.
+</li><li><b>Sonido</b> (prueba de altavoz izquierdo y derecho, medidor del micrófono, esquemas de sonido), <b>Dispositivos</b> (pantalla, cámaras, micrófonos, batería, red, mandos), <b>Fecha y hora</b> (reloj, relojes de otras zonas, comparar la hora con el servidor), <b>Región</b> y <b>Almacenamiento</b> (uso por tipo, archivos más grandes, vaciar la papelera, borrar la copia local del navegador).
+</li></ul>
+</li><li><b>Temas Núcleo y Circuito</b>: Núcleo con metal plateado, título en píldora de gel verde, orbes y menú Inicio de metal; Circuito en negro brillante con líneas de luz cian, rejilla en perspectiva y estelas. Con fondos y sonidos propios.
+</li></ul>
+<h3>Arreglado</h3>
+<ul><li><b>Los PDF no se abrían</b>: el servidor mandaba los archivos <code>.mjs</code> (y el <code>.wasm</code> del abridor de comprimidos) con un tipo equivocado y el navegador se negaba a usarlos.
+</li><li><b>Imagen de Docker</b>: el <code>Dockerfile</code> principal no copiaba <code>sdk/</code> ni <code>VERSION</code>, así que el contenedor no arrancaba. Ahora trae ffmpeg, guarda la configuración del asistente en <code>/data</code> y ajusta los permisos de la carpeta de datos.
+</li><li>Íconos que salían como texto (el rectángulo de Paint, íconos de Mundos, Juegos y Contactos, la noche en el clima).
+</li><li>Ajustes → Acerca de muestra la versión real.
+</li></ul>
+</section>
+<section class="version" id="v-3-6-1" aria-labelledby="v-3-6-1-t">
+<h2 id="v-3-6-1-t">3.6.1 <span class="fecha">23 de noviembre de 2026</span></h2>
+<h3>Arreglado</h3>
+<ul><li><b>WhatsApp ya no tumba el escritorio</b>: abrirlo sin el servicio de WhatsApp dejaba la pantalla en blanco. Además, cada ventana queda aislada: si una app falla, solo esa ventana muestra el aviso con «Volver a abrir» o «Cerrar ventana», y el resto de Sotos sigue.
+</li><li><b>Servicio de WhatsApp más resistente</b>: el servidor ya no se cae si el servicio se corta a mitad de una respuesta; un doble clic en «Vincular» no abre dos sesiones; un mensaje raro no detiene la sesión; si la sesión se abre en otro lado o las credenciales se dañan lo explica en vez de reintentar sin fin; los errores quedan en <code>errores.log</code> y el script de arranque lo vuelve a levantar si se cierra.
+<ul><li>La app muestra «WhatsApp no responde» con «Reintentar ahora» en vez de quedarse cargando.
+</li></ul>
+</li><li><b>Los temas de época llegan al interior de las apps</b>: barras laterales, barras de herramientas, botones, campos y selección con el estilo de cada época, íconos de época en las barras laterales y de título, y <b>modo oscuro</b> propio de cada época (antes usaba los colores cálidos del tema Sotos).
+</li><li><b>Vidrio de verdad en Cristal y Vidrio</b>: la barra de tareas, el menú Inicio y las ventanas desenfocan y ondulan el fondo que tienen detrás.
+</li><li><code>?tema=</code> y <code>?modo=</code> ya no se quedan pegados en la dirección después de aplicarse.
+</li><li><b>Bóveda</b>: se abre también desde Inicio en los temas Grafito y de época; como invitado explica que necesita una cuenta y lleva a iniciar sesión.
+</li></ul>
+<h3>SDK</h3>
+<ul><li><code>sotos.files.pickFolder()</code> y <code>sotos.files.saveIn(carpeta, archivo)</code> para que una app elija una carpeta y guarde varios archivos en ella.
+</li></ul>
+</section>
+<section class="version" id="v-3-6" aria-labelledby="v-3-6-t">
+<h2 id="v-3-6-t">3.6 <span class="fecha">23 de noviembre de 2026</span></h2>
+<h3>Nuevo</h3>
+<ul><li><b>Temas de época</b>: cinco escritorios completos que recuerdan otras épocas, con arte, fondos, íconos y sonidos propios (sin logos ni marcas de nadie):
+<ul><li><b>Prado</b> (2001): barra azul brillante, botón verde de Inicio, ventanas azules de esquinas redondas, menú Inicio de dos columnas e inicio de sesión «haga clic en su nombre».
+</li><li><b>Cristal</b> (2007) y <b>Vidrio</b> (2009): vidrio translúcido con desenfoque y vetas de luz en ventanas, barra y menú Inicio con buscador; Vidrio agrupa las apps en la barra.
+</li><li><b>Mosaico</b> (2012): pantalla de mosaicos vivos (hora, calendario, fotos que cambian, avisos) y escritorio plano de bordes rectos.
+</li><li><b>Aluminio</b> (Mac): barra de menú arriba, botones de semáforo y dock con lupa.
+</li><li><b>Íconos-objeto</b> dibujados para cada app (carpeta, globo, calendario de escritorio, portapapeles…) con el estilo de cada época, carpetas propias y vistas previas en Ajustes → Apariencia. Ctrl + Esc abre Inicio.
+</li></ul>
+</li><li><b>Sonidos</b> sintetizados de cada época al entrar y salir, abrir, cerrar, minimizar y maximizar ventanas, abrir Inicio, errores, avisos y vaciar la papelera (se apagan en Apariencia).
+</li><li><b>Tu cuenta a un clic en tu foto</b>: cambiar correo y contraseña, foto y nombre, verificación en dos pasos y <b>sesiones abiertas</b> (ver dónde está abierta tu cuenta y cerrarlas).
+</li><li><b>Datos de las cuentas</b> (Administración → Servidor): *cada persona* o *solo el administrador*; en el segundo caso el panel lo avisa y el servidor lo hace cumplir. El administrador ahora también cambia el correo de una cuenta.
+</li><li><b>Contribuir</b>: app para apoyar este Sotos con los medios que publique el administrador (PayPal, Ko-fi, GitHub Sponsors, Buy Me a Coffee, Nequi, Daviplata, Bancolombia, transferencia o un enlace propio), página pública <b>/#/donar</b> para compartir, y cómo contribuir al proyecto (errores, ideas, código, traducciones).
+</li><li><b>Descargas al servidor</b>: pega un enlace y el servidor lo baja a tu carpeta Descargas con progreso en vivo, aunque cierres el navegador; bloquea direcciones internas para que nadie use el servidor como trampolín.
+</li></ul>
+<h3>Arreglado</h3>
+<ul><li>Los cambios de contactos hechos desde el celular (CardDAV) no se veían en vivo en la app Contactos.
+</li><li>12 íconos que no existían en la fuente y aparecían como texto; el generador de íconos ya no se pasa del límite de Google.
+</li></ul>
+</section>
+<section class="version" id="v-3-5-1" aria-labelledby="v-3-5-1-t">
+<h2 id="v-3-5-1-t">3.5.1 <span class="fecha">21 de noviembre de 2026</span></h2>
+<h3>Arreglado</h3>
+<ul><li><b>Actualizaciones más seguras</b>: el actualizador ahora instala todo lo que trae la versión nueva (antes usaba una lista fija y una carpeta nueva podía faltar, dejando el servidor sin arrancar).
+<ul><li>Guarda la versión anterior, comprueba que la nueva arranca antes de reiniciar y, si no arranca, vuelve sola a la anterior y lo avisa.
+</li></ul>
+</li></ul>
+</section>
+<section class="version" id="v-3-5" aria-labelledby="v-3-5-t">
+<h2 id="v-3-5-t">3.5 <span class="fecha">21 de noviembre de 2026</span></h2>
+<h3>Nuevo</h3>
+<ul><li><b>Recuperar la contraseña por correo</b>: «¿Olvidaste tu contraseña?» en la pantalla de acceso envía un enlace de un solo uso que dura 30 minutos.
+<ul><li>Al cambiarla se cierran las demás sesiones, y si la cuenta tiene verificación en dos pasos también pide el código.
+</li><li>La respuesta es la misma exista o no la cuenta.
+</li></ul>
+</li><li><b>Calendario y contactos en el celular (CalDAV y CardDAV)</b>: iPhone, iPad y Mac los encuentran solos; Android con DAVx⁵; Thunderbird y Outlook.
+<ul><li>Se sincronizan tus calendarios, los de tus Mundos y tus contactos en ambos sentidos, con zonas horarias, avisos y eventos que se repiten (se conservan tal cual los manda el celular).
+</li><li>Usa las mismas claves por dispositivo de la unidad de red.
+</li></ul>
+</li><li><b>Selector de archivos del sistema</b>, el mismo en todas las apps:
+<ul><li>Sotos Drive con sus carpetas, Recientes, búsqueda, miniaturas, vista de lista, carpeta nueva y «Desde este equipo».
+</li><li>Recuerda la última carpeta.
+</li><li>Lo usan Correo (adjuntar), Mundos y Bóveda (subir), Calendario y Contactos (importar) y Paint («Guardar como», con aviso antes de reemplazar).
+</li></ul>
+</li><li><b>Enlaces para compartir más completos</b>: contraseña (la página la pide y entrega una llave de 12 horas), límite de descargas (sin vistas previas, para que no se pueda saltar), contadores de visitas y descargas, y <b>carpetas para pedir archivos</b>: quien tiene el enlace sube archivos con su nombre, sin ver lo que hay dentro; no se pisan archivos con el mismo nombre y te llega un aviso con cada uno.
+</li><li><b>Copia fuera del servidor</b> (Administración → Copias): después de cada copia local se envía a otro disco, un NAS montado o un almacenamiento S3 (Backblaze B2, Cloudflare R2, Wasabi, AWS S3, MinIO).
+<ul><li>Solo viaja lo nuevo; en disco lo repetido se enlaza y no ocupa de nuevo; rotación y limpieza del contenido que ya ninguna copia usa; botones «Probar» y «Enviar ahora»; claves cifradas.
+</li><li><code>node scripts/restaurar-copia.mjs</code> trae una copia de vuelta desde el bucket sin necesitar el servidor viejo.
+</li></ul>
+</li><li><b>SDK para crear apps de la Tienda</b> (<code>sdk/</code>):
+<ul><li>manifiesto <code>sotos-app.json</code> con permisos (archivos, datos propios, avisos, usuario);
+</li><li><code>sotos-sdk.js</code>: abrir y guardar archivos por el selector del sistema, datos de la app por persona, avisos, título de ventana, tema en vivo y «Abrir con» desde Archivos;
+</li><li>las apps corren aisladas (origen opaco: no ven la sesión ni la API) y solo llegan a los archivos que la persona elige;
+</li><li>herramientas <code>crear-app.mjs</code> y <code>empaquetar-app.mjs</code>, tipos para el editor, documentación y una app de ejemplo (Notas Markdown);
+</li><li>el administrador instala el <code>.zip</code> en <b>Administración → Apps</b>; la Tienda muestra autor, versión y permisos.
+</li></ul>
+</li><li>Arreglados 12 íconos que no existían en la fuente (Renombrar, flechas de desplegar, papelera vacía…) y el generador de íconos ya no se pasa del límite de Google (la fuente sigue en ~50 KB).
+</li><li><b>Correo del servidor</b> en Administración → Servidor: cuenta de envío (Gmail, Outlook, iCloud, Yahoo o cualquier SMTP) con la contraseña cifrada, dirección pública de Sotos para los enlaces y botón de prueba.
+</li></ul>
+</section>
+<section class="version" id="v-3-4" aria-labelledby="v-3-4-t">
+<h2 id="v-3-4-t">3.4 <span class="fecha">20 de noviembre de 2026</span></h2>
+<h3>Nuevo</h3>
+<ul><li><b>Paquetes de instalación</b> en cada versión publicada: <code>Sotos-Setup.exe</code> para Windows (revisa el equipo, instala, crea accesos en el menú Inicio y el escritorio y abre el asistente), <code>sotos-x.y.z.zip</code>/<code>.tar.gz</code> con el escritorio ya compilado y <code>SHA256SUMS.txt</code>.
+</li><li><b>Instalador de un solo archivo</b> (<code>instalar-sotos.ps1</code> y <code>instalar-sotos.sh</code>) con las acciones <code>instalar</code>, <code>actualizar</code>, <code>comprobar</code> y <code>desinstalar</code>: descarga la última versión, comprueba su huella SHA-256, separa la aplicación de los datos y, en Linux, puede dejar Sotos como servicio de systemd.
+</li><li><b>Synology y otros NAS</b>: el paquete trae un <code>Dockerfile</code> (con ffmpeg) y <code>docker-compose.nas.yml</code> para Container Manager.
+</li><li><b>Actualizaciones desde Administración → Servidor</b>: aviso diario a los administradores, novedades de la versión y «Actualizar ahora» (copia de seguridad, descarga, verificación SHA-256, reemplazo solo de la aplicación y reinicio).
+</li><li><code>node scripts/empaquetar.mjs</code> arma todos los paquetes.
+</li></ul>
+<h3>Arreglado</h3>
+<ul><li>El panel de Administración quedaba centrado en vertical por un estilo que se aplicaba a toda la ventana.
+</li></ul>
+</section>
+<section class="version" id="v-3-3" aria-labelledby="v-3-3-t">
+<h2 id="v-3-3-t">3.3 <span class="fecha">20 de noviembre de 2026</span></h2>
+<h3>Nuevo</h3>
+<ul><li><b>Asistente de instalación web</b>: al abrir un Sotos recién descargado aparece un asistente de 9 pasos que:
+<ul><li>elige dónde vivirá Sotos (este computador, hosting o VPS, Synology NAS u otro NAS), con detección automática y consejos para cada caso;
+</li><li>revisa los requisitos y muestra la base de datos integrada (SQLite, sin usuarios ni contraseñas de base de datos);
+</li><li>configura el sitio, crea la cuenta de administrador y fija las opciones;
+</li><li>si hay Docker, instala los servicios opcionales con su avance en vivo.
+</li></ul>
+</li><li><b>Presentación mientras se instala</b>: diapositivas con capturas reales de Sotos, barra de avance y registro técnico. Mientras se configura, la barra lateral también va mostrando las funciones.
+</li><li><b>Tema oscuro elegante</b> (por defecto) y claro, en español e inglés.
+</li><li>En Windows, opción de <b>arrancar Sotos al encender</b> el equipo.
+</li><li><code>scripts/restablecer-clave.mjs</code> para cambiar la contraseña de una cuenta desde el servidor.
+</li></ul>
+<h3>Seguridad</h3>
+<ul><li>Desde otro equipo, el asistente pide un <b>código de instalación</b> que muestra la consola del servidor. Mientras Sotos no está instalado nadie puede registrarse, y al terminar el asistente deja de existir.
+</li></ul>
+</section>
+<section class="version" id="v-3-2" aria-labelledby="v-3-2-t">
+<h2 id="v-3-2-t">3.2 <span class="fecha">18 de noviembre de 2026</span></h2>
+<h3>Nuevo</h3>
+<ul><li><b>Cine (Jellyfin)</b>: tus videos y tu música como en un servicio de streaming, con portadas, «continuar viendo» y subtítulos. Cada persona tiene su propia cuenta de Jellyfin, creada por Sotos, que solo ve sus archivos; entra sin otra contraseña.
+</li><li><b>Fotos (Immich)</b>: tus fotos y videos por fecha y lugar, con reconocimiento de caras, búsqueda inteligente y recuerdos. Immich lee tus fotos de Sotos en modo de solo lectura: nunca las copia ni las modifica.
+</li><li><b>Conectar Sotos como unidad (WebDAV)</b>: tus archivos como una carpeta más en Windows, Mac, Linux o el celular. Cada dispositivo usa su propia clave, que se puede revocar; lo que se borra va a la Papelera.
+</li><li><b>Videollamadas en los mundos</b>: video, audio y compartir pantalla directo entre los navegadores; los demás miembros reciben un aviso.
+</li><li><b>Avisos aunque Sotos esté cerrado</b>, como los de una app del celular (Web Push cifrado de extremo a extremo con el servicio de avisos).
+</li><li><b>Sotos instalable</b> en el celular o el computador, y <b>diseño para celular</b>: cada app a pantalla completa, Dock abajo que se desliza, un toque abre y mantener presionado muestra el menú.
+</li><li><b>Interfaz en inglés</b>, elegible en Ajustes → Región o en la pantalla de inicio; fechas y números también cambian. Nada de lo que escribe la gente se traduce.
+</li><li><b>Carpetas en el Dock</b>: arrástralas o usa el clic derecho.
+</li></ul>
+<h3>Seguridad y datos</h3>
+<ul><li><b>Verificación en dos pasos</b> con Google Authenticator, Microsoft Authenticator o Authy, con 10 códigos de recuperación. El administrador puede quitarla si alguien pierde el celular.
+</li><li><b>Copias de seguridad automáticas</b> cada día a las 3:00, con las últimas 7. Los archivos que no cambian no ocupan espacio de nuevo. Pestaña «Copias» en Administración.
+</li><li><b>Papelera que se vacía sola</b> a los 30 días, con aviso 3 días antes, y <b>aviso de espacio</b> al pasar el 80 % y el 95 %.
+</li></ul>
+<h3>Más rápido</h3>
+<ul><li>La fuente de íconos pasó de 5,2 MB a 51 KB y cada app se descarga al abrirla: el arranque descarga mucho menos.
+</li></ul>
+</section>
+<section class="version" id="v-3-1" aria-labelledby="v-3-1-t">
+<h2 id="v-3-1-t">3.1 <span class="fecha">18 de noviembre de 2026</span></h2>
+<h3>Nuevo</h3>
+<ul><li><b>Coedición en los mundos</b>: un Word, Excel o PowerPoint de la carpeta de un mundo se abre en Euro-Office u ONLYOFFICE y todos los miembros lo editan a la vez, en una sola sesión en vivo. Quien no es miembro no puede abrirlo.
+</li><li><b>Buscador general</b> (botón Buscar de la barra superior o <code>Ctrl + K</code>): apps, archivos, contactos, eventos, tareas, ajustes y búsqueda en internet, agrupados.
+</li><li><b>Dock personalizable</b>: arrastra una app desde Aplicaciones o el escritorio para agregarla, arrástrala fuera para quitarla (con deshacer), clic derecho para «Agregar al Dock», «Quitar del Dock» o «Mantener en el Dock». Las apps abiertas que no están fijadas aparecen al final.
+</li><li><b>Mover entre carpetas</b>: al arrastrar, las carpetas, la ruta de arriba y la barra lateral se abren solas si te detienes encima; y «Mover a…» en el clic derecho con un árbol de carpetas.
+</li><li><b>Galería</b>: clic derecho sobre una foto con «Abrir ubicación del archivo», usar como fondo, editar con Paint, compartir, propiedades y papelera.
+</li><li><b>Bóveda</b>: ahora se pueden arrastrar archivos y carpetas desde Archivos de Sotos (con opción de quitar los originales).
+</li><li><b>Bóvedas y administración</b>: al instalar se elige si el administrador puede revisar las bóvedas de los usuarios (<code>SOTOS_VAULT_ADMIN</code>). Si se permite, el panel de administración las lista y las abre, y cada apertura queda en el registro.
+</li></ul>
+<h3>Seguridad</h3>
+<ul><li>Cambiar la foto o el nombre del perfil pide la contraseña de la cuenta; el servidor la verifica.
+</li></ul>
+</section>
+<section class="version" id="v-3-0" aria-labelledby="v-3-0-t">
+<h2 id="v-3-0-t">3.0 <span class="fecha">Lanzamiento oficial (18 de noviembre de 2026)</span></h2>
+<h3>Nuevo</h3>
+<ul><li><b>WhatsApp dentro de Sotos</b>: cada cuenta vincula su propio WhatsApp con un código QR y lo usa con la interfaz de Sotos (chats, fotos, videos, audios, documentos, enviar archivos de tu nube, chat nuevo por número).
+<ul><li>Antes de vincular se avisa con claridad que usa un cliente no oficial y que WhatsApp podría suspender el número.
+</li></ul>
+</li><li><b>Bóveda secreta</b>: un espacio oculto y cifrado con tu propia clave. No aparece en ninguna lista ni búsqueda, ni el servidor ni un administrador pueden ver lo que guardas, y se cierra sola al dejarla de usar.
+</li><li><b>Paint</b>: editor de dibujo propio con pincel, borrador, líneas, figuras, relleno, texto, cuentagotas, paleta, deshacer y guardar en Imágenes.
+</li><li><b>Diagramas</b> (draw.io), <b>Pizarra</b> (Excalidraw) y <b>Código</b> (el editor de VS Code): guardan en tus archivos; draw.io puede alojarse en tu propio servidor.
+</li><li><b>Correo profesional</b>: varias cuentas por persona, alias con remitente principal, firma en HTML y un editor con formato (estilos, letras, colores, listas, enlaces, imágenes). Respuestas y reenvíos con la cita en HTML.
+</li><li><b>Videos MKV con audio y subtítulos</b>: el servidor prepara una sola vez las películas cuyo audio el navegador no reproduce (AC3, E-AC3, DTS), copiando la imagen sin perder calidad.
+<ul><li>Después se ven como un archivo normal: se adelanta al instante, se elige la pista de audio y los subtítulos, y todo va sincronizado.
+</li><li>También lee subtítulos .srt externos.
+</li></ul>
+</li><li><b>Gestor de transferencias</b>: barra con el avance de cada subida (velocidad, tiempo restante, cancelar). Los videos grandes se reproducen sin descargarse completos y las descargas van directo al navegador.
+</li><li><b>Avatares</b>: cinco fotos por defecto (perro, gato, persona, balón y partitura) o la tuya. Cada cuenta, contacto y chat muestra una foto en lugar de círculos con iniciales.
+</li><li><b>Iconos del escritorio arrastrables</b> a cualquier lugar, recordados en tu cuenta, con «Ordenar iconos».
+</li><li><b>Logo del sistema a elegir</b>: el actual o el clásico (el husky y la gata).
+</li></ul>
+<h3>Administración</h3>
+<ul><li>Tu cuenta aparece primero; puedes revisar los archivos de cada persona <b>carpeta por carpeta</b> y eliminar contenido que infrinja derechos de autor, con un motivo que le llega como notificación.
+</li><li><b>Registro</b> de todo lo que hacen los administradores (ver, abrir, eliminar, cambiar roles o cuotas).
+</li><li>Quitarte el rol de administrador pide tu contraseña y muestra una advertencia.
+</li><li>Cuotas de hasta 50 GB por cuenta y archivos de hasta 50 GB.
+</li></ul>
+<h3>Mejoras y correcciones</h3>
+<ul><li>iCloud envía correo (siempre por el puerto 587 con STARTTLS) y explica qué usuario usar.
+</li><li>Colores para todas las apps en el tema Grafito, con iconos dibujados para las nuevas.
+</li><li>Los widgets de monedas, reloj mundial, sistema y recientes ya no cortan los datos.
+</li><li>WhatsApp no ocupa conexiones extra del navegador y no repite chats.
+</li><li>El servidor ya no se cae si la base de datos está ocupada.
+</li><li>El texto «Abriendo con…» muestra el motor real (ONLYOFFICE o Euro-Office).
+</li><li>El demo en línea se retiró.
+</li></ul>
+</section>
+<section class="version" id="v-2-3" aria-labelledby="v-2-3-t">
+<h2 id="v-2-3-t">2.3 <span class="fecha">17 de noviembre de 2026</span></h2>
+<ul><li>Correo real (IMAP/SMTP) con contraseña cifrada.
+</li><li>Calendario y tareas.
+</li><li>Versiones de archivos y copias de seguridad.
+</li><li>Tienda de apps y panel de administración.
+</li><li>ONLYOFFICE y Euro-Office probados de punta a punta.
+</li><li>Navegador virtual (Neko) y WhatsApp Web dentro de Sotos.
+</li></ul>
+</section>
+<section class="version" id="v-2-2" aria-labelledby="v-2-2-t">
+<h2 id="v-2-2-t">2.2 <span class="fecha">17 de noviembre de 2026</span></h2>
+<ul><li>Logo nuevo y once widgets.
+</li><li>Juegos de Dos Lunas y de la sala clásica por separado.
+</li><li>Miniaturas de video, portadas de música y carpetas con símbolo.
+</li><li>Animaciones de ventana.
+</li></ul>
+</section>
+<section class="version" id="v-2-1" aria-labelledby="v-2-1-t">
+<h2 id="v-2-1-t">2.1 <span class="fecha">16 de noviembre de 2026</span></h2>
+<ul><li>Mundos: muro, carpeta y chat compartidos.
+</li><li>Notificaciones y contactos con vCard.
+</li><li>Visor de PDF propio y carátulas de música.
+</li><li>El tema Grafito.
+</li></ul>
+</section>
+<section class="version" id="v-2-0" aria-labelledby="v-2-0-t">
+<h2 id="v-2-0-t">2.0 <span class="fecha">14 de noviembre de 2026</span></h2>
+<ul><li>Reconstrucción completa: archivos reales en la nube, cuentas y sincronización en vivo.
+</li><li>Word, Excel y PowerPoint con archivos de Office auténticos.
+</li><li>Navegador con proxy, terminal, enlaces para compartir e instaladores.
+</li></ul>
+</section>
+    <footer class="pie">© 2026 Sebastian Sotomontes. Sotos es software libre con licencia MIT. <a href="https://github.com/Softsoto/SotosWeb/blob/main/CHANGELOG.md">Ver en GitHub</a>.</footer>
+  </main>
+</div>
+<script>
+  if (matchMedia("(max-width: 900px)").matches) document.querySelector(".side").removeAttribute("open");
+  // marca en el índice la versión que se está leyendo
+  const links = new Map([...document.querySelectorAll('.side a')].map((a) => [a.getAttribute("href").slice(1), a]));
+  const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { links.forEach((a) => a.removeAttribute("aria-current")); links.get(e.target.id)?.setAttribute("aria-current", "true"); } }), { rootMargin: "-20% 0px -70% 0px" });
+  document.querySelectorAll(".version").forEach((s) => io.observe(s));
+</script>
+</body>
+</html>

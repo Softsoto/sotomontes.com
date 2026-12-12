@@ -1,0 +1,14 @@
+/* Novedades de Sotos Web: usa el diseño de la documentación del SDK (sdk.css) y solo ajusta el historial.
+   © 2026 Sebastian Sotomontes */
+.layout-novedades { grid-template-columns: var(--side-w) minmax(0, 1fr); }
+.side a[aria-current="true"] { background: var(--color-paper-3); color: var(--color-white); box-shadow: inset 3px 0 0 var(--color-accent); }
+.version { scroll-margin-top: calc(var(--top-h) + var(--space-md)); }
+.version h2 { display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--space-xs) var(--space-sm); }
+.fecha { font: 400 var(--text-sm)/1.4 var(--font-body); color: var(--color-muted); }
+.version h3 { font: 600 var(--text-md)/1.4 var(--font-body); color: var(--color-accent); margin: var(--space-lg) 0 var(--space-xs); }
+.version ul { margin: 0; padding-left: 1.2em; display: grid; gap: var(--space-xs); }
+.version li > ul { margin-top: var(--space-xs); gap: var(--space-3xs); }
+.version li > ul li { font-size: .96em; }
+.version li::marker { color: var(--color-muted); }
+.aviso { margin: var(--space-sm) 0; padding: var(--space-sm) var(--space-md); border-left: 3px solid var(--color-accent); background: var(--color-paper-2); border-radius: 0 var(--radius-card) var(--radius-card) 0; color: var(--color-ink); }
+@media (max-width: 900px) { .layout-novedades { grid-template-columns: minmax(0, 1fr); } }
