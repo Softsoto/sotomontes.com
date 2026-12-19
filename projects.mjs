@@ -134,9 +134,6 @@ export const projects = [
   { name: 'DDNS para escritorio remoto', url: 'https://github.com/Softsoto/DdnsEscritorioRemoto', cat: 'sistemas',
     desc: 'Mantiene un dominio apuntando a una IP dinámica para llegar a un equipo por escritorio remoto.',
     stack: ['PowerShell', 'Cloudflare API'] },
-  { name: 'RastroFacial', url: 'https://github.com/Softsoto/RastroFacial', cat: 'sistemas',
-    desc: 'Ayuda a una persona a encontrar y pedir que retiren sus fotos publicadas, siempre con su autorización firmada.',
-    stack: ['Python', 'FastAPI', 'ONNX'] },
 
   // Juegos
   { name: 'Dos Lunas', play: 'arcade/', cat: 'juegos', image: 'dos-lunas',

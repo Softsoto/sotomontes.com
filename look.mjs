@@ -47,7 +47,6 @@ export const look = {
   'Limpiador de metadatos': { title: 'Limpiador |de metadatos', kind: 'Privacidad', color: '#5ad0c8', icon: 'limpiador-metadatos' },
   'Amazon Price Tracker': { title: 'Amazon |Price Tracker', kind: 'Automatización', color: '#ffb347', icon: 'amazon-tracker' },
   'DDNS para escritorio remoto': { title: 'DDNS |para escritorio remoto', kind: 'Redes', color: '#f58a3c', icon: 'ddns-remoto' },
-  RastroFacial: { title: 'Rastro|Facial', kind: 'Privacidad', color: '#5fcfa0', icon: 'rastrofacial' },
 
   'Dos Lunas': { title: 'Dos |Lunas', kind: 'Arcade', color: '#ffd27a', icon: 'dos-lunas' },
   'Avatar Creator HTML5': { title: 'Avatar Creator |HTML5', kind: 'Preservación', color: '#ff8f5a', icon: 'avatar-creator' },
