@@ -3,6 +3,7 @@ import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { categories, projects } from './projects.mjs';
 import { look } from './look.mjs';
 import { novedades } from './novedades.mjs';
+import { paginas } from './sotodm-manual.mjs';
 
 const SITE = 'https://sotomontes.com';
 const GITHUB = 'https://github.com/Softsoto';
@@ -251,6 +252,7 @@ const today = new Date().toISOString().slice(0, 10);
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>${SITE}/</loc><lastmod>${today}</lastmod></url>
+${['/sotos-web/', '/sotodm/', ...paginas.map((p) => `/sotodm/manual/${p.id === 'index' ? '' : `${p.id}.html`}`)].map((u) => `  <url><loc>${SITE}${u}</loc></url>`).join('\n')}
 </urlset>
 `;
 

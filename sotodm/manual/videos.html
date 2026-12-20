@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Descargar vídeos · Manual de SotoDM</title>
+<meta name="description" content="Pon el vídeo a reproducir, pasa el ratón por encima y pulsa el botón verde.">
+<link rel="icon" href="../img/logo.png" type="image/png">
+<link rel="canonical" href="https://sotomontes.com/sotodm/manual/videos.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="manual.css?v=20261220">
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header class="top">
+  <a class="brand" href="../"><img src="../img/logo.png" alt="" width="28" height="28"><span>SotoDM</span></a>
+  <nav class="top-links" aria-label="Sitio"><a href="../">Inicio</a><a href="./">Manual</a><a href="problemas.html">Ayuda</a></nav>
+</header>
+<div class="layout">
+  <details class="side" open>
+    <summary>Contenido y búsqueda</summary>
+    <div class="buscar" role="search"><label for="q">Buscar en el manual</label><input id="q" type="search" autocomplete="off" spellcheck="false"><div id="hallazgos" class="hallazgos" aria-live="polite" hidden></div></div>
+    <nav id="menu" aria-label="Manual"><div class="side-grupo"><h2>Primeros pasos</h2><ul><li><a href="./">Empieza aquí</a></li><li><a href="instalar.html">Instalar SotoDM</a></li><li><a href="extension.html">Instalar la extensión</a></li><li><a href="primera-descarga.html">Tu primera descarga</a></li></ul></div><div class="side-grupo"><h2>Descargar de páginas</h2><ul><li><a href="videos.html" aria-current="page">Vídeos</a></li><li><a href="imagenes.html">Imágenes</a></li><li><a href="enlaces.html">Muchos enlaces</a></li></ul></div><div class="side-grupo"><h2>Organizar</h2><ul><li><a href="colas.html">Colas y horarios</a></li><li><a href="al-terminar.html">Al terminar</a></li></ul></div><div class="side-grupo"><h2>A tu gusto</h2><ul><li><a href="temas.html">Temas</a></li><li><a href="opciones.html">Opciones, una por una</a></li><li><a href="portable.html">Versión portable</a></li></ul></div><div class="side-grupo"><h2>Ayuda</h2><ul><li><a href="atajos.html">Atajos y comandos</a></li><li><a href="problemas.html">Problemas comunes</a></li><li><a href="condiciones.html">Condiciones de uso</a></li></ul></div></nav>
+  </details>
+  <main id="contenido" class="doc">
+    <p class="grupo">Descargar de páginas</p>
+    <h1>Descargar vídeos</h1>
+    <p class="lede">Pon el vídeo a reproducir, pasa el ratón por encima y pulsa el botón verde.</p>
+<h2 id="preparar">Antes de empezar, una sola vez</h2>
+<p>Ve a <b>Opciones, Vídeo</b> y pulsa estos dos botones:</p>
+<ul class="lista">
+<li><b>Instalar / actualizar yt-dlp</b>, para YouTube, Vimeo, X, TikTok, Instagram y más de mil sitios.</li>
+<li><b>Instalar ffmpeg (79 MB)</b>, que une la imagen con el sonido y crea los MP4.</li>
+</ul>
+<figure><a href="../img/op-video.webp"><img src="../img/op-video.webp" alt="Opciones de vídeo con yt-dlp instalado y ffmpeg encontrado" width="1720" height="1400"></a><figcaption>Los dos deben aparecer en verde.</figcaption></figure>
+<h2 id="boton">Con el botón sobre el vídeo</h2>
+<ol>
+<li>Abre la página y reproduce el vídeo unos segundos.</li>
+<li>Pasa el ratón por encima. Aparece <b>Descargar este vídeo</b> en la esquina.</li>
+<li>Púlsalo, elige la calidad y pulsa <b>Iniciar descarga</b>.</li>
+</ol>
+<figure><a href="../img/boton-video.webp"><img src="../img/boton-video.webp" alt="Un vídeo en una página web con el botón verde Descargar este vídeo en la esquina superior derecha" width="1650" height="990" loading="lazy"></a><figcaption>El botón sale al pasar el ratón. La × lo oculta en ese sitio.</figcaption></figure>
+<figure style="max-width:620px"><a href="../img/video.webp"><img src="../img/video.webp" alt="Ventana con la calidad 1920 por 1080 y el audio en español elegidos" width="1240" height="960" loading="lazy"></a><figcaption>Si el vídeo tiene varios idiomas, eliges el audio aquí.</figcaption></figure>
+<h2 id="otras">Otras tres formas</h2>
+<ul class="lista">
+<li><b>El icono de SotoDM</b> en el navegador: muestra los vídeos y audios encontrados, cada uno con su botón <b>Descargar</b>.</li>
+<li><b>El teclado</b>: <kbd>Alt</kbd> + <kbd>↓</kbd> descarga el vídeo de la página.</li>
+<li><b>La dirección</b>: copia la de la página del vídeo y pégala en <b>Añadir URL</b>.</li>
+</ul>
+<h2 id="sonido">Solo el sonido</h2>
+<p>En los sitios que usan yt-dlp, abre la lista <b>Calidad</b> y elige <b>Solo audio (MP3)</b> o <b>Solo audio (M4A)</b>. Para MP3 hace falta ffmpeg.</p>
+<h2 id="subtitulos">Subtítulos</h2>
+<p>En vídeos HLS, SotoDM guarda los subtítulos como archivos <code>.srt</code> junto al vídeo. En <b>Opciones, Vídeo</b> puedes meterlos dentro del vídeo, elegir idiomas o no bajarlos.</p>
+<h2 id="formato">MP4 o TS</h2>
+<p>De fábrica guarda MP4. En <b>Guardar como</b> puedes dejar el TS original, o pedir que el botón del navegador ofrezca los dos.</p>
+<h2 id="ocultar">Mostrar otra vez el botón</h2>
+<p>Si lo ocultaste con la ×, entra al sitio, pulsa el icono de SotoDM y enciende <b>Botón sobre los vídeos en este sitio</b>.</p>
+<h2 id="no-se-puede">Lo que no se puede descargar</h2>
+<ul class="lista">
+<li>Vídeos con protección anticopia (DRM), como los de las plataformas de pago.</li>
+<li>Emisiones en directo, mientras siguen al aire.</li>
+</ul>
+<p>Descarga solo lo que tengas derecho a guardar.</p>
+    <nav class="pasos" aria-label="Páginas"><a class="paso" href="primera-descarga.html"><span>Anterior</span><b>Tu primera descarga</b></a><a class="paso sig" href="imagenes.html"><span>Siguiente</span><b>Imágenes</b></a></nav>
+    <footer class="pie">Manual de SotoDM 0.9.0. © 2026 Sebastian Sotomontes.</footer>
+  </main>
+  <aside class="toc" aria-label="En esta página"><h2>En esta página</h2><ul><li><a href="#preparar">Antes de empezar, una sola vez</a></li><li><a href="#boton">Con el botón sobre el vídeo</a></li><li><a href="#otras">Otras tres formas</a></li><li><a href="#sonido">Solo el sonido</a></li><li><a href="#subtitulos">Subtítulos</a></li><li><a href="#formato">MP4 o TS</a></li><li><a href="#ocultar">Mostrar otra vez el botón</a></li><li><a href="#no-se-puede">Lo que no se puede descargar</a></li></ul></aside>
+</div>
+<script src="manual.js?v=20261220" defer></script>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Colas y horarios · Manual de SotoDM</title>
+<meta name="description" content="Deja las descargas para la noche o reparte la velocidad durante el día.">
+<link rel="icon" href="../img/logo.png" type="image/png">
+<link rel="canonical" href="https://sotomontes.com/sotodm/manual/colas.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="manual.css?v=20261220">
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header class="top">
+  <a class="brand" href="../"><img src="../img/logo.png" alt="" width="28" height="28"><span>SotoDM</span></a>
+  <nav class="top-links" aria-label="Sitio"><a href="../">Inicio</a><a href="./">Manual</a><a href="problemas.html">Ayuda</a></nav>
+</header>
+<div class="layout">
+  <details class="side" open>
+    <summary>Contenido y búsqueda</summary>
+    <div class="buscar" role="search"><label for="q">Buscar en el manual</label><input id="q" type="search" autocomplete="off" spellcheck="false"><div id="hallazgos" class="hallazgos" aria-live="polite" hidden></div></div>
+    <nav id="menu" aria-label="Manual"><div class="side-grupo"><h2>Primeros pasos</h2><ul><li><a href="./">Empieza aquí</a></li><li><a href="instalar.html">Instalar SotoDM</a></li><li><a href="extension.html">Instalar la extensión</a></li><li><a href="primera-descarga.html">Tu primera descarga</a></li></ul></div><div class="side-grupo"><h2>Descargar de páginas</h2><ul><li><a href="videos.html">Vídeos</a></li><li><a href="imagenes.html">Imágenes</a></li><li><a href="enlaces.html">Muchos enlaces</a></li></ul></div><div class="side-grupo"><h2>Organizar</h2><ul><li><a href="colas.html" aria-current="page">Colas y horarios</a></li><li><a href="al-terminar.html">Al terminar</a></li></ul></div><div class="side-grupo"><h2>A tu gusto</h2><ul><li><a href="temas.html">Temas</a></li><li><a href="opciones.html">Opciones, una por una</a></li><li><a href="portable.html">Versión portable</a></li></ul></div><div class="side-grupo"><h2>Ayuda</h2><ul><li><a href="atajos.html">Atajos y comandos</a></li><li><a href="problemas.html">Problemas comunes</a></li><li><a href="condiciones.html">Condiciones de uso</a></li></ul></div></nav>
+  </details>
+  <main id="contenido" class="doc">
+    <p class="grupo">Organizar</p>
+    <h1>Colas y horarios</h1>
+    <p class="lede">Deja las descargas para la noche o reparte la velocidad durante el día.</p>
+<h2 id="cola">Programar una cola</h2>
+<ol>
+<li>Haz clic derecho en tus descargas y elige <b>Añadir a la cola</b>.</li>
+<li>Pulsa <b>Planificador</b>.</li>
+<li>Marca <b>Iniciar la descarga a las</b>, pon la hora y los días.</li>
+<li>Si quieres, marca también la hora de parada y qué hacer al terminar.</li>
+<li>Pulsa <b>Aplicar</b>.</li>
+</ol>
+<figure><a href="../img/planificador.webp"><img src="../img/planificador.webp" alt="Planificador con inicio a las 11 de la noche de lunes a viernes, parada a las 7:30 y apagado al terminar" width="1520" height="1040"></a><figcaption>Esta cola corre de lunes a viernes por la noche y apaga el equipo al terminar.</figcaption></figure>
+<div class="ojo"><p><b>SotoDM tiene que estar abierto</b> a esa hora, aunque sea en la bandeja junto al reloj. El equipo debe estar encendido.</p></div>
+<h2 id="cuantas">Cuántas a la vez</h2>
+<p>En la pestaña <b>Archivos en la cola</b> eliges de 1 a 10 descargas simultáneas y cambias el orden con las flechas. De fábrica va una por una.</p>
+<h2 id="velocidad">Limitar la velocidad</h2>
+<ul class="lista">
+<li><b>A todo:</b> menú <b>Descargas, Límite de velocidad</b>.</li>
+<li><b>A una descarga:</b> pestaña <b>Limitador de velocidad</b> de su ventana de progreso.</li>
+<li><b>Por horas:</b> <b>Opciones, Límites y horarios</b>, botón <b>Añadir regla</b>.</li>
+<li><b>Mientras juegas:</b> <b>Opciones, Conexión</b>, casilla <b>Modo considerado / gamer</b>.</li>
+</ul>
+<figure><a href="../img/op-limites.webp"><img src="../img/op-limites.webp" alt="Límites y horarios con una cuota de 500 MB por hora y una regla de 300 KB por segundo en horario laboral" width="1720" height="1200" loading="lazy"></a><figcaption>Una cuota de datos y una regla para el horario de trabajo.</figcaption></figure>
+<h2 id="cuota">Internet con datos limitados</h2>
+<p>En la misma pestaña, marca <b>No descargar más de</b> y pon los MB y las horas. Al llegar al tope, SotoDM espera y sigue solo.</p>
+    <nav class="pasos" aria-label="Páginas"><a class="paso" href="enlaces.html"><span>Anterior</span><b>Muchos enlaces</b></a><a class="paso sig" href="al-terminar.html"><span>Siguiente</span><b>Al terminar</b></a></nav>
+    <footer class="pie">Manual de SotoDM 0.9.0. © 2026 Sebastian Sotomontes.</footer>
+  </main>
+  <aside class="toc" aria-label="En esta página"><h2>En esta página</h2><ul><li><a href="#cola">Programar una cola</a></li><li><a href="#cuantas">Cuántas a la vez</a></li><li><a href="#velocidad">Limitar la velocidad</a></li><li><a href="#cuota">Internet con datos limitados</a></li></ul></aside>
+</div>
+<script src="manual.js?v=20261220" defer></script>
+</body>
+</html>

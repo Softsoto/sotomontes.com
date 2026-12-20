@@ -15,7 +15,7 @@ export const projects = [
   { name: 'SOTO PLAYER', url: 'https://github.com/Softsoto/SotoPlayer', cat: 'escritorio', image: 'soto-player',
     desc: 'Plataforma multimedia para Windows: video, música, streams de red y TV en vivo en una sola app, con skins y complementos.',
     stack: ['Tauri 2', 'Rust', 'React', 'libmpv'] },
-  { name: 'SotoDM', url: 'https://github.com/Softsoto/SotoDM', cat: 'escritorio', image: 'sotodm',
+  { name: 'SotoDM', url: 'https://github.com/Softsoto/SotoDM', site: '/sotodm/', cat: 'escritorio', image: 'sotodm',
     desc: 'Gestor de descargas con segmentación dinámica, colas, planificador, video, BitTorrent, MEGA, servicios debrid y extensión de navegador.',
     stack: ['C#', '.NET 10', 'WebView2'] },
   { name: 'SOTO', url: 'https://github.com/Softsoto/SOTO', cat: 'escritorio', image: 'soto',

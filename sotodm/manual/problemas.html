@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Problemas comunes · Manual de SotoDM</title>
+<meta name="description" content="Busca lo que te pasa y prueba en orden.">
+<link rel="icon" href="../img/logo.png" type="image/png">
+<link rel="canonical" href="https://sotomontes.com/sotodm/manual/problemas.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="manual.css?v=20261220">
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header class="top">
+  <a class="brand" href="../"><img src="../img/logo.png" alt="" width="28" height="28"><span>SotoDM</span></a>
+  <nav class="top-links" aria-label="Sitio"><a href="../">Inicio</a><a href="./">Manual</a><a href="problemas.html">Ayuda</a></nav>
+</header>
+<div class="layout">
+  <details class="side" open>
+    <summary>Contenido y búsqueda</summary>
+    <div class="buscar" role="search"><label for="q">Buscar en el manual</label><input id="q" type="search" autocomplete="off" spellcheck="false"><div id="hallazgos" class="hallazgos" aria-live="polite" hidden></div></div>
+    <nav id="menu" aria-label="Manual"><div class="side-grupo"><h2>Primeros pasos</h2><ul><li><a href="./">Empieza aquí</a></li><li><a href="instalar.html">Instalar SotoDM</a></li><li><a href="extension.html">Instalar la extensión</a></li><li><a href="primera-descarga.html">Tu primera descarga</a></li></ul></div><div class="side-grupo"><h2>Descargar de páginas</h2><ul><li><a href="videos.html">Vídeos</a></li><li><a href="imagenes.html">Imágenes</a></li><li><a href="enlaces.html">Muchos enlaces</a></li></ul></div><div class="side-grupo"><h2>Organizar</h2><ul><li><a href="colas.html">Colas y horarios</a></li><li><a href="al-terminar.html">Al terminar</a></li></ul></div><div class="side-grupo"><h2>A tu gusto</h2><ul><li><a href="temas.html">Temas</a></li><li><a href="opciones.html">Opciones, una por una</a></li><li><a href="portable.html">Versión portable</a></li></ul></div><div class="side-grupo"><h2>Ayuda</h2><ul><li><a href="atajos.html">Atajos y comandos</a></li><li><a href="problemas.html" aria-current="page">Problemas comunes</a></li><li><a href="condiciones.html">Condiciones de uso</a></li></ul></div></nav>
+  </details>
+  <main id="contenido" class="doc">
+    <p class="grupo">Ayuda</p>
+    <h1>Problemas comunes</h1>
+    <p class="lede">Busca lo que te pasa y prueba en orden.</p>
+<h2 id="sin-conexion">La extensión dice «Sin conexión»</h2>
+<ol>
+<li>Abre SotoDM y déjalo abierto.</li>
+<li>Pulsa el icono de la extensión y <b>Reintentar conexión</b>.</li>
+<li>Si sigue igual, recárgala en la página de extensiones y reinicia el navegador.</li>
+</ol>
+<p>Con la versión portable no se conecta: hace falta la instalada.</p>
+<h2 id="no-captura">El navegador sigue descargando por su cuenta</h2>
+<ul class="lista">
+<li>Pulsa el icono y revisa que <b>Capturar descargas del navegador</b> esté encendido.</li>
+<li>Mira que la extensión del archivo esté en <b>Opciones, Tipos de archivo</b>.</li>
+<li>Desactiva las extensiones de otros gestores de descargas: se quitan los archivos entre sí.</li>
+</ul>
+<h2 id="sin-modo">No aparece «Cargar descomprimida»</h2>
+<p>El modo desarrollador está apagado. Enciéndelo como se ve en <a href="extension.html">Instalar la extensión</a>. Si el interruptor está bloqueado, el equipo lo administra una empresa o colegio y debe permitirlo su responsable.</p>
+<h2 id="manifiesto">«Falta el archivo de manifiesto»</h2>
+<p>Elegiste otra carpeta. Tiene que ser la que se llama <code>extension</code>, la que contiene <code>manifest.json</code>.</p>
+<h2 id="sin-boton">No sale el botón sobre el vídeo</h2>
+<ul class="lista">
+<li>Reproduce el vídeo unos segundos y vuelve a pasar el ratón.</li>
+<li>Recarga la página si estaba abierta antes de instalar la extensión.</li>
+<li>Pulsa el icono: puede que el botón esté oculto en ese sitio, o que el vídeo salga en la lista.</li>
+</ul>
+<h2 id="sin-sonido">El vídeo no tiene sonido, o quedaron dos archivos</h2>
+<p>Falta ffmpeg. Instálalo en <b>Opciones, Vídeo</b> y descarga de nuevo.</p>
+<h2 id="youtube">YouTube u otro sitio dejó de funcionar</h2>
+<p>Los sitios cambian a menudo. Pulsa <b>Instalar / actualizar yt-dlp</b> en <b>Opciones, Vídeo</b> y prueba otra vez.</p>
+<h2 id="pagina">Bajó una página en vez del archivo</h2>
+<p>El enlace venció o pide iniciar sesión. Entra al sitio en el navegador y descarga desde ahí, para que SotoDM reciba tu sesión.</p>
+<h2 id="lento">Va lento</h2>
+<ul class="lista">
+<li>Revisa que no esté puesto un límite en <b>Descargas, Límite de velocidad</b>, ni una regla por horas.</li>
+<li>Muchos sitios gratuitos limitan la velocidad en su servidor. Ahí ningún gestor puede ir más rápido.</li>
+</ul>
+<h2 id="registro">Nada de esto funcionó</h2>
+<p>SotoDM anota cada fallo en el archivo <code>%APPDATA%\SotoDM\soto.log</code>. Las últimas líneas suelen decir la causa. Si lo compartes, revísalo antes: puede contener direcciones de tus descargas.</p>
+    <nav class="pasos" aria-label="Páginas"><a class="paso" href="atajos.html"><span>Anterior</span><b>Atajos y comandos</b></a><a class="paso sig" href="condiciones.html"><span>Siguiente</span><b>Condiciones de uso</b></a></nav>
+    <footer class="pie">Manual de SotoDM 0.9.0. © 2026 Sebastian Sotomontes.</footer>
+  </main>
+  <aside class="toc" aria-label="En esta página"><h2>En esta página</h2><ul><li><a href="#sin-conexion">La extensión dice «Sin conexión»</a></li><li><a href="#no-captura">El navegador sigue descargando por su cuenta</a></li><li><a href="#sin-modo">No aparece «Cargar descomprimida»</a></li><li><a href="#manifiesto">«Falta el archivo de manifiesto»</a></li><li><a href="#sin-boton">No sale el botón sobre el vídeo</a></li><li><a href="#sin-sonido">El vídeo no tiene sonido, o quedaron dos archivos</a></li><li><a href="#youtube">YouTube u otro sitio dejó de funcionar</a></li><li><a href="#pagina">Bajó una página en vez del archivo</a></li><li><a href="#lento">Va lento</a></li><li><a href="#registro">Nada de esto funcionó</a></li></ul></aside>
+</div>
+<script src="manual.js?v=20261220" defer></script>
+</body>
+</html>

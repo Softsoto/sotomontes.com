@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SotoDM: gestor de descargas para Windows</title>
+<meta name="description" content="SotoDM es un gestor de descargas gratis para Windows: hasta 32 conexiones por archivo, vídeo de más de mil sitios, torrents, colas con horario y diez temas animados.">
+<meta property="og:title" content="SotoDM: gestor de descargas para Windows">
+<meta property="og:description" content="Archivos, vídeos, torrents y paquetes de enlaces, con colas, horarios y diez temas animados.">
+<meta property="og:image" content="https://sotomontes.com/sotodm/img/social.jpg">
+<link rel="icon" href="img/logo.png" type="image/png">
+<link rel="canonical" href="https://sotomontes.com/sotodm/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css?v=20261220">
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+
+<header class="nav" id="nav">
+  <div class="container nav-in">
+    <a class="brand" href="./" aria-label="SotoDM, inicio"><img src="img/logo.png" alt="" width="32" height="32"><span>SotoDM</span></a>
+    <nav aria-label="Secciones">
+      <ul class="nav-links">
+        <li><a href="#funciones">Funciones</a></li>
+        <li><a href="#empezar">Cómo se usa</a></li>
+        <li><a href="#temas">Temas</a></li>
+        <li><a href="#novedades">Novedades</a></li>
+        <li><a href="#preguntas">Preguntas</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-accent btn-nav" href="manual/">Manual</a>
+  </div>
+</header>
+
+<main id="contenido">
+  <section class="hero">
+    <canvas class="hero-foto" id="cielo" aria-hidden="true"></canvas>
+    <div class="container hero-in">
+      <h1>Descarga a toda velocidad y sin perder nada</h1>
+      <p class="lede">Archivos, vídeos, torrents y paquetes de enlaces en un solo programa para Windows.</p>
+      <div class="actions">
+        <a class="btn btn-white" href="manual/">Leer el manual</a>
+        <a class="btn btn-outline" href="#funciones">Ver funciones</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="container producto">
+    <img src="img/principal.webp" alt="La ventana principal de SotoDM con tres descargas en marcha, una en pausa, dos en cola y cinco completadas" width="1696" height="992">
+  </div>
+
+  <section class="cifras" aria-labelledby="cifras-t">
+    <div class="container">
+      <h2 id="cifras-t" class="centro">Lo que trae la 0.9</h2>
+      <ul class="cifras-grid">
+        <li><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4v11M12 4v15M19 4v8M2.500 12.500L5 15l2.500-2.500M9.500 16.500L12 19l2.500-2.500M16.500 9.500L19 12l2.500-2.500"/></svg></span><b>32</b><span>conexiones por archivo</span></li>
+        <li><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3zM10 9l5 3-5 3z"/></svg></span><b>+1000</b><span>sitios de vídeo</span></li>
+        <li><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3zM3 9h18M6 7h.01M9 7h.01"/></svg></span><b>5</b><span>navegadores</span></li>
+        <li><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18c1 0 1.500-.8 1.500-1.500 0-1.500 1-2.500 2.500-2.500H18a3 3 0 0 0 3-3c0-6-4-11-9-11z"/></svg></span><b>10</b><span>temas animados</span></li>
+        <li><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l4 4 10-10"/></svg></span><b>63</b><span>pruebas automáticas</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="instalar" id="empezar">
+    <div class="container">
+      <h2 class="centro">Listo en tres pasos</h2>
+      <p class="sub centro">Windows 10 u 11 de 64 bits. No pide permisos de administrador.</p>
+      <ol class="pasos-lista">
+        <li><h3>Instala SotoDM</h3><p>El asistente lo deja en tu usuario, con acceso en el menú Inicio.</p></li>
+        <li><h3>Activa la extensión</h3><p>Una guía te lleva por Edge, Chrome o Brave. Se hace una sola vez.</p></li>
+        <li><h3>Descarga como siempre</h3><p>Haz clic en un enlace y SotoDM lo recoge con tu sesión del sitio.</p></li>
+      </ol>
+      <div class="actions centro-flex"><a class="btn btn-outline" href="manual/instalar.html">Instrucciones completas</a></div>
+    </div>
+  </section>
+
+  <section class="funciones" id="funciones">
+    <div class="container">
+      <div class="func">
+        <img class="func-shot angosta" src="img/progreso.webp" alt="Ventana de progreso con una descarga repartida en ocho conexiones" width="1060" height="872" loading="lazy">
+        <div class="func-text">
+          <h2>Ocho manos para cada archivo</h2>
+          <p>Divide la descarga en partes que bajan a la vez. Si una termina antes, ayuda a la más lenta. Tras un corte o un apagón, sigue donde iba.</p>
+          <a class="mas" href="manual/primera-descarga.html">Tu primera descarga</a>
+        </div>
+      </div>
+      <div class="func inv">
+        <img class="func-shot angosta" src="img/video.webp" alt="Ventana para elegir calidad, idioma del audio y carpeta de un vídeo" width="1240" height="960" loading="lazy">
+        <div class="func-text">
+          <h2>El vídeo, con su audio y subtítulos</h2>
+          <p>Elige calidad e idioma desde el botón que aparece sobre el vídeo. Guarda MP4, TS o solo el sonido, y los subtítulos en .srt.</p>
+          <a class="mas" href="manual/videos.html">Descargar vídeos</a>
+        </div>
+      </div>
+      <div class="func">
+        <img class="func-shot" src="img/capturador.webp" alt="El capturador de enlaces con dos paquetes, los enlaces en línea y uno caído" width="1960" height="1200" loading="lazy">
+        <div class="func-text">
+          <h2>Pega un texto, salen los enlaces</h2>
+          <p>El capturador revisa cuáles siguen vivos, agrupa las partes de un mismo archivo y las descomprime al terminar.</p>
+          <a class="mas" href="manual/enlaces.html">Usar el capturador</a>
+        </div>
+      </div>
+      <div class="func inv">
+        <img class="func-shot" src="img/planificador.webp" alt="El planificador con una cola que corre de lunes a viernes por la noche y apaga el equipo al terminar" width="1520" height="1040" loading="lazy">
+        <div class="func-text">
+          <h2>Que trabaje mientras duermes</h2>
+          <p>Cada cola tiene días, hora de inicio y hora de parada. Al terminar puede apagar el equipo.</p>
+          <a class="mas" href="manual/colas.html">Colas y horarios</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="usos" aria-labelledby="mas-t">
+    <div class="container">
+      <h2 id="mas-t" class="centro">Y además</h2>
+      <ul class="cards">
+        <li><h3>Torrents</h3><p>Enlaces magnet y archivos .torrent, eligiendo qué bajar.</p></li>
+        <li><h3>Nubes y alojamientos</h3><p>MEGA, MediaFire, Google Drive, Dropbox, pixeldrain y más.</p></li>
+        <li><h3>Servicios debrid</h3><p>Con tu cuenta de Real-Debrid o AllDebrid.</p></li>
+        <li><h3>Reglas</h3><p>Mueve, renombra o descomprime cada archivo al terminar.</p></li>
+        <li><h3>Modo gamer</h3><p>Baja la velocidad sola mientras juegas.</p></li>
+        <li><h3>Control desde el móvil</h3><p>Mira el avance y añade enlaces desde tu Wi-Fi.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="temas" id="temas" aria-labelledby="temas-t">
+    <div class="container temas-in">
+      <div class="temas-text">
+        <h2 id="temas-t">Diez temas con mundo propio</h2>
+        <p>Cambian los colores, los iconos y la escena que se mueve abajo. Con el creador puedes hacer el tuyo.</p>
+        <div class="temas-tabs" role="group" aria-label="Elegir tema">
+          <button type="button" aria-pressed="true" data-tema="tema-noventas">Años 90</button>
+          <button type="button" aria-pressed="false" data-tema="tema-sakura">Sakura</button>
+          <button type="button" aria-pressed="false" data-tema="tema-retro">Retro</button>
+          <button type="button" aria-pressed="false" data-tema="tema-rock">Rock</button>
+          <button type="button" aria-pressed="false" data-tema="tema-synthwave">Synthwave</button>
+          <button type="button" aria-pressed="false" data-tema="tema-cyberpunk">Cyberpunk</button>
+          <button type="button" aria-pressed="false" data-tema="tema-rejilla-azul">Rejilla azul</button>
+          <button type="button" aria-pressed="false" data-tema="tema-rejilla-ambar">Rejilla ámbar</button>
+          <button type="button" aria-pressed="false" data-tema="tema-rejilla-violeta">Rejilla violeta</button>
+          <button type="button" aria-pressed="false" data-tema="principal">Clásico</button>
+        </div>
+        <a class="mas" href="manual/temas.html">Crear tu tema</a>
+      </div>
+      <figure class="temas-shot">
+        <img id="tema-img" src="img/tema-noventas.webp" alt="SotoDM con el tema Años 90" width="1696" height="992" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <section class="seguridad" id="novedades" aria-labelledby="nov-t">
+    <div class="container">
+      <h2 id="nov-t" class="centro">Novedades de la 0.9</h2>
+      <ul class="cards cards-4">
+        <li><h3>Audio aparte</h3><p>Une la pista de sonido cuando el sitio la entrega separada.</p></li>
+        <li><h3>Subtítulos</h3><p>Junto al vídeo en .srt o dentro del archivo.</p></li>
+        <li><h3>ffmpeg en un clic</h3><p>Se instala desde Opciones y se comprueba antes de usarlo.</p></li>
+        <li><h3>Botón por sitio</h3><p>Oculta el botón de vídeo donde te estorbe.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="faq" id="preguntas" aria-labelledby="faq-t">
+    <div class="container faq-in">
+      <h2 id="faq-t" class="centro">Preguntas frecuentes</h2>
+      <div class="faq-list">
+        <details><summary>¿Cuánto cuesta?</summary><p>Nada. SotoDM es gratis y no muestra publicidad.</p></details>
+        <details><summary>¿Dónde lo descargo?</summary><p>Todavía no hay descarga pública. Cuando la haya, el enlace estará en esta página.</p></details>
+        <details><summary>¿Funciona en Mac o Linux?</summary><p>No. Solo en Windows 10 (versión 1809 o posterior) y Windows 11, de 64 bits.</p></details>
+        <details><summary>¿Puedo llevarlo en una USB?</summary><p>Sí, hay una versión portable que guarda todo junto al programa. <a href="manual/portable.html">Cómo funciona</a>.</p></details>
+        <details><summary>¿Descarga cualquier vídeo?</summary><p>No. Los vídeos con protección anticopia (DRM) no se pueden bajar, y si un sitio pide una verificación, la resuelves tú en el navegador.</p></details>
+        <details><summary>¿Envía mis datos a algún lado?</summary><p>No. La lista, los ajustes y las estadísticas quedan en tu equipo, y las contraseñas se guardan cifradas.</p></details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="pie">
+  <div class="container pie-in">
+    <div class="pie-marca">
+      <a class="brand" href="./"><img src="img/logo.png" alt="" width="32" height="32"><span>SotoDM</span></a>
+      <p>Hecho en Colombia.</p>
+      <p>Usa yt-dlp, MonoTorrent y ffmpeg.</p>
+    </div>
+    <div class="pie-cols">
+      <div><h3>Producto</h3><ul><li><a href="#funciones">Funciones</a></li><li><a href="#temas">Temas</a></li><li><a href="#novedades">Novedades</a></li></ul></div>
+      <div><h3>Ayuda</h3><ul><li><a href="manual/">Manual</a></li><li><a href="manual/problemas.html">Problemas comunes</a></li><li><a href="manual/condiciones.html">Condiciones de uso</a></li></ul></div>
+      <div><h3>Proyecto</h3><ul><li><a href="https://sotomontes.com">sotomontes.com</a></li><li><a href="https://github.com/Softsoto/SotoDM">GitHub</a></li></ul></div>
+    </div>
+  </div>
+  <div class="container pie-base">
+    <p>© 2026 Sebastian Sotomontes. Gracias a Basted y Lyanna.</p>
+  </div>
+</footer>
+
+<script src="cielo.js?v=20261220" defer></script>
+<script>
+  const nav = document.getElementById("nav"), setNav = () => nav.classList.toggle("solida", scrollY > 40);
+  setNav(); addEventListener("scroll", setNav, { passive: true });
+  const img = document.getElementById("tema-img");
+  document.querySelectorAll("[data-tema]").forEach((b) => b.addEventListener("click", () => {
+    document.querySelectorAll("[data-tema]").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+    img.src = "img/" + b.dataset.tema + ".webp"; img.alt = "SotoDM con el tema " + b.textContent;
+  }));
+</script>
+</body>
+</html>
