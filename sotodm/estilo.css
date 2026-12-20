@@ -48,7 +48,7 @@ ul { list-style: none; margin: 0; padding: 0; }
 .nav-links a:hover { color: var(--color-ink-2); text-decoration: underline; text-underline-offset: 6px; }
 .btn-nav { min-height: 38px; padding: 0 var(--space-md); font-size: var(--text-sm); }
 
-/* portada: cielo en pixel art, a todo lo ancho */
+/* portada: foto de los Andes, a todo lo ancho */
 .hero { position: relative; min-height: min(88svh, 820px); display: grid; align-items: center; isolation: isolate; padding-block: var(--space-4xl); }
 .hero-foto { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 62%; z-index: -2; }
 .hero::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(var(--color-scrim-top), var(--color-scrim) 55%, var(--color-paper)); }
@@ -177,7 +177,8 @@ section { padding: var(--space-4xl) 0; }
 
 /* SotoDM */
 .hero { background: var(--color-cielo); }
-.hero-foto { image-rendering: pixelated; }
+.hero-foto { object-position: 50% 30%; }
+.hero::after { background: linear-gradient(oklch(20% 0.06 255 / .45), transparent 22%, transparent 55%, var(--color-paper)), radial-gradient(ellipse 46rem 24rem at 50% 45%, oklch(20% 0.06 255 / .62), oklch(20% 0.06 255 / .4) 55%, transparent); }
 .hero h1 { max-width: 17ch; }
 .brand img, .func-shot, .producto img, .temas-shot img { border-radius: 10px; }
 .producto img, .func-shot, .temas-shot img { border: 1px solid var(--color-rule); }
@@ -189,3 +190,13 @@ section { padding: var(--space-4xl) 0; }
 .pasos-lista p { color: var(--color-ink-2); }
 .instalar .actions { margin-top: var(--space-xl); }
 @media (max-width: 900px) { .pasos-lista { grid-template-columns: minmax(0, 1fr); } .temas-shot { order: -1; } }
+/* descargar desde la extensión: capturas numeradas */
+.extension figure { margin: var(--space-xl) 0 0; }
+.extension figure img { width: 100%; border: 1px solid var(--color-rule); border-radius: 10px; }
+.extension figcaption { color: var(--color-ink-2); margin-top: var(--space-sm); }
+.extension figcaption b { display: inline-grid; place-items: center; width: 1.6em; height: 1.6em; border-radius: 50%; background: var(--color-accent); color: var(--color-accent-ink); font-size: .85em; margin-right: .15em; }
+.extension h3 { font-size: var(--text-xl); margin-top: var(--space-2xl); }
+.dos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-lg); }
+.dos figure { margin-top: var(--space-md); }
+.extension .actions { margin-top: var(--space-2xl); }
+@media (max-width: 900px) { .dos { grid-template-columns: minmax(0, 1fr); } }

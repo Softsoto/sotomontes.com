@@ -13,7 +13,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="estilo.css?v=20261220">
+<link rel="stylesheet" href="estilo.css?v=20261220d">
 </head>
 <body>
 <a class="skip" href="#contenido">Saltar al contenido</a>
@@ -24,7 +24,7 @@
     <nav aria-label="Secciones">
       <ul class="nav-links">
         <li><a href="#funciones">Funciones</a></li>
-        <li><a href="#empezar">Cómo se usa</a></li>
+        <li><a href="#extension">Cómo descargar</a></li>
         <li><a href="#temas">Temas</a></li>
         <li><a href="#novedades">Novedades</a></li>
         <li><a href="#preguntas">Preguntas</a></li>
@@ -36,13 +36,13 @@
 
 <main id="contenido">
   <section class="hero">
-    <canvas class="hero-foto" id="cielo" aria-hidden="true"></canvas>
+    <img class="hero-foto" src="img/andes-2560.webp" srcset="img/andes-1280.webp 1280w, img/andes-2560.webp 2560w, img/andes-3840.webp 3840w" sizes="100vw" alt="" width="3840" height="2406" fetchpriority="high">
     <div class="container hero-in">
       <h1>Descarga a toda velocidad y sin perder nada</h1>
       <p class="lede">Archivos, vídeos, torrents y paquetes de enlaces en un solo programa para Windows.</p>
       <div class="actions">
         <a class="btn btn-white" href="manual/">Leer el manual</a>
-        <a class="btn btn-outline" href="#funciones">Ver funciones</a>
+        <a class="btn btn-outline" href="#extension">Ver cómo descargar</a>
       </div>
     </div>
   </section>
@@ -77,6 +77,29 @@
     </div>
   </section>
 
+  <section class="extension" id="extension" aria-labelledby="ext-t">
+    <div class="container">
+      <h2 id="ext-t" class="centro">Pulsa el icono y elige qué descargar</h2>
+      <p class="sub centro">La extensión te muestra los vídeos, los audios y las imágenes de la página que tienes abierta.</p>
+      <figure><a href="img/ext-menu.webp"><img src="img/ext-menu.webp" alt="Navegador con la ventanita de SotoDM abierta: el icono marcado con 1, el botón Descargar de un vídeo con 2 y el botón Imágenes de la página con 3" width="1650" height="990" loading="lazy"></a><figcaption><b>1</b> Pulsa el icono de SotoDM. <b>2</b> Descarga un vídeo. <b>3</b> Abre todas las imágenes.</figcaption></figure>
+      <h3>Para descargar un vídeo</h3>
+      <div class="dos">
+        <figure><a href="img/ext-video-1.webp"><img src="img/ext-video-1.webp" alt="Un vídeo con el botón verde Descargar este vídeo marcado con 1" width="1650" height="990" loading="lazy"></a><figcaption><b>1</b> También puedes pasar el ratón por el vídeo y pulsar el botón verde.</figcaption></figure>
+        <figure><a href="img/ext-video-2.webp"><img src="img/ext-video-2.webp" alt="Ventana de SotoDM con calidad y audio, y el botón Iniciar descarga marcado con 2" width="1650" height="990" loading="lazy"></a><figcaption><b>2</b> Elige calidad e idioma, y pulsa Iniciar descarga.</figcaption></figure>
+      </div>
+      <h3>Para descargar las imágenes</h3>
+      <div class="dos">
+        <figure><a href="img/ext-imagenes-1.webp"><img src="img/ext-imagenes-1.webp" alt="Una galería con la ventanita de SotoDM: el icono marcado con 1 y el botón Imágenes de la página con 2" width="1650" height="990" loading="lazy"></a><figcaption><b>1</b> Pulsa el icono. <b>2</b> Pulsa Imágenes de la página.</figcaption></figure>
+        <figure><a href="img/ext-imagenes-2.webp"><img src="img/ext-imagenes-2.webp" alt="Ventana con ocho miniaturas, seis elegidas, y el botón Descargar ahora marcado con 3" width="1650" height="990" loading="lazy"></a><figcaption><b>3</b> Quita las que no quieras y pulsa Descargar ahora.</figcaption></figure>
+      </div>
+      <h3>Para descargar un archivo</h3>
+      <div class="dos">
+        <figure><a href="img/ext-archivo-1.webp"><img src="img/ext-archivo-1.webp" alt="Una página con el botón Descargar la guía marcado con 1" width="1650" height="990" loading="lazy"></a><figcaption><b>1</b> Haz clic en el enlace de descarga, como siempre.</figcaption></figure>
+        <figure><a href="img/ext-archivo-2.webp"><img src="img/ext-archivo-2.webp" alt="Ventana de SotoDM con el nombre y la carpeta del archivo, y el botón Iniciar descarga marcado con 2" width="1650" height="990" loading="lazy"></a><figcaption><b>2</b> Revisa el nombre y la carpeta, y pulsa Iniciar descarga.</figcaption></figure>
+      </div>
+      <div class="actions centro-flex"><a class="btn btn-accent" href="manual/extension.html">Instalar la extensión</a><a class="btn btn-outline" href="manual/videos.html">Más sobre vídeos</a><a class="btn btn-outline" href="manual/imagenes.html">Más sobre imágenes</a></div>
+    </div>
+  </section>
   <section class="funciones" id="funciones">
     <div class="container">
       <div class="func">
@@ -186,6 +209,7 @@
       <a class="brand" href="./"><img src="img/logo.png" alt="" width="32" height="32"><span>SotoDM</span></a>
       <p>Hecho en Colombia.</p>
       <p>Usa yt-dlp, MonoTorrent y ffmpeg.</p>
+      <p>Foto de portada: Anna Goncharova, dominio público.</p>
     </div>
     <div class="pie-cols">
       <div><h3>Producto</h3><ul><li><a href="#funciones">Funciones</a></li><li><a href="#temas">Temas</a></li><li><a href="#novedades">Novedades</a></li></ul></div>
@@ -198,7 +222,6 @@
   </div>
 </footer>
 
-<script src="cielo.js?v=20261220" defer></script>
 <script>
   const nav = document.getElementById("nav"), setNav = () => nav.classList.toggle("solida", scrollY > 40);
   setNav(); addEventListener("scroll", setNav, { passive: true });

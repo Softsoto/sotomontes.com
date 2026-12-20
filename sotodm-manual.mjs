@@ -101,6 +101,7 @@ ${foto("popup", "La ventanita de la extensión con el estado Conectado, dos inte
 <li>Se abre una ventana de SotoDM con el nombre, el tamaño y la carpeta. Cámbialos si quieres.</li>
 <li>Pulsa <b>Iniciar descarga</b>, o <b>Descargar más tarde</b> para dejarla en la cola.</li>
 </ol>
+${foto("ext-archivo-2", "Ventana de SotoDM sobre la página, con el botón Iniciar descarga marcado", "La ventana que aparece al hacer clic en una descarga.")}
 <p>SotoDM recoge los tipos de archivo de una lista: comprimidos, programas, vídeo, música y otros. La cambias en <b>Opciones, Tipos de archivo</b>.</p>
 <h2 id="pegar">Pegando la dirección</h2>
 <ol>
@@ -141,9 +142,15 @@ ${foto("op-video", "Opciones de vídeo con yt-dlp instalado y ffmpeg encontrado"
 </ol>
 ${foto("boton-video", "Un vídeo en una página web con el botón verde Descargar este vídeo en la esquina superior derecha", "El botón sale al pasar el ratón. La × lo oculta en ese sitio.")}
 ${foto("video", "Ventana con la calidad 1920 por 1080 y el audio en español elegidos", "Si el vídeo tiene varios idiomas, eliges el audio aquí.")}
-<h2 id="otras">Otras tres formas</h2>
+<h2 id="icono">Con el icono de la extensión</h2>
+<ol>
+<li>Reproduce el vídeo unos segundos.</li>
+<li>Pulsa el icono de SotoDM, arriba a la derecha del navegador. Aparecen los vídeos y audios de la página.</li>
+<li>Pulsa <b>Descargar</b> en el que quieras.</li>
+</ol>
+${foto("ext-menu", "La ventanita de SotoDM sobre una página con vídeo: icono marcado con 1, Descargar con 2 e Imágenes de la página con 3", "1: el icono. 2: descargar ese vídeo. 3: ver las imágenes de la página.")}
+<h2 id="otras">Otras dos formas</h2>
 <ul class="lista">
-<li><b>El icono de SotoDM</b> en el navegador: muestra los vídeos y audios encontrados, cada uno con su botón <b>Descargar</b>.</li>
 <li><b>El teclado</b>: <kbd>Alt</kbd> + <kbd>↓</kbd> descarga el vídeo de la página.</li>
 <li><b>La dirección</b>: copia la de la página del vídeo y pégala en <b>Añadir URL</b>.</li>
 </ul>
@@ -170,6 +177,7 @@ ${foto("video", "Ventana con la calidad 1920 por 1080 y el audio en español ele
 <li>Se abre una ventana con las miniaturas, todas marcadas. Haz clic en las que no quieras.</li>
 <li>Elige la carpeta en <b>Guardar en</b> y pulsa <b>Descargar ahora</b>.</li>
 </ol>
+${foto("ext-imagenes-1", "Una galería con la ventanita de SotoDM: icono marcado con 1 e Imágenes de la página con 2", "1: el icono. 2: Imágenes de la página.")}
 ${foto("imagenes", "Ventana con ocho imágenes en miniatura, seis marcadas para descargar", "Las que tienen borde azul se descargan. Aquí quedan fuera dos.")}
 <p>El mismo resultado con el ratón: clic derecho en un lugar vacío de la página y <b>Descargar las imágenes de esta página con SotoDM</b>.</p>
 <h2 id="elegir">Elegir más rápido</h2>
