@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Comix: el visor de cómics para Windows y Linux</title>
+<meta name="description" content="Comix 5 es un visor de cómics gratis y de código abierto para Windows y Linux: CBZ, CBR, CB7, PDF y Kindle, doble página, modo manga, lupa y biblioteca.">
+<meta property="og:title" content="Comix: el visor de cómics para Windows y Linux">
+<meta property="og:description" content="CBZ, CBR, CB7, PDF y Kindle, con doble página, modo manga, lupa y biblioteca. Gratis y de código abierto.">
+<meta property="og:image" content="https://sotomontes.com/comix/img/social.jpg">
+<link rel="icon" href="img/logo.png" type="image/png">
+<link rel="canonical" href="https://sotomontes.com/comix/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css?v=20261224a">
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+
+<header class="nav" id="nav">
+  <div class="container nav-in">
+    <a class="brand" href="./" aria-label="Comix, inicio"><img src="img/logo.png" alt="" width="32" height="32"><span>Comix</span></a>
+    <nav aria-label="Secciones">
+      <ul class="nav-links">
+        <li><a href="#funciones">Funciones</a></li>
+        <li><a href="#formatos">Formatos</a></li>
+        <li><a href="#a-tu-gusto">A tu gusto</a></li>
+        <li><a href="#novedades">Novedades</a></li>
+        <li><a href="#preguntas">Preguntas</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-accent btn-nav" href="#descargar">Descargar</a>
+  </div>
+</header>
+
+<main id="contenido">
+  <section class="hero">
+    <img class="hero-foto" src="img/nemo-2560.webp" srcset="img/nemo-1280.webp 1280w, img/nemo-2560.webp 2560w, img/nemo-3840.webp 3840w" sizes="100vw" alt="" width="3840" height="2160" fetchpriority="high">
+    <div class="container hero-in">
+      <img class="hero-logo" src="img/logo.png" alt="" width="88" height="88">
+      <h1>Tus cómics, página a página</h1>
+      <p class="lede">El visor de cómics clásico, de vuelta para Windows y Linux. Gratis y de código abierto.</p>
+      <div class="actions">
+        <a class="btn btn-white" href="#descargar">Descargar Comix 5.1</a>
+        <a class="btn btn-outline" href="https://github.com/Softsoto/Comix">Ver el código</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="container producto">
+    <img src="img/doble.webp" alt="Comix en modo doble página con dos páginas de Little Nemo, las miniaturas a la izquierda y la barra de estado abajo" width="1200" height="820">
+  </div>
+
+  <section class="cifras" aria-labelledby="cifras-t">
+    <div class="container">
+      <h2 id="cifras-t" class="centro">Lo que trae la 5.1</h2>
+      <ul class="cifras-grid">
+        <li><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h7v16H4zM13 4h7v16h-7z"/></svg></span><b>10</b><span>formatos de cómic</span></li>
+        <li><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v12H3zM7 10h.01M11 10h.01M15 10h.01M7 14h10"/></svg></span><b>63</b><span>atajos que puedes cambiar</span></li>
+        <li><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg></span><b>16</b><span>idiomas</span></li>
+        <li><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v11H3zM8 20h8M12 16v4"/></svg></span><b>2</b><span>sistemas: Windows y Linux</span></li>
+        <li><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l4 4 10-10"/></svg></span><b>38</b><span>pruebas automáticas</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="instalar" id="empezar">
+    <div class="container">
+      <h2 class="centro">Listo en tres pasos</h2>
+      <p class="sub centro">No necesita instalación ni permisos de administrador.</p>
+      <ol class="pasos-lista">
+        <li><h3>Descárgalo</h3><p>Un ZIP para Windows o un paquete para Linux, de menos de 15 MB.</p></li>
+        <li><h3>Ábrelo</h3><p>En Windows, descomprime y abre <code>comix.exe</code>. En Linux, <code>install.sh</code> lo pone en tu menú.</p></li>
+        <li><h3>Arrastra un cómic</h3><p>O ábrelo con Ctrl+O. La próxima vez sigue en la página donde lo dejaste.</p></li>
+      </ol>
+      <div class="actions centro-flex"><a class="btn btn-outline" href="#descargar">Ir a las descargas</a></div>
+    </div>
+  </section>
+
+  <section class="funciones" id="funciones">
+    <div class="container">
+      <div class="func">
+        <img class="func-shot angosta" src="img/datos.webp" alt="Una página de Little Nemo ajustada a la ventana, con el recuadro de datos de la página abajo a la izquierda" width="860" height="900" loading="lazy">
+        <div class="func-text">
+          <h2>Sigue donde lo dejaste</h2>
+          <p>Comix recuerda la página de cada cómic. Al terminar uno, abre el siguiente de la carpeta, y con Tab te muestra en qué página vas.</p>
+        </div>
+      </div>
+      <div class="func inv">
+        <img class="func-shot angosta" src="img/lupa.webp" alt="La lupa de Comix ampliando un cuadro de Little Nemo" width="860" height="900" loading="lazy">
+        <div class="func-text">
+          <h2>Una lupa para los globos pequeños</h2>
+          <p>Pulsa G y pasa el ratón por la página para leer la letra menuda sin cambiar el zoom. También tienes Ctrl+rueda, ajuste al ancho, al alto o a un tamaño fijo.</p>
+        </div>
+      </div>
+      <div class="func">
+        <img class="func-shot angosta" src="img/ir.webp" alt="El menú Ir con página siguiente, diez páginas, archivo siguiente y carpeta siguiente" width="860" height="900" loading="lazy">
+        <div class="func-text">
+          <h2>Salta sin buscar</h2>
+          <p>Ve diez páginas adelante con Mayús+Av Pág, al cómic siguiente con Ctrl+N o a la carpeta siguiente con Ctrl+Mayús+N.</p>
+        </div>
+      </div>
+      <div class="func inv">
+        <img class="func-shot" src="img/biblioteca.webp" alt="La biblioteca de Comix con las portadas de cuatro cómics de Little Nemo y los datos del elegido" width="860" height="480" loading="lazy">
+        <div class="func-text">
+          <h2>Tu colección, con portadas</h2>
+          <p>Ordénala por nombre, tamaño o fecha y agrúpala en colecciones. Las carpetas vigiladas añaden los cómics nuevos solas, y «Recientes» guarda lo último que leíste.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="usos" id="formatos" aria-labelledby="formatos-t">
+    <div class="container">
+      <h2 id="formatos-t" class="centro">Abre lo que tengas</h2>
+      <p class="sub centro">Cómics comprimidos, PDF, libros de Kindle sin DRM e imágenes sueltas.</p>
+      <ul class="formatos" aria-label="Formatos">
+        <li>CBZ · ZIP</li><li>CBR · RAR</li><li>CB7 · 7z</li><li>CBT · tar</li><li>gzip · bzip2 · xz</li><li>LHA</li><li>PDF</li><li>AZW3 · MOBI</li><li>JPEG · PNG · WebP</li><li>GIF animado</li><li>TIFF · BMP</li>
+      </ul>
+      <ul class="cards">
+        <li><h3>Con contraseña</h3><p>Abre ZIP, 7z y RAR protegidos: te pide la clave una vez por archivo.</p></li>
+        <li><h3>Doble página y manga</h3><p>Lee de derecha a izquierda, con la portada sola y el espacio entre páginas a tu gusto.</p></li>
+        <li><h3>Mejorar la imagen</h3><p>Brillo, contraste, saturación y nitidez, con histograma. Invierte los colores para leer de noche.</p></li>
+        <li><h3>Editor de archivos</h3><p>Reordena o quita páginas de un cómic y guárdalo como CBZ.</p></li>
+        <li><h3>Marcadores y comentarios</h3><p>Marca páginas y lee los .txt o .nfo que vienen con el cómic.</p></li>
+        <li><h3>Pantallas modernas</h3><p>Se ve nítido en monitores de alta densidad y funciona con X11 y Wayland.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="temas" id="a-tu-gusto" aria-labelledby="gusto-t">
+    <div class="container temas-in">
+      <div class="temas-text">
+        <h2 id="gusto-t">Hazlo a tu manera</h2>
+        <p>Cambia cualquier atajo, manda la página a tus programas con las teclas 1 a 9 y decide cómo se comporta al pasar de página.</p>
+        <div class="temas-tabs" role="group" aria-label="Elegir captura">
+          <button type="button" aria-pressed="true" data-shot="atajos" data-alt="Preferencias, pestaña Atajos, con la lista de acciones y sus teclas">Atajos</button>
+          <button type="button" aria-pressed="false" data-shot="abrir-con" data-alt="Preferencias, pestaña Abrir con, con una orden para abrir la página en Paint">Abrir con</button>
+          <button type="button" aria-pressed="false" data-shot="comportamiento" data-alt="Preferencias, pestaña Comportamiento, con opciones de doble página, archivos y orden">Comportamiento</button>
+          <button type="button" aria-pressed="false" data-shot="invertido" data-alt="Una página de Little Nemo con los colores invertidos">Colores invertidos</button>
+          <button type="button" aria-pressed="false" data-shot="mejorar" data-alt="La ventana Mejorar la imagen con histograma y controles de brillo y contraste">Mejorar</button>
+          <button type="button" aria-pressed="false" data-shot="editar" data-alt="El editor de archivos con las páginas de un cómic en miniatura">Editor</button>
+        </div>
+      </div>
+      <figure class="temas-shot">
+        <img id="shot" src="img/atajos.webp" alt="Preferencias, pestaña Atajos, con la lista de acciones y sus teclas" width="640" height="720" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <section class="seguridad" id="novedades" aria-labelledby="nov-t">
+    <div class="container">
+      <h2 id="nov-t" class="centro">Novedades de la 5.1</h2>
+      <ul class="cards cards-4">
+        <li><h3>PDF y Kindle</h3><p>Lee PDF y libros AZW3 o MOBI sin DRM como cualquier cómic.</p></li>
+        <li><h3>Recuerda la página</h3><p>Cada cómic se abre donde lo dejaste.</p></li>
+        <li><h3>Atajos y «Abrir con»</h3><p>Teclas a tu gusto y tus programas a un clic.</p></li>
+        <li><h3>Carpetas vigiladas</h3><p>Los cómics nuevos entran solos a la biblioteca.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="descargar" id="descargar" aria-labelledby="desc-t">
+    <div class="container">
+      <h2 id="desc-t" class="centro">Descargar Comix 5.1</h2>
+      <p class="sub centro">Gratis, sin publicidad y con el código a la vista.</p>
+      <div class="descargas">
+        <div class="descarga">
+          <div class="so"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.5l7.500-1v7H3zM11 4.400L21 3v8.500H11zM3 12.500h7v7l-7-1zM11 12.500h10V21l-10-1.400z"/></svg><h3>Windows</h3></div>
+          <p>Portable: descomprime y abre <code>comix.exe</code>. Los RAR se leen con lo que trae Windows.</p>
+          <p class="detalle">Windows 10 u 11 de 64 bits · ZIP de 12 MB</p>
+          <div class="actions"><a class="btn btn-accent" href="https://github.com/Softsoto/Comix/releases/download/v5.1.0/Comix-5.1.0-windows-x64.zip">Descargar para Windows</a></div>
+          <p class="detalle">No está firmado: la primera vez Windows puede mostrar un aviso. Pulsa «Más información» y «Ejecutar de todas formas».</p>
+        </div>
+        <div class="descarga">
+          <div class="so"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c-2.200 0-3.500 1.900-3.500 4.300 0 1.300.3 2.300-.6 3.600C6.300 12 5 13.800 5 16.300c0 .8.2 1.500.5 2.100-.9.4-1.500 1-1.500 1.700C4 21.300 6.500 22 9 22c1.200 0 2.200-.3 3-.7.8.4 1.800.7 3 .7 2.500 0 5-.7 5-1.900 0-.7-.6-1.300-1.500-1.700.3-.6.5-1.300.5-2.100 0-2.500-1.300-4.300-2.900-6.400-.9-1.300-.6-2.300-.6-3.600C15.500 3.900 14.200 2 12 2z"/></svg><h3>Linux</h3></div>
+          <p>Para Ubuntu 22.04, Debian 12, Fedora 36 o más recientes (x86-64). Se instala en tu usuario, con su entrada en el menú.</p>
+          <p class="detalle">Paquete de 13 MB · para RAR instala <code>libarchive-tools</code> o <code>unrar</code></p>
+          <div class="codigo">
+            <div class="codigo-head"><span>Terminal</span><button class="btn-copiar" type="button" data-copiar="linux-cmd">Copiar</button></div>
+            <pre id="linux-cmd"><span class="c-cmd">tar</span> xzf Comix-5.1.0-linux-x64.tar.gz
+<span class="c-cmd">cd</span> Comix-5.1.0-linux-x64
+<span class="c-cmd">./install.sh</span></pre>
+          </div>
+          <div class="actions"><a class="btn btn-accent" href="https://github.com/Softsoto/Comix/releases/download/v5.1.0/Comix-5.1.0-linux-x64.tar.gz">Descargar para Linux</a></div>
+        </div>
+      </div>
+      <p class="nota centro">Todas las versiones, el código y las sumas SHA256 están en <a href="https://github.com/Softsoto/Comix/releases">GitHub</a>.</p>
+    </div>
+  </section>
+
+  <section class="faq" id="preguntas" aria-labelledby="faq-t">
+    <div class="container faq-in">
+      <h2 id="faq-t" class="centro">Preguntas frecuentes</h2>
+      <div class="faq-list">
+        <details><summary>¿Cuánto cuesta?</summary><p>Nada. Comix es software libre bajo la licencia GPL: puedes usarlo, compartirlo y modificarlo.</p></details>
+        <details><summary>¿De dónde viene Comix?</summary><p>Pontus Ekberg lo creó entre 2005 y 2009 para Linux. La versión 5 está reescrita desde cero en Rust para que funcione en los equipos de hoy, con la misma interfaz, los mismos iconos y los mismos atajos.</p></details>
+        <details><summary>¿Funciona en Mac?</summary><p>Todavía no. Por ahora hay versiones para Windows y Linux de 64 bits.</p></details>
+        <details><summary>¿Abre cómics con DRM?</summary><p>No. Los libros de Kindle o los PDF con protección anticopia no se pueden abrir.</p></details>
+        <details><summary>¿Por qué no abre un RAR con contraseña?</summary><p>Para esos archivos Comix necesita WinRAR o 7-Zip en Windows, o <code>unrar</code> o <code>7z</code> en Linux.</p></details>
+        <details><summary>¿Envía mis datos a algún lado?</summary><p>No. Tu biblioteca, tus marcadores y la página de cada cómic se guardan solo en tu equipo.</p></details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="pie">
+  <div class="container pie-in">
+    <div class="pie-marca">
+      <a class="brand" href="./"><img src="img/logo.png" alt="" width="32" height="32"><span>Comix</span></a>
+      <p>Hecho en Colombia.</p>
+      <p>Comix original © 2005-2009 Pontus Ekberg. Iconos de Victor Castillejo y del proyecto Tango.</p>
+      <p>Páginas de muestra: <i>Little Nemo in Slumberland</i>, de Winsor McCay (1905-1906), dominio público.</p>
+    </div>
+    <div class="pie-cols">
+      <div><h3>Producto</h3><ul><li><a href="#funciones">Funciones</a></li><li><a href="#formatos">Formatos</a></li><li><a href="#novedades">Novedades</a></li></ul></div>
+      <div><h3>Ayuda</h3><ul><li><a href="#descargar">Descargar</a></li><li><a href="#preguntas">Preguntas</a></li><li><a href="https://github.com/Softsoto/Comix/issues">Avisar de un problema</a></li></ul></div>
+      <div><h3>Proyecto</h3><ul><li><a href="https://sotomontes.com">sotomontes.com</a></li><li><a href="https://github.com/Softsoto/Comix">GitHub</a></li></ul></div>
+    </div>
+  </div>
+  <div class="container pie-base">
+    <p>Comix 5 © 2026 Sebastian Sotomontes. Software libre bajo la GNU GPL, versión 2 o posterior.</p>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById("nav"), setNav = () => nav.classList.toggle("solida", scrollY > 40);
+  setNav(); addEventListener("scroll", setNav, { passive: true });
+  const shot = document.getElementById("shot"), sizes = { atajos: [640, 720], "abrir-con": [640, 720], comportamiento: [640, 720], invertido: [860, 900], mejorar: [360, 420], editar: [750, 600] };
+  document.querySelectorAll("[data-shot]").forEach((b) => b.addEventListener("click", () => {
+    document.querySelectorAll("[data-shot]").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+    const [w, h] = sizes[b.dataset.shot];
+    shot.width = w; shot.height = h; shot.src = "img/" + b.dataset.shot + ".webp"; shot.alt = b.dataset.alt;
+  }));
+  document.querySelectorAll("[data-copiar]").forEach((b) => b.addEventListener("click", async () => {
+    try { await navigator.clipboard.writeText(document.getElementById(b.dataset.copiar).textContent); b.textContent = "Copiado"; }
+    catch { b.textContent = "Selecciona y copia"; }
+    setTimeout(() => { b.textContent = "Copiar"; }, 2000);
+  }));
+</script>
+</body>
+</html>
