@@ -13,7 +13,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="estilo.css?v=20261225b">
+<link rel="stylesheet" href="estilo.css?v=20261226a">
 </head>
 <body>
 <a class="skip" href="#contenido">Saltar al contenido</a>
@@ -110,30 +110,29 @@
 
   <section class="preview">
     <div class="container">
-      <h2 class="centro">Vista previa de la interfaz</h2>
-      <p class="sub centro">Así se verá el centro de Nexum: un círculo para optimizar y los perfiles a la vista.</p>
-      <div class="ventana" role="img" aria-label="Boceto de la ventana de Nexum con el círculo de optimización y los perfiles Lite, Normal y Alto rendimiento">
-        <div class="ventana-top" aria-hidden="true">
-          <span class="sem"></span><span class="sem"></span><span class="sem"></span>
-          <span class="tt">Nexum — Centro</span>
-        </div>
-        <div class="ventana-cuerpo">
-          <div class="anillo" aria-hidden="true">
-            <svg viewBox="0 0 200 200">
-              <circle class="pista" cx="100" cy="100" r="86"/>
-              <circle class="arco" cx="100" cy="100" r="86" stroke-dasharray="540" stroke-dashoffset="151"/>
-              <text class="centro" x="100" y="96">Alto</text>
-              <text class="centro sub" x="100" y="116">rendimiento</text>
-            </svg>
-          </div>
-          <div class="perfiles" aria-hidden="true">
-            <div class="pf"><span>Equipo ligero</span><span class="marca-on"></span></div>
-            <div class="pf"><span>Uso normal</span><span class="marca-on"></span></div>
-            <div class="pf on"><span>Alto rendimiento</span><span class="marca-on"></span></div>
-          </div>
-        </div>
+      <h2 class="centro">La interfaz de Nexum</h2>
+      <p class="sub centro">Capturas reales de la aplicación en desarrollo: el centro de control, los modos y el catálogo de programas.</p>
+
+      <figure class="shot shot-grande">
+        <img src="img/app-panel.jpg" width="1400" height="664" loading="lazy" decoding="async"
+             alt="Panel de Nexum: detecta el equipo (Windows 11, Ryzen 7, 32 GB, GPU), sugiere un perfil y lista los módulos: Perfiles, Software Center, Inicio de Windows, Servicios, Historial y Benchmark.">
+        <figcaption>El Centro de Nexum detecta tu equipo y te dice por dónde seguir.</figcaption>
+      </figure>
+
+      <div class="shots-par">
+        <figure class="shot">
+          <img src="img/app-inicio.jpg" width="1400" height="664" loading="lazy" decoding="async"
+               alt="Pantalla de bienvenida de Nexum con tres modos de optimización: Seguro, Medio y Extremo.">
+          <figcaption>Eliges el modo y Nexum trabaja: Seguro, Medio o Extremo.</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="img/app-software.jpg" width="1400" height="664" loading="lazy" decoding="async"
+               alt="Software Center de Nexum: catálogo de programas con sus logos, por categorías y packs, que se instalan uno a uno con WinGet.">
+          <figcaption>Un catálogo de programas con sus logos, que se instalan solos.</figcaption>
+        </figure>
       </div>
-      <p class="pie-nota">Imagen ilustrativa del diseño. La aplicación está en construcción.</p>
+
+      <p class="pie-nota">Capturas de la aplicación en desarrollo. El diseño final puede cambiar.</p>
     </div>
   </section>
 
