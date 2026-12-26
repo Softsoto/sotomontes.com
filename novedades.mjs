@@ -9,7 +9,7 @@ export const novedades = {
   SotoFactura: { version: '1.0.0', status: 'En desarrollo', platform: 'Windows 10 y 11, 64 bits', news: ['Primera versión: 26 formatos, pagos parciales y sello encadenado.'] },
   'Contabilidad PH': { version: '1.0.0', status: 'En desarrollo', platform: 'Windows 10 y 11, 64 bits', news: ['Primera versión, con cierre de año e informes en PDF y Excel.'] },
   Nexum: { version: '0.1.0', status: 'En desarrollo', platform: 'Windows 10 y 11, 64 bits', news: ['Primera versión del asistente y del Centro Nexum.'] },
-  Comix: { version: '5.0.0', status: 'Funcional', platform: win, news: ['Reescrito en Rust, portable y con 16 idiomas.'] },
+  Comix: { version: '5.3.0', status: 'Funcional', platform: 'Windows 10 y 11, y Linux', news: ['Seis temas con iconos propios, entre ellos Viñeta, que lo vuelve una revista de cómic, y un editor de pieles.', 'Modo webtoon, JPEG XL, archivos divididos y gestos táctiles.', 'PDF y Kindle, y recuerda la página de cada cómic.', 'Reescrito en Rust, portable y con 16 idiomas.'] },
   Inspector: { version: '2.0.0', status: 'Funcional', platform: 'Windows 10 y 11, en máquina virtual', news: ['Seguimiento de procesos y red en tiempo real con ETW.'] },
   'PDF Studio': { version: '0.5.0', status: 'En desarrollo', platform: win, news: ['Versión 0.5.0 con unas 60 herramientas y plantillas editables.'] },
   OmniCare: { version: '0.1.0', status: 'En desarrollo', platform: win, news: ['Primera versión con funciones para ocho marcas de equipos.'] },

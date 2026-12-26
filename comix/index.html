@@ -25,6 +25,7 @@
       <ul class="nav-links">
         <li><a href="#funciones">Funciones</a></li>
         <li><a href="#formatos">Formatos</a></li>
+      <li><a href="#temas">Temas</a></li>
         <li><a href="#a-tu-gusto">A tu gusto</a></li>
         <li><a href="#novedades">Novedades</a></li>
         <li><a href="#preguntas">Preguntas</a></li>
@@ -42,7 +43,7 @@
       <h1>Tus cómics, página a página</h1>
       <p class="lede">El visor de cómics clásico, de vuelta para Windows y Linux. Gratis y de código abierto.</p>
       <div class="actions">
-        <a class="btn btn-white" href="#descargar">Descargar Comix 5.1</a>
+        <a class="btn btn-white" href="#descargar">Descargar Comix 5.3</a>
         <a class="btn btn-outline" href="https://github.com/Softsoto/Comix">Ver el código</a>
       </div>
     </div>
@@ -54,13 +55,13 @@
 
   <section class="cifras" aria-labelledby="cifras-t">
     <div class="container">
-      <h2 id="cifras-t" class="centro">Lo que trae la 5.1</h2>
+      <h2 id="cifras-t" class="centro">Lo que trae la 5.3</h2>
       <ul class="cifras-grid">
         <li><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h7v16H4zM13 4h7v16h-7z"/></svg></span><b>10</b><span>formatos de cómic</span></li>
-        <li><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v12H3zM7 10h.01M11 10h.01M15 10h.01M7 14h10"/></svg></span><b>63</b><span>atajos que puedes cambiar</span></li>
+        <li><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v12H3zM7 10h.01M11 10h.01M15 10h.01M7 14h10"/></svg></span><b>67</b><span>atajos que puedes cambiar</span></li>
         <li><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg></span><b>16</b><span>idiomas</span></li>
         <li><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v11H3zM8 20h8M12 16v4"/></svg></span><b>2</b><span>sistemas: Windows y Linux</span></li>
-        <li><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l4 4 10-10"/></svg></span><b>38</b><span>pruebas automáticas</span></li>
+        <li><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0 0 18c1.400 0 2-1 2-2s-.8-1.500-.8-2.500S14 15 15.500 15H18a3 3 0 0 0 3-3 9 9 0 0 0-9-9zM7.500 11h.01M10 7.500h.01M14.500 7.500h.01"/></svg></span><b>6</b><span>temas, y pieles propias</span></li>
       </ul>
     </div>
   </section>
@@ -129,6 +130,42 @@
     </div>
   </section>
 
+  <section class="pieles" id="temas" aria-labelledby="pieles-t">
+    <div class="container">
+      <h2 id="pieles-t" class="centro">Seis temas, y los que tú crees</h2>
+      <p class="sub centro">Del gris de GNOME 2009 a una revista de cómic: cambia todo el aspecto de Comix en Preferencias &gt; Apariencia, con sus propios iconos y tipografías.</p>
+      <div class="temas-tabs centro-flex" role="group" aria-label="Elegir tema">
+        <button type="button" aria-pressed="false" data-tema="clearlooks" data-desc="El aspecto de 2009, tal como era: el gris de GNOME, los botones con relieve y los iconos Tango.">Clearlooks</button>
+        <button type="button" aria-pressed="false" data-tema="industrial" data-desc="Esquinas rectas y menos brillo, para quien prefiere lo sobrio.">Industrial</button>
+        <button type="button" aria-pressed="false" data-tema="niebla" data-desc="Casi sin relieve: lo justo para distinguir cada botón.">Niebla</button>
+        <button type="button" aria-pressed="false" data-tema="moderno" data-desc="Plano y limpio, con tipografía Inter e iconos de línea dibujados para Comix.">Moderno</button>
+        <button type="button" aria-pressed="false" data-tema="moderno-oscuro" data-desc="El Moderno para leer de noche: gris carbón, sin brillos.">Moderno oscuro</button>
+        <button type="button" aria-pressed="true" data-tema="vineta" data-desc="El programa se vuelve una revista de cómic: cabecera de portada con el número de página, miniaturas como viñetas, sellos «AQUÍ» y «LEÍDO», trama de imprenta e iconos entintados.">Viñeta</button>
+      </div>
+      <p class="tema-desc centro" id="tema-desc" aria-live="polite">El programa se vuelve una revista de cómic: cabecera de portada con el número de página, miniaturas como viñetas, sellos «AQUÍ» y «LEÍDO», trama de imprenta e iconos entintados.</p>
+      <figure class="pieles-shot">
+        <img id="tema-shot" src="img/tema-vineta.webp" alt="Comix con el tema Viñeta mostrando una página de Little Nemo" width="900" height="720" loading="lazy">
+      </figure>
+      <div class="pieles-pares">
+        <div class="func">
+          <img class="func-shot" src="img/editor-pieles.webp" alt="El editor de pieles, con el estilo, la letra, los iconos, la forma y trece colores" width="860" height="560" loading="lazy">
+          <div class="func-text">
+            <h3>Tu propia piel</h3>
+            <p>Parte de cualquier tema y cambia el dibujo, la letra, los iconos, trece colores, las esquinas, la sombra y el tamaño del texto. Todo Comix cambia mientras editas.</p>
+            <p>Guárdala como un archivo <code>.comixskin</code> de pocos bytes y compártela: los demás la importan con un clic.</p>
+          </div>
+        </div>
+        <div class="func inv">
+          <img class="func-shot angosta" src="img/tema-vineta-aviso.webp" alt="Un aviso del tema Viñeta dentro de un bocadillo, con la palabra ¡OJO! arriba" width="440" height="193" loading="lazy">
+          <div class="func-text">
+            <h3>Hasta los avisos hablan en viñetas</h3>
+            <p>En Viñeta los mensajes salen en bocadillos con su onomatopeya, y la barra de estado es la cartela del narrador.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section class="temas" id="a-tu-gusto" aria-labelledby="gusto-t">
     <div class="container temas-in">
       <div class="temas-text">
@@ -151,39 +188,39 @@
 
   <section class="seguridad" id="novedades" aria-labelledby="nov-t">
     <div class="container">
-      <h2 id="nov-t" class="centro">Novedades de la 5.1</h2>
+      <h2 id="nov-t" class="centro">Novedades de la 5.3 y la 5.2</h2>
       <ul class="cards cards-4">
-        <li><h3>PDF y Kindle</h3><p>Lee PDF y libros AZW3 o MOBI sin DRM como cualquier cómic.</p></li>
-        <li><h3>Recuerda la página</h3><p>Cada cómic se abre donde lo dejaste.</p></li>
-        <li><h3>Atajos y «Abrir con»</h3><p>Teclas a tu gusto y tus programas a un clic.</p></li>
-        <li><h3>Carpetas vigiladas</h3><p>Los cómics nuevos entran solos a la biblioteca.</p></li>
+        <li><h3>Temas y pieles</h3><p>Seis temas con sus propios iconos, y un editor para crear y compartir el tuyo.</p></li>
+        <li><h3>Modo webtoon</h3><p>Las páginas van una debajo de otra, sin cortes, para manhwa y tiras largas (tecla V).</p></li>
+        <li><h3>Más formatos</h3><p>JPEG XL, archivos divididos en partes y escaneos CMYK con sus colores reales.</p></li>
+        <li><h3>Ratón y pantalla táctil</h3><p>Botones atrás y adelante, doble clic para pantalla completa y gestos.</p></li>
       </ul>
     </div>
   </section>
 
   <section class="descargar" id="descargar" aria-labelledby="desc-t">
     <div class="container">
-      <h2 id="desc-t" class="centro">Descargar Comix 5.1</h2>
+      <h2 id="desc-t" class="centro">Descargar Comix 5.3</h2>
       <p class="sub centro">Gratis, sin publicidad y con el código a la vista.</p>
       <div class="descargas">
         <div class="descarga">
           <div class="so"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.5l7.500-1v7H3zM11 4.400L21 3v8.500H11zM3 12.500h7v7l-7-1zM11 12.500h10V21l-10-1.400z"/></svg><h3>Windows</h3></div>
           <p>Portable: descomprime y abre <code>comix.exe</code>. Los RAR se leen con lo que trae Windows.</p>
-          <p class="detalle">Windows 10 u 11 de 64 bits · ZIP de 12 MB</p>
-          <div class="actions"><a class="btn btn-accent" href="https://github.com/Softsoto/Comix/releases/download/v5.1.0/Comix-5.1.0-windows-x64.zip">Descargar para Windows</a></div>
+          <p class="detalle">Windows 10 u 11 de 64 bits · ZIP de 14 MB</p>
+          <div class="actions"><a class="btn btn-accent" href="https://github.com/Softsoto/Comix/releases/download/v5.3.0/Comix-5.3.0-windows-x64.zip">Descargar para Windows</a></div>
           <p class="detalle">No está firmado: la primera vez Windows puede mostrar un aviso. Pulsa «Más información» y «Ejecutar de todas formas».</p>
         </div>
         <div class="descarga">
           <div class="so"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c-2.200 0-3.500 1.900-3.500 4.300 0 1.300.3 2.300-.6 3.600C6.300 12 5 13.800 5 16.300c0 .8.2 1.500.5 2.100-.9.4-1.500 1-1.500 1.700C4 21.300 6.500 22 9 22c1.200 0 2.200-.3 3-.7.8.4 1.800.7 3 .7 2.500 0 5-.7 5-1.900 0-.7-.6-1.300-1.500-1.700.3-.6.5-1.300.5-2.100 0-2.500-1.300-4.300-2.900-6.400-.9-1.300-.6-2.300-.6-3.600C15.500 3.900 14.200 2 12 2z"/></svg><h3>Linux</h3></div>
           <p>Para Ubuntu 22.04, Debian 12, Fedora 36 o más recientes (x86-64). Se instala en tu usuario, con su entrada en el menú.</p>
-          <p class="detalle">Paquete de 13 MB · para RAR instala <code>libarchive-tools</code> o <code>unrar</code></p>
+          <p class="detalle">Paquete de 15 MB · para RAR instala <code>libarchive-tools</code> o <code>unrar</code></p>
           <div class="codigo">
             <div class="codigo-head"><span>Terminal</span><button class="btn-copiar" type="button" data-copiar="linux-cmd">Copiar</button></div>
-            <pre id="linux-cmd"><span class="c-cmd">tar</span> xzf Comix-5.1.0-linux-x64.tar.gz
-<span class="c-cmd">cd</span> Comix-5.1.0-linux-x64
+            <pre id="linux-cmd"><span class="c-cmd">tar</span> xzf Comix-5.3.0-linux-x64.tar.gz
+<span class="c-cmd">cd</span> Comix-5.3.0-linux-x64
 <span class="c-cmd">./install.sh</span></pre>
           </div>
-          <div class="actions"><a class="btn btn-accent" href="https://github.com/Softsoto/Comix/releases/download/v5.1.0/Comix-5.1.0-linux-x64.tar.gz">Descargar para Linux</a></div>
+          <div class="actions"><a class="btn btn-accent" href="https://github.com/Softsoto/Comix/releases/download/v5.3.0/Comix-5.3.0-linux-x64.tar.gz">Descargar para Linux</a></div>
         </div>
       </div>
       <p class="nota centro">Todas las versiones, el código y las sumas SHA256 están en <a href="https://github.com/Softsoto/Comix/releases">GitHub</a>.</p>
@@ -199,6 +236,7 @@
         <details><summary>¿Funciona en Mac?</summary><p>Todavía no. Por ahora hay versiones para Windows y Linux de 64 bits.</p></details>
         <details><summary>¿Abre cómics con DRM?</summary><p>No. Los libros de Kindle o los PDF con protección anticopia no se pueden abrir.</p></details>
         <details><summary>¿Por qué no abre un RAR con contraseña?</summary><p>Para esos archivos Comix necesita WinRAR o 7-Zip en Windows, o <code>unrar</code> o <code>7z</code> en Linux.</p></details>
+        <details><summary>¿Puedo compartir mi tema?</summary><p>Sí. Crea una piel en Preferencias &gt; Apariencia, pulsa «Exportar…» y manda el archivo <code>.comixskin</code>. Quien lo reciba lo abre con «Importar…».</p></details>
         <details><summary>¿Envía mis datos a algún lado?</summary><p>No. Tu biblioteca, tus marcadores y la página de cada cómic se guardan solo en tu equipo.</p></details>
       </div>
     </div>
@@ -210,11 +248,11 @@
     <div class="pie-marca">
       <a class="brand" href="./"><img src="img/logo.png" alt="" width="32" height="32"><span>Comix</span></a>
       <p>Hecho en Colombia.</p>
-      <p>Comix original © 2005-2009 Pontus Ekberg. Iconos de Victor Castillejo y del proyecto Tango.</p>
+      <p>Comix original © 2005-2009 Pontus Ekberg. Iconos de Victor Castillejo y del proyecto Tango. Tipografías Inter, Comic Neue y Bangers (SIL OFL).</p>
       <p>Páginas de muestra: <i>Little Nemo in Slumberland</i>, de Winsor McCay (1905-1906), dominio público.</p>
     </div>
     <div class="pie-cols">
-      <div><h3>Producto</h3><ul><li><a href="#funciones">Funciones</a></li><li><a href="#formatos">Formatos</a></li><li><a href="#novedades">Novedades</a></li></ul></div>
+      <div><h3>Producto</h3><ul><li><a href="#funciones">Funciones</a></li><li><a href="#formatos">Formatos</a></li><li><a href="#temas">Temas</a></li><li><a href="#novedades">Novedades</a></li></ul></div>
       <div><h3>Ayuda</h3><ul><li><a href="#descargar">Descargar</a></li><li><a href="#preguntas">Preguntas</a></li><li><a href="https://github.com/Softsoto/Comix/issues">Avisar de un problema</a></li></ul></div>
       <div><h3>Proyecto</h3><ul><li><a href="https://sotomontes.com">sotomontes.com</a></li><li><a href="https://github.com/Softsoto/Comix">GitHub</a></li></ul></div>
     </div>
@@ -232,6 +270,11 @@
     document.querySelectorAll("[data-shot]").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
     const [w, h] = sizes[b.dataset.shot];
     shot.width = w; shot.height = h; shot.src = "img/" + b.dataset.shot + ".webp"; shot.alt = b.dataset.alt;
+  }));
+  const temaShot = document.getElementById("tema-shot"), temaDesc = document.getElementById("tema-desc");
+  document.querySelectorAll("[data-tema]").forEach((b) => b.addEventListener("click", () => {
+    document.querySelectorAll("[data-tema]").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+    temaShot.src = "img/tema-" + b.dataset.tema + ".webp"; temaShot.alt = "Comix con el tema " + b.textContent + " mostrando una página de Little Nemo"; temaDesc.textContent = b.dataset.desc;
   }));
   document.querySelectorAll("[data-copiar]").forEach((b) => b.addEventListener("click", async () => {
     try { await navigator.clipboard.writeText(document.getElementById(b.dataset.copiar).textContent); b.textContent = "Copiado"; }
