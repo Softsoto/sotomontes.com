@@ -33,7 +33,7 @@ export const projects = [
   { name: 'Contabilidad PH', url: 'https://github.com/Softsoto/ContabilidadPH', cat: 'escritorio', image: 'contabilidad-ph',
     desc: 'Contabilidad de conjuntos y edificios: facturación del mes, recibos de caja, cartera, presupuesto, cierre e informes.',
     stack: ['C#', '.NET 10', 'WPF', 'QuestPDF'] },
-  { name: 'Nexum', url: 'https://github.com/Softsoto/Nexum', cat: 'escritorio', image: 'nexum',
+  { name: 'Nexum', url: 'https://github.com/Softsoto/Nexum', site: '/nexum/', cat: 'escritorio', image: 'nexum',
     desc: 'Deja a punto un Windows recién instalado: perfiles, programas y servicios, con cada cambio explicado y reversible.',
     stack: ['Rust', 'Tauri 2', 'TypeScript', 'WinGet'] },
   { name: 'Comix', url: 'https://github.com/Softsoto/Comix', site: '/comix/', cat: 'escritorio', image: 'comix',
