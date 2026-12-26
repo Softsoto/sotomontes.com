@@ -252,7 +252,7 @@ const today = new Date().toISOString().slice(0, 10);
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>${SITE}/</loc><lastmod>${today}</lastmod></url>
-${['/sotos-web/', '/sotodm/', '/comix/', ...paginas.map((p) => `/sotodm/manual/${p.id === 'index' ? '' : `${p.id}.html`}`)].map((u) => `  <url><loc>${SITE}${u}</loc></url>`).join('\n')}
+${['/sotos-web/', '/sotodm/', '/comix/', '/nexum/', ...paginas.map((p) => `/sotodm/manual/${p.id === 'index' ? '' : `${p.id}.html`}`)].map((u) => `  <url><loc>${SITE}${u}</loc></url>`).join('\n')}
 </urlset>
 `;
 
