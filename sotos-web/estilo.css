@@ -117,6 +117,8 @@ section { padding: var(--space-4xl) 0; }
 .cards p { color: var(--color-muted); }
 .seguridad { background: var(--color-paper-2); }
 .seguridad .cards li { color: var(--color-ink); background: var(--color-paper); }
+.seg-nota { margin-top: var(--space-lg); color: var(--color-muted); }
+.seg-links { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--space-sm) var(--space-lg); margin-top: var(--space-sm); }
 
 /* precios */
 .planes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-md); margin-top: var(--space-xl); }
